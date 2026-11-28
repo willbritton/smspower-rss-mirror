@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 20:30:46 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 20:40:37 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141759#141759</link>
+<pubDate>Sat, 28 Nov 2026 20:33:22 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141759#141759</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17933" target="_blank"&gt;carmiker&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Nov 28, 2026 8:33 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>carmiker</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=125939#125939" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141759</comments>
+</item>
 <item>
 <title>Music :: [VGM pack] &amp;#039;94 Super World Cup Soccer</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141758#141758</link>
@@ -127,22 +143,6 @@ Posted: Fri Nov 27, 2026 10:10 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=65150#65150" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141750</comments>
-</item>
-<item>
-<title>Development :: RE: Phantasy Star and Y's Cartridges with FM sound (and question about Golden Axe Warrior PCB)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141749#141749</link>
-<pubDate>Fri, 27 Nov 2026 21:51:42 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141749#141749</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Nov 27, 2026 9:51 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>AtariBorn</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139898#139898" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141749</comments>
 </item>
 </channel>
 </rss>

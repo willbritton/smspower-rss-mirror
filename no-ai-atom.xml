@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-28T23:40:34Z</modified>
+  <modified>2026-11-28T23:50:32Z</modified>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Mortal Kombat 3</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141760#141760" />
@@ -117,20 +117,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Questions about the Analogue SG</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141751#141751" />
-    <dc:creator>Adrian</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>Adrian</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141751#141751</id>
-    <issued>2026-11-28T02:29:00Z</issued>
-    <modified>2026-11-28T02:29:00Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545" target="_blank"&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Nov 28, 2026 2:29 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

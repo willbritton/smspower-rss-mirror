@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-11-28T21:10:36Z</modified>
+  <modified>2026-11-28T21:20:31Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM pack] Mortal Kombat 3</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141760#141760"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141760#141760</id>
+    <issued>2026-11-28T21:16:47Z</issued>
+    <modified>2026-11-28T21:16:47Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: Master System version&lt;br /&gt;Posted: Sat Nov 28, 2026 9:16 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-11-28T02:29:00Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
 	Posted: Sat Nov 28, 2026 2:29 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [VGM Pack] Out Run (PSG)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141750#141750"/>
-    <dc:creator>bofner</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>bofner</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141750#141750</id>
-    <issued>2026-11-27T22:10:45Z</issued>
-    <modified>2026-11-27T22:10:45Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17603&quot; target=&quot;_blank&quot;&gt;bofner&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: 50Hz pack&lt;br /&gt;Posted: Fri Nov 27, 2026 10:10 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 14:50:34 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 15:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141770#141770</link>
+<pubDate>Sun, 29 Nov 2026 14:58:53 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141770#141770</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826" target="_blank"&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 2:58 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>mateusbond</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141770</comments>
+</item>
 <item>
 <title>Development :: Intersects beta</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769</link>
@@ -79,22 +95,6 @@ Posted: Sat Nov 28, 2026 9:16 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140076#140076" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141760</comments>
-</item>
-<item>
-<title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141759#141759</link>
-<pubDate>Sat, 28 Nov 2026 20:33:22 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141759#141759</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17933" target="_blank"&gt;carmiker&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Nov 28, 2026 8:33 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>carmiker</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=125939#125939" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141759</comments>
 </item>
 </channel>
 </rss>

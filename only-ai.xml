@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 16:20:33 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 16:30:48 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141776#141776</link>
+<pubDate>Sun, 29 Nov 2026 16:27:12 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141776#141776</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282" target="_blank"&gt;xfixium&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 4:27 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>xfixium</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141776</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141775#141775</link>
@@ -79,22 +95,6 @@ Posted: Sun Nov 29, 2026 1:59 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141478#141478" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141767</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Juno First for Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141766#141766</link>
-<pubDate>Sun, 29 Nov 2026 12:16:30 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141766#141766</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: Juno First SMS v1.4.2: Fix junk on the 3D title screen, jerky formations and implement more varied,&lt;br /&gt;
-Posted: Sun Nov 29, 2026 12:16 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141478#141478" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141766</comments>
 </item>
 </channel>
 </rss>

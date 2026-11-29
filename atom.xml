@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-11-29T16:30:49Z</modified>
+  <modified>2026-11-29T16:40:39Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141778#141778"/>
+    <dc:creator>nothingsp</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nothingsp</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141778#141778</id>
+    <issued>2026-11-29T16:33:51Z</issued>
+    <modified>2026-11-29T16:33:51Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35154&quot; target=&quot;_blank&quot;&gt;nothingsp&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Nov 29, 2026 4:33 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-11-29T14:31:29Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
 	Subject: Intersects beta&lt;br /&gt;Posted: Sun Nov 29, 2026 2:31 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768"/>
-    <dc:creator>haroldoop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>haroldoop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768</id>
-    <issued>2026-11-29T14:00:19Z</issued>
-    <modified>2026-11-29T14:00:19Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-	Subject: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.&lt;br /&gt;Posted: Sun Nov 29, 2026 2:00 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-29T16:30:49Z</modified>
+  <modified>2026-11-29T16:40:39Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141778#141778" />
+    <dc:creator>nothingsp</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nothingsp</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141778#141778</id>
+    <issued>2026-11-29T16:33:51Z</issued>
+    <modified>2026-11-29T16:33:51Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35154" target="_blank"&gt;nothingsp&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Nov 29, 2026 4:33 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141774#141774" />
@@ -85,4 +101,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 13:50:31 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 14:00:53 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -95,38 +95,6 @@ Posted: Sat Nov 28, 2026 7:54 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141758#141758" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141758</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141757#141757</link>
-<pubDate>Sat, 28 Nov 2026 18:11:36 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141757#141757</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Nov 28, 2026 6:11 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>badcomputer</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141757</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Out Run (GG)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141756#141756</link>
-<pubDate>Sat, 28 Nov 2026 16:26:40 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141756#141756</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Nov 28, 2026 4:26 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=126151#126151" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141756</comments>
 </item>
 </channel>
 </rss>

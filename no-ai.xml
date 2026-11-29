@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 08:50:33 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:00:57 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Battle City [SMS]</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763</link>
+<pubDate>Sun, 29 Nov 2026 08:51:17 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121" target="_blank"&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 8:51 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maztr_0n</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=128581#128581" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141763</comments>
+</item>
 <item>
 <title>Main :: Hello — Qflipper, a free open-source companion for Flipper Zero</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141762#141762</link>

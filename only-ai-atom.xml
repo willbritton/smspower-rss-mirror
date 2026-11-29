@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-29T18:20:33Z</modified>
+  <modified>2026-11-29T18:30:50Z</modified>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141782#141782" />
@@ -101,20 +101,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141773#141773" />
-    <dc:creator>xfixium</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>xfixium</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141773#141773</id>
-    <issued>2026-11-29T16:07:50Z</issued>
-    <modified>2026-11-29T16:07:50Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282" target="_blank"&gt;xfixium&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Nov 29, 2026 4:07 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

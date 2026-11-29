@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 05:40:35 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 05:50:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: Hello — Qflipper, a free open-source companion for Flipper Zero</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141762#141762</link>
+<pubDate>Sun, 29 Nov 2026 05:46:51 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141762#141762</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35602&quot; target=&quot;_blank&quot;&gt;Qflipper&lt;/a&gt;&lt;br /&gt;
+Subject: Hello — Qflipper, a free open-source companion for Flipper Zero&lt;br /&gt;
+Posted: Sun Nov 29, 2026 5:46 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Qflipper</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141762#141762" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141762</comments>
+</item>
 <item>
 <title>Made By AI :: RE: Ports created by [AI]</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141761#141761</link>
@@ -160,22 +176,6 @@ Posted: Sat Nov 28, 2026 4:00 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141752#141752" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141753</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Time Pilot &amp;#039;84 - Game Gear</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141752#141752</link>
-<pubDate>Sat, 28 Nov 2026 03:39:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141752#141752</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35492&quot; target=&quot;_blank&quot;&gt;Toaddio&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Time Pilot &amp;#039;84 - Game Gear&lt;br /&gt;
-Posted: Sat Nov 28, 2026 3:39 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Toaddio</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141752#141752" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141752</comments>
 </item>
 </channel>
 </rss>

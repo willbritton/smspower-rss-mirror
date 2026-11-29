@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:10:33 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 17:20:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141781#141781</link>
+<pubDate>Sun, 29 Nov 2026 17:11:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141781#141781</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282&quot; target=&quot;_blank&quot;&gt;xfixium&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 5:11 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>xfixium</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141781</comments>
+</item>
 <item>
 <title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141780#141780</link>
@@ -160,22 +176,6 @@ Posted: Sun Nov 29, 2026 4:01 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=104518#104518" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141772</comments>
-</item>
-<item>
-<title>Music :: RE: New web VGM player</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141771#141771</link>
-<pubDate>Sun, 29 Nov 2026 15:58:38 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141771#141771</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=527&quot; target=&quot;_blank&quot;&gt;Niloct&lt;/a&gt;&lt;br /&gt;
-Subject: New/updated packs&lt;br /&gt;
-Posted: Sun Nov 29, 2026 3:58 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Niloct</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=104518#104518" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141771</comments>
 </item>
 </channel>
 </rss>

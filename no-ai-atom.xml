@@ -4,7 +4,39 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-29T16:00:55Z</modified>
+  <modified>2026-11-29T16:10:36Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141774#141774" />
+    <dc:creator>xfixium</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>xfixium</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141774#141774</id>
+    <issued>2026-11-29T16:09:56Z</issued>
+    <modified>2026-11-29T16:09:56Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282" target="_blank"&gt;xfixium&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Nov 29, 2026 4:09 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Music :: RE: New web VGM player</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141772#141772" />
+    <dc:creator>Niloct</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Niloct</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141772#141772</id>
+    <issued>2026-11-29T16:01:59Z</issued>
+    <modified>2026-11-29T16:01:59Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=527" target="_blank"&gt;Niloct&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Nov 29, 2026 4:01 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: New web VGM player</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141771#141771" />
@@ -69,20 +101,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Battle City [SMS]</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763" />
-    <dc:creator>Maztr_0n</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maztr_0n</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763</id>
-    <issued>2026-11-29T08:51:17Z</issued>
-    <modified>2026-11-29T08:51:17Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121" target="_blank"&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Nov 29, 2026 8:51 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  </feed>
+</feed>

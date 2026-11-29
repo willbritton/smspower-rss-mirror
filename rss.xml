@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 16:00:54 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 16:10:36 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,54 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141774#141774</link>
+<pubDate>Sun, 29 Nov 2026 16:09:56 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141774#141774</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282&quot; target=&quot;_blank&quot;&gt;xfixium&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 4:09 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>xfixium</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141774</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141773#141773</link>
+<pubDate>Sun, 29 Nov 2026 16:07:50 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141773#141773</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282&quot; target=&quot;_blank&quot;&gt;xfixium&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 4:07 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>xfixium</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141773</comments>
+</item>
+<item>
+<title>Music :: RE: New web VGM player</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141772#141772</link>
+<pubDate>Sun, 29 Nov 2026 16:01:59 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141772#141772</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=527&quot; target=&quot;_blank&quot;&gt;Niloct&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Nov 29, 2026 4:01 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Niloct</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=104518#104518" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141772</comments>
+</item>
 <item>
 <title>Music :: RE: New web VGM player</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141771#141771</link>
@@ -128,54 +176,6 @@ Posted: Sun Nov 29, 2026 9:43 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=136954#136954" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141765</comments>
-</item>
-<item>
-<title>Made By AI :: RE: Ports created by [AI]</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141764#141764</link>
-<pubDate>Sun, 29 Nov 2026 09:29:50 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141764#141764</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Nov 29, 2026 9:29 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>segarule</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140783#140783" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141764</comments>
-</item>
-<item>
-<title>Development :: RE: Battle City [SMS]</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763</link>
-<pubDate>Sun, 29 Nov 2026 08:51:17 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141763#141763</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Nov 29, 2026 8:51 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maztr_0n</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=128581#128581" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141763</comments>
-</item>
-<item>
-<title>Made By AI :: RE: Ports created by [AI]</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141761#141761</link>
-<pubDate>Sat, 28 Nov 2026 23:41:21 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141761#141761</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13282&quot; target=&quot;_blank&quot;&gt;xfixium&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Nov 28, 2026 11:41 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>xfixium</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140783#140783" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141761</comments>
 </item>
 </channel>
 </rss>

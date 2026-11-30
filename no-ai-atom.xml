@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-30T16:50:35Z</modified>
+  <modified>2026-11-30T17:01:07Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141805#141805" />
+    <dc:creator>lidnariq</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>lidnariq</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141805#141805</id>
+    <issued>2026-11-30T17:00:20Z</issued>
+    <modified>2026-11-30T17:00:20Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15888" target="_blank"&gt;lidnariq&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 5:00 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Intersects beta</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141804#141804" />
@@ -146,22 +162,6 @@
     <modified>2026-11-30T12:15:45Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121" target="_blank"&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Nov 30, 2026 12:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Unreleased/Rumoured SMS Games</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141795#141795" />
-    <dc:creator>PrOfUnD Darkness</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>PrOfUnD Darkness</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141795#141795</id>
-    <issued>2026-11-30T10:12:40Z</issued>
-    <modified>2026-11-30T10:12:40Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34" target="_blank"&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Nov 30, 2026 10:12 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

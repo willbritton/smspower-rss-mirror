@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 10:10:33 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 10:20:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Unreleased/Rumoured SMS Games</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141795#141795</link>
+<pubDate>Mon, 30 Nov 2026 10:12:40 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141795#141795</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34&quot; target=&quot;_blank&quot;&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Nov 30, 2026 10:12 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>PrOfUnD Darkness</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141795</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141794#141794</link>
@@ -160,22 +176,6 @@ Posted: Sun Nov 29, 2026 9:42 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139898#139898" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141786</comments>
-</item>
-<item>
-<title>Main :: RE: Questions about the Analogue SG</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141785#141785</link>
-<pubDate>Sun, 29 Nov 2026 21:39:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141785#141785</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35245&quot; target=&quot;_blank&quot;&gt;KalexPidd&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Nov 29, 2026 9:39 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>KalexPidd</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141715#141715" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141785</comments>
 </item>
 </channel>
 </rss>

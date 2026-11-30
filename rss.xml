@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 02:10:31 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 02:20:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141789#141789</link>
+<pubDate>Mon, 30 Nov 2026 02:18:08 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141789#141789</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Nov 30, 2026 2:18 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maztr_0n</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140876#140876" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141789</comments>
+</item>
 <item>
 <title>Main :: RE: Questions about the Analogue SG</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141788#141788</link>
@@ -160,22 +176,6 @@ Posted: Sun Nov 29, 2026 4:59 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141780</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141779#141779</link>
-<pubDate>Sun, 29 Nov 2026 16:51:03 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141779#141779</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Nov 29, 2026 4:51 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141779</comments>
 </item>
 </channel>
 </rss>

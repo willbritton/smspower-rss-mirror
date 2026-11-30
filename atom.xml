@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-11-30T15:20:36Z</modified>
+  <modified>2026-11-30T15:30:51Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141801#141801"/>
+    <dc:creator>undeveloper</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>undeveloper</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141801#141801</id>
+    <issued>2026-11-30T15:27:35Z</issued>
+    <modified>2026-11-30T15:27:35Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 3:27 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-11-30T08:39:34Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Nov 30, 2026 8:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Intersects beta</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141791#141791"/>
-    <dc:creator>Maztr_0n</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maztr_0n</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141791#141791</id>
-    <issued>2026-11-30T06:35:02Z</issued>
-    <modified>2026-11-30T06:35:02Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: Intersects beta&lt;br /&gt;Posted: Mon Nov 30, 2026 6:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-30T15:30:51Z</modified>
+  <modified>2026-11-30T15:40:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141802#141802" />
+    <dc:creator>lidnariq</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>lidnariq</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141802#141802</id>
+    <issued>2026-11-30T15:35:47Z</issued>
+    <modified>2026-11-30T15:35:47Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15888" target="_blank"&gt;lidnariq&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 3:35 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141801#141801" />
@@ -130,22 +146,6 @@
     <modified>2026-11-30T09:05:13Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Nov 30, 2026 9:05 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Questions about the Analogue SG</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141792#141792" />
-    <dc:creator>Adrian</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>Adrian</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141792#141792</id>
-    <issued>2026-11-30T08:39:34Z</issued>
-    <modified>2026-11-30T08:39:34Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545" target="_blank"&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Nov 30, 2026 8:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

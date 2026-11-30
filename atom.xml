@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-11-30T12:10:34Z</modified>
+  <modified>2026-11-30T12:20:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141796#141796"/>
+    <dc:creator>Maztr_0n</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Maztr_0n</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141796#141796</id>
+    <issued>2026-11-30T12:15:45Z</issued>
+    <modified>2026-11-30T12:15:45Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 12:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: Unreleased/Rumoured SMS Games</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-11-29T22:29:21Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Subject: 50Hz pack&lt;br /&gt;Posted: Sun Nov 29, 2026 10:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Phantasy Star and Y&#039;s Cartridges with FM sound (and question about Golden Axe Warrior PCB)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141786#141786"/>
-    <dc:creator>KalexPidd</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>KalexPidd</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141786#141786</id>
-    <issued>2026-11-29T21:42:07Z</issued>
-    <modified>2026-11-29T21:42:07Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35245&quot; target=&quot;_blank&quot;&gt;KalexPidd&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Nov 29, 2026 9:42 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

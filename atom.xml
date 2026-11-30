@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-11-30T18:30:48Z</modified>
+  <modified>2026-11-30T18:40:35Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Intersects beta</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809"/>
+    <dc:creator>ArugulaZ</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>ArugulaZ</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809</id>
+    <issued>2026-11-30T18:37:04Z</issued>
+    <modified>2026-11-30T18:37:04Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 6:37 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-11-30T15:04:13Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Nov 30, 2026 3:04 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141799#141799"/>
-    <dc:creator>undeveloper</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>undeveloper</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141799#141799</id>
-    <issued>2026-11-30T14:51:38Z</issued>
-    <modified>2026-11-30T14:51:38Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Nov 30, 2026 2:51 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 17:50:34 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 18:00:59 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141808#141808</link>
+<pubDate>Mon, 30 Nov 2026 17:54:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141808#141808</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Nov 30, 2026 5:54 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141808</comments>
+</item>
 <item>
 <title>Development :: RE: Considerations regarding the FrugalMapper design</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141807#141807</link>
@@ -159,22 +175,6 @@ Posted: Mon Nov 30, 2026 2:51 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141799</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141798#141798</link>
-<pubDate>Mon, 30 Nov 2026 14:12:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141798#141798</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Nov 30, 2026 2:12 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141798</comments>
 </item>
 </channel>
 </rss>

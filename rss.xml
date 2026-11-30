@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:10:35 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 16:20:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Intersects beta</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141804#141804</link>
+<pubDate>Mon, 30 Nov 2026 16:12:03 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141804#141804</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=25687&quot; target=&quot;_blank&quot;&gt;joe&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Nov 30, 2026 4:12 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>joe</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141804</comments>
+</item>
 <item>
 <title>Development :: RE: Considerations regarding the FrugalMapper design</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141803#141803</link>
@@ -160,22 +176,6 @@ Posted: Mon Nov 30, 2026 10:12 am (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141795</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141794#141794</link>
-<pubDate>Mon, 30 Nov 2026 09:49:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141794#141794</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: Dungeon Editor SMS v1.1.0: Implement support for NPCs.&lt;br /&gt;
-Posted: Mon Nov 30, 2026 9:49 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141794</comments>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-11-30T03:10:35Z</modified>
+  <modified>2026-11-30T03:20:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Phantasy Star and Y's Cartridges with FM sound (and question about Golden Axe Warrior PCB)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141790#141790" />
+    <dc:creator>AtariBorn</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>AtariBorn</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141790#141790</id>
+    <issued>2026-11-30T03:20:02Z</issued>
+    <modified>2026-11-30T03:20:02Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Nov 30, 2026 3:20 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141789#141789" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141780#141780" />
-    <dc:creator>badcomputer</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>badcomputer</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141780#141780</id>
-    <issued>2026-11-29T16:59:15Z</issued>
-    <modified>2026-11-29T16:59:15Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Nov 29, 2026 4:59 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

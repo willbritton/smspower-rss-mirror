@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 13:20:32 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:30:47 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: [VGM pack] Air Rescue</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813</link>
+<pubDate>Tue, 01 Dec 2026 13:27:45 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: [VGM pack] Air Rescue&lt;br /&gt;
+Posted: Tue Dec 01, 2026 1:27 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141813</comments>
+</item>
 <item>
 <title>Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812</link>
@@ -160,22 +176,6 @@ Posted: Mon Nov 30, 2026 4:12 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141804</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141803#141803</link>
-<pubDate>Mon, 30 Nov 2026 15:47:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141803#141803</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Nov 30, 2026 3:47 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141803</comments>
 </item>
 </channel>
 </rss>

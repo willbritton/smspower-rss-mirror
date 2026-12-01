@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-01T13:20:32Z</modified>
+  <modified>2026-12-01T13:30:48Z</modified>
+  <entry>
+    <title mode="escaped">Music :: [VGM pack] Air Rescue</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813" />
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813</id>
+    <issued>2026-12-01T13:27:45Z</issued>
+    <modified>2026-12-01T13:27:45Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: [VGM pack] Air Rescue&lt;br /&gt;Posted: Tue Dec 01, 2026 1:27 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812" />
@@ -114,22 +130,6 @@
     <modified>2026-11-30T16:12:03Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=25687" target="_blank"&gt;joe&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Nov 30, 2026 4:12 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141803#141803" />
-    <dc:creator>undeveloper</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>undeveloper</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141803#141803</id>
-    <issued>2026-11-30T15:47:47Z</issued>
-    <modified>2026-11-30T15:47:47Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Nov 30, 2026 3:47 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

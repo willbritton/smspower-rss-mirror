@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 22:40:30 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:50:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [VGM] Action Fighter</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141829#141829</link>
+<pubDate>Tue, 01 Dec 2026 22:43:34 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141829#141829</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: Update&lt;br /&gt;
+Posted: Tue Dec 01, 2026 10:43 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=54754#54754" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141829</comments>
+</item>
 <item>
 <title>Development :: RE: Mortal Kombat: Arcade Edition</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141828#141828</link>
@@ -127,22 +143,6 @@ Posted: Tue Dec 01, 2026 3:25 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141820</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819</link>
-<pubDate>Tue, 01 Dec 2026 15:10:19 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 01, 2026 3:10 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>badcomputer</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141819</comments>
 </item>
 </channel>
 </rss>

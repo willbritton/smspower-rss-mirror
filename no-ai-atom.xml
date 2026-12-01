@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-01T15:00:59Z</modified>
+  <modified>2026-12-01T15:10:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819" />
+    <dc:creator>badcomputer</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>badcomputer</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819</id>
+    <issued>2026-12-01T15:10:19Z</issued>
+    <modified>2026-12-01T15:10:19Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 01, 2026 3:10 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: Looking for a music composer for a new game</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Intersects beta</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809" />
-    <dc:creator>ArugulaZ</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>ArugulaZ</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809</id>
-    <issued>2026-11-30T18:37:04Z</issued>
-    <modified>2026-11-30T18:37:04Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278" target="_blank"&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Nov 30, 2026 6:37 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

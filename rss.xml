@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 15:00:59 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 15:10:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819</link>
+<pubDate>Tue, 01 Dec 2026 15:10:19 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141819#141819</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 01, 2026 3:10 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141819</comments>
+</item>
 <item>
 <title>Development :: Looking for a music composer for a new game</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818</link>
@@ -160,22 +176,6 @@ Posted: Mon Nov 30, 2026 7:38 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141503#141503" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141810</comments>
-</item>
-<item>
-<title>Development :: RE: Intersects beta</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809</link>
-<pubDate>Mon, 30 Nov 2026 18:37:04 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Nov 30, 2026 6:37 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>ArugulaZ</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141809</comments>
 </item>
 </channel>
 </rss>

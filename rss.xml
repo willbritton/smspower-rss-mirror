@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 22:20:31 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:30:44 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Mortal Kombat: Arcade Edition</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141828#141828</link>
+<pubDate>Tue, 01 Dec 2026 22:25:18 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141828#141828</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751&quot; target=&quot;_blank&quot;&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 01, 2026 10:25 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>vebxenon</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141608#141608" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141828</comments>
+</item>
 <item>
 <title>Development :: RE: Emulicious looks fine, but my real SMS glitches on tile updates</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141827#141827</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 01, 2026 3:10 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141819</comments>
-</item>
-<item>
-<title>Development :: Looking for a music composer for a new game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818</link>
-<pubDate>Tue, 01 Dec 2026 14:52:38 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864&quot; target=&quot;_blank&quot;&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-Subject: Looking for a music composer for a new game&lt;br /&gt;
-Posted: Tue Dec 01, 2026 2:52 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>umbe1987</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141818</comments>
 </item>
 </channel>
 </rss>

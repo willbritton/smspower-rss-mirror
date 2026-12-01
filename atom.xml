@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-01T15:30:47Z</modified>
+  <modified>2026-12-01T15:40:32Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: Zilog and Moto Youtube channel</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821"/>
+    <dc:creator>zilogandmoto</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>zilogandmoto</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</id>
+    <issued>2026-12-01T15:39:29Z</issued>
+    <modified>2026-12-01T15:39:29Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13176&quot; target=&quot;_blank&quot;&gt;zilogandmoto&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 01, 2026 3:39 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-01T09:59:20Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
 	Subject: SMS Game Designer v0.0.5: Fix disappearing panels in the events block editor, sound tab and pixel e&lt;br /&gt;Posted: Tue Dec 01, 2026 9:59 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Mega Man 2 for Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141811#141811"/>
-    <dc:creator>SavitarSvit</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>SavitarSvit</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141811#141811</id>
-    <issued>2026-12-01T09:58:04Z</issued>
-    <modified>2026-12-01T09:58:04Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11301&quot; target=&quot;_blank&quot;&gt;SavitarSvit&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 01, 2026 9:58 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

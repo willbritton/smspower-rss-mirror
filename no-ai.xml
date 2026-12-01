@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 15:30:47 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 15:40:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Zilog and Moto Youtube channel</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</link>
+<pubDate>Tue, 01 Dec 2026 15:39:29 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13176" target="_blank"&gt;zilogandmoto&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 01, 2026 3:39 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>zilogandmoto</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=111356#111356" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141821</comments>
+</item>
 <item>
 <title>Development :: RE: suggestions for an 8-direction scrolling game</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141820#141820</link>

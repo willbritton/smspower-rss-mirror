@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 21:30:48 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 21:40:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: Emulicious looks fine, but my real SMS glitches on tile updates</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141826#141826</link>
+<pubDate>Tue, 01 Dec 2026 21:37:34 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141826#141826</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35608&quot; target=&quot;_blank&quot;&gt;leojhon&lt;/a&gt;&lt;br /&gt;
+Subject: Emulicious looks fine, but my real SMS glitches on tile updates&lt;br /&gt;
+Posted: Tue Dec 01, 2026 9:37 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>leojhon</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141826#141826" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141826</comments>
+</item>
 <item>
 <title>Main :: RE: The 20 Best SMS Games (according to Sega Retro)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141825#141825</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 01, 2026 2:46 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141817</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141816#141816</link>
-<pubDate>Tue, 01 Dec 2026 14:30:35 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141816#141816</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 01, 2026 2:30 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141816</comments>
 </item>
 </channel>
 </rss>

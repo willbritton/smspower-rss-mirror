@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 09:50:30 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812</link>
+<pubDate>Tue, 01 Dec 2026 09:59:20 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: SMS Game Designer v0.0.5: Fix disappearing panels in the events block editor, sound tab and pixel e&lt;br /&gt;
+Posted: Tue Dec 01, 2026 9:59 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140876#140876" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141812</comments>
+</item>
 <item>
 <title>Development :: RE: Intersects beta</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141809#141809</link>
@@ -127,38 +143,6 @@ Posted: Mon Nov 30, 2026 3:47 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141803</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141802#141802</link>
-<pubDate>Mon, 30 Nov 2026 15:35:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141802#141802</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15888" target="_blank"&gt;lidnariq&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Nov 30, 2026 3:35 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>lidnariq</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141802</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141801#141801</link>
-<pubDate>Mon, 30 Nov 2026 15:27:35 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141801#141801</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Nov 30, 2026 3:27 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141801</comments>
 </item>
 </channel>
 </rss>

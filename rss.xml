@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 16:50:31 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 17:01:07 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Trading :: RE: Silver Valley by Eruiz - New Batch in 2026 - Fixoid Prod</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141822#141822</link>
+<pubDate>Tue, 01 Dec 2026 16:58:58 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141822#141822</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13322&quot; target=&quot;_blank&quot;&gt;Fixoid&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 01, 2026 4:58 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Fixoid</dc:creator>
+<dc:subject>Trading</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=135051#135051" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141822</comments>
+</item>
 <item>
 <title>Main :: RE: Zilog and Moto Youtube channel</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 01, 2026 1:27 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141813#141813" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141813</comments>
-</item>
-<item>
-<title>Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812</link>
-<pubDate>Tue, 01 Dec 2026 09:59:20 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141812#141812</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: SMS Game Designer v0.0.5: Fix disappearing panels in the events block editor, sound tab and pixel e&lt;br /&gt;
-Posted: Tue Dec 01, 2026 9:59 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140876#140876" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141812</comments>
 </item>
 </channel>
 </rss>

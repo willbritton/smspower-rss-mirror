@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-02T14:50:32Z</modified>
+  <modified>2026-12-02T15:01:02Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141837#141837" />
+    <dc:creator>sverx</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>sverx</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141837#141837</id>
+    <issued>2026-12-02T14:53:09Z</issued>
+    <modified>2026-12-02T14:53:09Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 02, 2026 2:53 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141836#141836" />
@@ -114,22 +130,6 @@
     <modified>2026-12-01T22:25:18Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751" target="_blank"&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 01, 2026 10:25 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Emulicious looks fine, but my real SMS glitches on tile updates</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141827#141827" />
-    <dc:creator>Calindro</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Calindro</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141827#141827</id>
-    <issued>2026-12-01T21:57:21Z</issued>
-    <modified>2026-12-01T21:57:21Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6944" target="_blank"&gt;Calindro&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: Emulicious looks fine, but my real SMS glitches on tile updates&lt;br /&gt;Posted: Tue Dec 01, 2026 9:57 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-02T20:50:35Z</modified>
+  <modified>2026-12-02T21:00:58Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141841#141841"/>
+    <dc:creator>umbe1987</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>umbe1987</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141841#141841</id>
+    <issued>2026-12-02T20:51:07Z</issued>
+    <modified>2026-12-02T20:51:07Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864&quot; target=&quot;_blank&quot;&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 02, 2026 8:51 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Website :: RE: Nov 2026: Updating Site Infrastructure. Report any issues!</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-02T04:46:08Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=30095&quot; target=&quot;_blank&quot;&gt;the60ftatomicman&lt;/a&gt;&lt;br /&gt;
 	Subject: [AI][MOD] GG Shinobi Password System&lt;br /&gt;Posted: Wed Dec 02, 2026 4:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141831#141831"/>
-    <dc:creator>the60ftatomicman</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>the60ftatomicman</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141831#141831</id>
-    <issued>2026-12-02T04:41:23Z</issued>
-    <modified>2026-12-02T04:41:23Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=30095&quot; target=&quot;_blank&quot;&gt;the60ftatomicman&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 02, 2026 4:41 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

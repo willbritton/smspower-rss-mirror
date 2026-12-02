@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-02T17:30:48Z</modified>
+  <modified>2026-12-02T17:40:36Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM] Action Fighter</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141838#141838"/>
+    <dc:creator>ian</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>ian</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141838#141838</id>
+    <issued>2026-12-02T17:33:31Z</issued>
+    <modified>2026-12-02T17:33:31Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=604&quot; target=&quot;_blank&quot;&gt;ian&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 02, 2026 5:33 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-01T22:43:34Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Subject: Update&lt;br /&gt;Posted: Tue Dec 01, 2026 10:43 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Mortal Kombat: Arcade Edition</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141828#141828"/>
-    <dc:creator>vebxenon</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>vebxenon</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141828#141828</id>
-    <issued>2026-12-01T22:25:18Z</issued>
-    <modified>2026-12-01T22:25:18Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751&quot; target=&quot;_blank&quot;&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 01, 2026 10:25 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

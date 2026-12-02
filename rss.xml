@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 04:40:33 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:50:30 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [AI][MOD] GG Shinobi Password System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141832#141832</link>
+<pubDate>Wed, 02 Dec 2026 04:46:08 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141832#141832</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=30095&quot; target=&quot;_blank&quot;&gt;the60ftatomicman&lt;/a&gt;&lt;br /&gt;
+Subject: [AI][MOD] GG Shinobi Password System&lt;br /&gt;
+Posted: Wed Dec 02, 2026 4:46 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>the60ftatomicman</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141832#141832" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141832</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141831#141831</link>
+<pubDate>Wed, 02 Dec 2026 04:41:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141831#141831</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=30095&quot; target=&quot;_blank&quot;&gt;the60ftatomicman&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 02, 2026 4:41 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>the60ftatomicman</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141831</comments>
+</item>
 <item>
 <title>Development :: RE: Mortal Kombat: Arcade Edition</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141830#141830</link>
@@ -144,38 +176,6 @@ Posted: Tue Dec 01, 2026 5:57 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141503#141503" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141823</comments>
-</item>
-<item>
-<title>Trading :: RE: Silver Valley by Eruiz - New Batch in 2026 - Fixoid Prod</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141822#141822</link>
-<pubDate>Tue, 01 Dec 2026 16:58:58 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141822#141822</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13322&quot; target=&quot;_blank&quot;&gt;Fixoid&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 01, 2026 4:58 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Fixoid</dc:creator>
-<dc:subject>Trading</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=135051#135051" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141822</comments>
-</item>
-<item>
-<title>Main :: RE: Zilog and Moto Youtube channel</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</link>
-<pubDate>Tue, 01 Dec 2026 15:39:29 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141821#141821</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=13176&quot; target=&quot;_blank&quot;&gt;zilogandmoto&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 01, 2026 3:39 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>zilogandmoto</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=111356#111356" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141821</comments>
 </item>
 </channel>
 </rss>

@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 09:00:56 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 09:10:39 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141853#141853</link>
+<pubDate>Thu, 03 Dec 2026 09:07:39 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141853#141853</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864&quot; target=&quot;_blank&quot;&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 03, 2026 9:07 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>umbe1987</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141853</comments>
+</item>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141852#141852</link>
+<pubDate>Thu, 03 Dec 2026 09:01:24 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141852#141852</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 03, 2026 9:01 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141852</comments>
+</item>
 <item>
 <title>Development :: RE: suggestions for an 8-direction scrolling game</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141851#141851</link>
@@ -144,38 +176,6 @@ Posted: Thu Dec 03, 2026 5:22 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141844</comments>
-</item>
-<item>
-<title>Music :: Streets of Rage 1 and 2 seem to target 50Hz</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141843#141843</link>
-<pubDate>Thu, 03 Dec 2026 04:51:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141843#141843</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17603&quot; target=&quot;_blank&quot;&gt;bofner&lt;/a&gt;&lt;br /&gt;
-Subject: Streets of Rage 1 and 2 seem to target 50Hz&lt;br /&gt;
-Posted: Thu Dec 03, 2026 4:51 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>bofner</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141843#141843" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141843</comments>
-</item>
-<item>
-<title>Website :: RE: Nov 2026: Updating Site Infrastructure. Report any issues!</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141842#141842</link>
-<pubDate>Thu, 03 Dec 2026 00:49:59 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141842#141842</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=115&quot; target=&quot;_blank&quot;&gt;Tom&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 03, 2026 12:49 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Tom</dc:creator>
-<dc:subject>Website</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141594#141594" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141842</comments>
 </item>
 </channel>
 </rss>

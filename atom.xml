@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-03T14:40:34Z</modified>
+  <modified>2026-12-03T14:50:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141864#141864"/>
+    <dc:creator>The Virtual Constructs</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>The Virtual Constructs</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141864#141864</id>
+    <issued>2026-12-03T14:44:21Z</issued>
+    <modified>2026-12-03T14:44:21Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33276&quot; target=&quot;_blank&quot;&gt;The Virtual Constructs&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 03, 2026 2:44 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Aladdin</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-03T09:43:05Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
 	Subject: Death Race SG (0.0)&lt;br /&gt;Posted: Thu Dec 03, 2026 9:43 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141854#141854"/>
-    <dc:creator>Maztr_0n</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maztr_0n</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141854#141854</id>
-    <issued>2026-12-03T09:19:28Z</issued>
-    <modified>2026-12-03T09:19:28Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 03, 2026 9:19 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

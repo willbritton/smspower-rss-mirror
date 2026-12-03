@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 05:20:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 05:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: New Sega Master System mini Console November 2026</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844</link>
+<pubDate>Thu, 03 Dec 2026 05:22:43 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33276" target="_blank"&gt;The Virtual Constructs&lt;/a&gt;&lt;br /&gt;
+Subject: New Sega Master System mini Console November 2026&lt;br /&gt;
+Posted: Thu Dec 03, 2026 5:22 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>The Virtual Constructs</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141844</comments>
+</item>
 <item>
 <title>Music :: Streets of Rage 1 and 2 seem to target 50Hz</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141843#141843</link>
@@ -143,22 +159,6 @@ Posted: Wed Dec 02, 2026 9:13 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141835</comments>
-</item>
-<item>
-<title>Development :: RE: Considerations regarding the FrugalMapper design</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141834#141834</link>
-<pubDate>Wed, 02 Dec 2026 08:34:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141834#141834</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 02, 2026 8:34 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=137511#137511" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141834</comments>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-03T12:10:37Z</modified>
+  <modified>2026-12-03T12:20:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Mortal Kombat: Arcade Edition</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141861#141861" />
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141861#141861</id>
+    <issued>2026-12-03T12:12:33Z</issued>
+    <modified>2026-12-03T12:12:33Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 03, 2026 12:12 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Considerations regarding the FrugalMapper design</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141860#141860" />
@@ -146,22 +162,6 @@
     <modified>2026-12-03T09:01:24Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 03, 2026 9:01 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141851#141851" />
-    <dc:creator>umbe1987</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>umbe1987</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141851#141851</id>
-    <issued>2026-12-03T08:48:42Z</issued>
-    <modified>2026-12-03T08:48:42Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 03, 2026 8:48 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

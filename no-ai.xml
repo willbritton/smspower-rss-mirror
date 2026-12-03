@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 12:20:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:30:53 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [VGM pack] Aladdin</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141863#141863</link>
+<pubDate>Thu, 03 Dec 2026 12:22:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141863#141863</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: SMS versions&lt;br /&gt;
+Posted: Thu Dec 03, 2026 12:22 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139001#139001" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141863</comments>
+</item>
+<item>
+<title>Development :: RE: New Sega Master System mini Console November 2026</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141862#141862</link>
+<pubDate>Thu, 03 Dec 2026 12:21:55 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141862#141862</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826" target="_blank"&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 03, 2026 12:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>mateusbond</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141862</comments>
+</item>
 <item>
 <title>Development :: RE: Mortal Kombat: Arcade Edition</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141861#141861</link>
@@ -143,38 +175,6 @@ Posted: Thu Dec 03, 2026 9:19 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141854</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141853#141853</link>
-<pubDate>Thu, 03 Dec 2026 09:07:39 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141853#141853</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 03, 2026 9:07 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>umbe1987</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141853</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141852#141852</link>
-<pubDate>Thu, 03 Dec 2026 09:01:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141852#141852</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 03, 2026 9:01 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141852</comments>
 </item>
 </channel>
 </rss>

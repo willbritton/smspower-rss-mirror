@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-04T16:40:33Z</modified>
+  <modified>2026-12-04T16:50:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141877#141877" />
+    <dc:creator>EnricoPallazzo</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>EnricoPallazzo</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141877#141877</id>
+    <issued>2026-12-04T16:40:40Z</issued>
+    <modified>2026-12-04T16:40:40Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31904" target="_blank"&gt;EnricoPallazzo&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 04, 2026 4:40 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Game Gear to Master System hacks</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141876#141876" />
@@ -130,22 +146,6 @@
     <modified>2026-12-03T16:55:02Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5704" target="_blank"&gt;Youloute&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 03, 2026 4:55 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141867#141867" />
-    <dc:creator>haroldoop</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>haroldoop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141867#141867</id>
-    <issued>2026-12-03T16:07:42Z</issued>
-    <modified>2026-12-03T16:07:42Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: Death Race SG (0.0)&lt;br /&gt;Posted: Thu Dec 03, 2026 4:07 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

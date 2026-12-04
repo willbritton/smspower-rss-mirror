@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-04T19:01:00Z</modified>
+  <modified>2026-12-04T19:10:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141880#141880" />
+    <dc:creator>Gudako12</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Gudako12</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141880#141880</id>
+    <issued>2026-12-04T19:05:22Z</issued>
+    <modified>2026-12-04T19:05:22Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284" target="_blank"&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 04, 2026 7:05 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: The 20 Best SMS Games (according to Sega Retro)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141878#141878" />
@@ -114,22 +130,6 @@
     <modified>2026-12-04T09:39:03Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 04, 2026 9:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: Sonic 2 auto demo GG DASM</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141870#141870" />
-    <dc:creator>4e4e4e4e4e</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>4e4e4e4e4e</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141870#141870</id>
-    <issued>2026-12-03T20:47:16Z</issued>
-    <modified>2026-12-03T20:47:16Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35609" target="_blank"&gt;4e4e4e4e4e&lt;/a&gt;&lt;br /&gt;
-	Subject: Sonic 2 auto demo GG DASM&lt;br /&gt;Posted: Thu Dec 03, 2026 8:47 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

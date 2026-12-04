@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-04T22:40:31Z</modified>
+  <modified>2026-12-04T22:50:33Z</modified>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141879#141879" />
@@ -21,20 +21,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Warlord new game for Sega Master System!</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141875#141875" />
-    <dc:creator>AS_Games</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>AS_Games</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141875#141875</id>
-    <issued>2026-12-04T16:01:06Z</issued>
-    <modified>2026-12-04T16:01:06Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35585" target="_blank"&gt;AS_Games&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 04, 2026 4:01 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

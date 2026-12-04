@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 16:00:58 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 16:10:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -159,22 +159,6 @@ Posted: Thu Dec 03, 2026 3:41 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=611#611" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141866</comments>
-</item>
-<item>
-<title>Development :: RE: Intersects beta</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141865#141865</link>
-<pubDate>Thu, 03 Dec 2026 14:54:26 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141865#141865</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278" target="_blank"&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 03, 2026 2:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>ArugulaZ</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141865</comments>
 </item>
 </channel>
 </rss>

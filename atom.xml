@@ -8,7 +8,41 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-05T11:40:31Z</modified>
+  <modified>2026-12-05T11:50:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Jungle Demo</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141892#141892"/>
+    <dc:creator>segarule</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>segarule</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141892#141892</id>
+    <issued>2026-12-05T11:44:23Z</issued>
+    <modified>2026-12-05T11:44:23Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 05, 2026 11:44 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141891#141891"/>
+    <dc:creator>segarule</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>segarule</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141891#141891</id>
+    <issued>2026-12-05T11:42:05Z</issued>
+    <modified>2026-12-05T11:42:05Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 05, 2026 11:42 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: Ports created by [AI]</title>
     <link rel="alternate" type="text/html"
@@ -142,40 +176,6 @@
     <modified>2026-12-04T20:29:31Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 04, 2026 8:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Intersects beta</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141882#141882"/>
-    <dc:creator>ArugulaZ</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>ArugulaZ</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141882#141882</id>
-    <issued>2026-12-04T20:24:46Z</issued>
-    <modified>2026-12-04T20:24:46Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 04, 2026 8:24 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Intersects beta</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141881#141881"/>
-    <dc:creator>mateusbond</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>mateusbond</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141881#141881</id>
-    <issued>2026-12-04T19:45:20Z</issued>
-    <modified>2026-12-04T19:45:20Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826&quot; target=&quot;_blank&quot;&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 04, 2026 7:45 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

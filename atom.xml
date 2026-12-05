@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-05T00:10:32Z</modified>
+  <modified>2026-12-05T00:20:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141886#141886"/>
+    <dc:creator>bofner</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>bofner</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141886#141886</id>
+    <issued>2026-12-05T00:20:12Z</issued>
+    <modified>2026-12-05T00:20:12Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17603&quot; target=&quot;_blank&quot;&gt;bofner&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 05, 2026 12:20 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Wonder Boy III</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-04T16:40:40Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31904&quot; target=&quot;_blank&quot;&gt;EnricoPallazzo&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 04, 2026 4:40 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Game Gear to Master System hacks</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141876#141876"/>
-    <dc:creator>RequestAHack</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>RequestAHack</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141876#141876</id>
-    <issued>2026-12-04T16:13:45Z</issued>
-    <modified>2026-12-04T16:13:45Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35610&quot; target=&quot;_blank&quot;&gt;RequestAHack&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 04, 2026 4:13 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

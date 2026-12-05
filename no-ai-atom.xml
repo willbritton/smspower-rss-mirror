@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-05T17:20:34Z</modified>
+  <modified>2026-12-05T17:30:48Z</modified>
   <entry>
     <title mode="escaped">Music :: [VGM pack] Alex Kidd: The Lost Stars</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141894#141894" />
@@ -85,20 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141886#141886" />
-    <dc:creator>bofner</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>bofner</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141886#141886</id>
-    <issued>2026-12-05T00:20:12Z</issued>
-    <modified>2026-12-05T00:20:12Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17603" target="_blank"&gt;bofner&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 05, 2026 12:20 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

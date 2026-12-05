@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-05T08:30:47Z</modified>
+  <modified>2026-12-05T08:40:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141888#141888" />
+    <dc:creator>Tom</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Tom</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141888#141888</id>
+    <issued>2026-12-05T08:33:45Z</issued>
+    <modified>2026-12-05T08:33:45Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=115" target="_blank"&gt;Tom&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 05, 2026 8:33 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141886#141886" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: The 20 Best SMS Games (according to Sega Retro)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141878#141878" />
-    <dc:creator>edwithmj</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>edwithmj</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141878#141878</id>
-    <issued>2026-12-04T17:52:49Z</issued>
-    <modified>2026-12-04T17:52:49Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6464" target="_blank"&gt;edwithmj&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 04, 2026 5:52 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

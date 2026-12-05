@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 15:20:31 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 15:30:43 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Warlord new game for Sega Master System!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141895#141895</link>
+<pubDate>Sat, 05 Dec 2026 15:21:12 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141895#141895</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 05, 2026 3:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>sverx</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141517#141517" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141895</comments>
+</item>
 <item>
 <title>Music :: [VGM pack] Alex Kidd: The Lost Stars</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141894#141894</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 04, 2026 10:44 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=58621#58621" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141885</comments>
-</item>
-<item>
-<title>Development :: RE: Intersects beta</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141884#141884</link>
-<pubDate>Fri, 04 Dec 2026 22:06:23 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141884#141884</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826&quot; target=&quot;_blank&quot;&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 04, 2026 10:06 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>mateusbond</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141884</comments>
 </item>
 </channel>
 </rss>

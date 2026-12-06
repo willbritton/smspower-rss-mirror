@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 13:00:52 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 13:10:30 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141917#141917</link>
+<pubDate>Sun, 06 Dec 2026 13:08:48 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141917#141917</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: Dungeon Editor SMS v1.2.0: Implement title screen images, editing of background and frame tiles, cu&lt;br /&gt;
+Posted: Sun Dec 06, 2026 1:08 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141768#141768" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141917</comments>
+</item>
 <item>
 <title>Made By AI :: [AI] Battlesuits port for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141916#141916</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 06, 2026 1:10 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141503#141503" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141904</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Alex Kidd: The Lost Stars</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141903#141903</link>
-<pubDate>Sat, 05 Dec 2026 22:53:05 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141903#141903</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: Re-ripped 60Hz PSG and FM packs&lt;br /&gt;
-Posted: Sat Dec 05, 2026 10:53 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141894#141894" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141903</comments>
 </item>
 </channel>
 </rss>

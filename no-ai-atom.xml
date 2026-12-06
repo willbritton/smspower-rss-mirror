@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-06T09:20:31Z</modified>
+  <modified>2026-12-06T09:30:41Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Mortal Kombat: Arcade Edition</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141911#141911" />
+    <dc:creator>KnightWarrior</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>KnightWarrior</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141911#141911</id>
+    <issued>2026-12-06T09:24:06Z</issued>
+    <modified>2026-12-06T09:24:06Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2297" target="_blank"&gt;KnightWarrior&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 06, 2026 9:24 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141910#141910" />
@@ -133,4 +149,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

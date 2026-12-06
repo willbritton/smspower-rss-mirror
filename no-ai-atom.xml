@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-06T22:10:30Z</modified>
+  <modified>2026-12-06T22:20:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Jungle Demo</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922" />
+    <dc:creator>Gudako12</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Gudako12</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922</id>
+    <issued>2026-12-06T22:20:24Z</issued>
+    <modified>2026-12-06T22:20:24Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284" target="_blank"&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 06, 2026 10:20 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141920#141920" />
@@ -98,22 +114,6 @@
     <modified>2026-12-06T07:39:27Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 06, 2026 7:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141907#141907" />
-    <dc:creator>AtariBorn</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>AtariBorn</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141907#141907</id>
-    <issued>2026-12-06T06:58:45Z</issued>
-    <modified>2026-12-06T06:58:45Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 06, 2026 6:58 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

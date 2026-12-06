@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:00:50 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:10:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [AI] Battlesuits port for Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141916#141916</link>
+<pubDate>Sun, 06 Dec 2026 12:10:26 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141916#141916</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Battlesuits port for Sega Master System&lt;br /&gt;
+Posted: Sun Dec 06, 2026 12:10 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141916#141916" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141916</comments>
+</item>
 <item>
 <title>Main :: RE: SMS vs Genesis Controller</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141915#141915</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 06, 2026 6:58 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141907</comments>
-</item>
-<item>
-<title>Development :: RE: Castlevania 2 Demo</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141906#141906</link>
-<pubDate>Sun, 06 Dec 2026 06:30:10 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141906#141906</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 06, 2026 6:30 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>AtariBorn</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132305#132305" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141906</comments>
 </item>
 </channel>
 </rss>

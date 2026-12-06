@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-06T20:40:31Z</modified>
+  <modified>2026-12-06T20:50:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141920#141920"/>
+    <dc:creator>AtariBorn</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>AtariBorn</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141920#141920</id>
+    <issued>2026-12-06T20:49:19Z</issued>
+    <modified>2026-12-06T20:49:19Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 06, 2026 8:49 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-06T06:30:10Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 06, 2026 6:30 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Castlevania 2 Demo</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141905#141905"/>
-    <dc:creator>EnricoPallazzo</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>EnricoPallazzo</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141905#141905</id>
-    <issued>2026-12-06T02:18:50Z</issued>
-    <modified>2026-12-06T02:18:50Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31904&quot; target=&quot;_blank&quot;&gt;EnricoPallazzo&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 06, 2026 2:18 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

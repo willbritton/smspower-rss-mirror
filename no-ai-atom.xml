@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-07T17:50:38Z</modified>
+  <modified>2026-12-07T18:00:56Z</modified>
+  <entry>
+    <title mode="escaped">Music :: [VGM pack] Alien Storm</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933" />
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933</id>
+    <issued>2026-12-07T17:51:15Z</issued>
+    <modified>2026-12-07T17:51:15Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: [VGM pack] Alien Storm&lt;br /&gt;Posted: Mon Dec 07, 2026 5:51 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141932#141932" />
@@ -146,22 +162,6 @@
     <modified>2026-12-07T04:49:08Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Dec 07, 2026 4:49 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
-    <dc:creator>nanochess</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>nanochess</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923</id>
-    <issued>2026-12-07T04:46:41Z</issued>
-    <modified>2026-12-07T04:46:41Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-	Subject: CVBasic v0.9.3 released! Now with support for Sega Game Gear!&lt;br /&gt;Posted: Mon Dec 07, 2026 4:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

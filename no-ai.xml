@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 09:10:31 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:20:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: New Sega Master System mini Console November 2026</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141926#141926</link>
+<pubDate>Mon, 07 Dec 2026 09:12:27 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141926#141926</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=186" target="_blank"&gt;D&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 07, 2026 9:12 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>D</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141926</comments>
+</item>
 <item>
 <title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141925#141925</link>
@@ -111,22 +127,6 @@ Posted: Sun Dec 06, 2026 9:24 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141608#141608" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141911</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141910#141910</link>
-<pubDate>Sun, 06 Dec 2026 08:23:45 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141910#141910</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 06, 2026 8:23 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>badcomputer</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141910</comments>
 </item>
 </channel>
 </rss>

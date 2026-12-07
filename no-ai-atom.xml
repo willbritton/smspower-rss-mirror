@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-07T14:20:34Z</modified>
+  <modified>2026-12-07T14:30:49Z</modified>
+  <entry>
+    <title mode="escaped">Development :: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+    <dc:creator>CityAceE</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>CityAceE</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927</id>
+    <issued>2026-12-07T14:28:34Z</issued>
+    <modified>2026-12-07T14:28:34Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613" target="_blank"&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+	Subject: x80cc - a new C23 compiler for the Master System, faster than SDCC&lt;br /&gt;Posted: Mon Dec 07, 2026 2:28 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141926#141926" />
@@ -101,20 +117,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Mortal Kombat: Arcade Edition</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141911#141911" />
-    <dc:creator>KnightWarrior</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>KnightWarrior</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141911#141911</id>
-    <issued>2026-12-06T09:24:06Z</issued>
-    <modified>2026-12-06T09:24:06Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2297" target="_blank"&gt;KnightWarrior&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 06, 2026 9:24 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

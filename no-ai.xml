@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 08:00:52 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:10:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -65,22 +65,6 @@ Posted: Mon Dec 07, 2026 4:46 am (GMT 0)&lt;br /&gt;
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141923</comments>
 </item>
 <item>
-<title>Development :: RE: Jungle Demo</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922</link>
-<pubDate>Sun, 06 Dec 2026 22:20:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284" target="_blank"&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 06, 2026 10:20 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Gudako12</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=133829#133829" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141922</comments>
-</item>
-<item>
 <title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141920#141920</link>
 <pubDate>Sun, 06 Dec 2026 20:49:19 GMT</pubDate>
@@ -127,6 +111,22 @@ Posted: Sun Dec 06, 2026 9:24 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141608#141608" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141911</comments>
+</item>
+<item>
+<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141910#141910</link>
+<pubDate>Sun, 06 Dec 2026 08:23:45 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141910#141910</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 06, 2026 8:23 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141910</comments>
 </item>
 </channel>
 </rss>

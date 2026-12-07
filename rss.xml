@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:40:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:50:29 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924</link>
+<pubDate>Mon, 07 Dec 2026 04:49:08 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 07, 2026 4:49 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>nanochess</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141924</comments>
+</item>
+<item>
+<title>Development :: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923</link>
+<pubDate>Mon, 07 Dec 2026 04:46:41 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+Subject: CVBasic v0.9.3 released! Now with support for Sega Game Gear!&lt;br /&gt;
+Posted: Mon Dec 07, 2026 4:46 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>nanochess</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141923</comments>
+</item>
 <item>
 <title>Development :: RE: Jungle Demo</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922</link>
@@ -144,38 +176,6 @@ Posted: Sun Dec 06, 2026 8:23 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141910</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141909#141909</link>
-<pubDate>Sun, 06 Dec 2026 07:41:51 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141909#141909</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 06, 2026 7:41 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>AtariBorn</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141909</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141908#141908</link>
-<pubDate>Sun, 06 Dec 2026 07:39:27 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141908#141908</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411&quot; target=&quot;_blank&quot;&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 06, 2026 7:39 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Kagesan</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141908</comments>
 </item>
 </channel>
 </rss>

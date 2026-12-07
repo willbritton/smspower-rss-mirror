@@ -4,7 +4,39 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-07T04:40:36Z</modified>
+  <modified>2026-12-07T04:50:30Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924" />
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924</id>
+    <issued>2026-12-07T04:49:08Z</issued>
+    <modified>2026-12-07T04:49:08Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 07, 2026 4:49 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Development :: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923</id>
+    <issued>2026-12-07T04:46:41Z</issued>
+    <modified>2026-12-07T04:46:41Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Subject: CVBasic v0.9.3 released! Now with support for Sega Game Gear!&lt;br /&gt;Posted: Mon Dec 07, 2026 4:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Jungle Demo</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141922#141922" />
@@ -82,38 +114,6 @@
     <modified>2026-12-06T08:23:45Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 06, 2026 8:23 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141909#141909" />
-    <dc:creator>AtariBorn</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>AtariBorn</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141909#141909</id>
-    <issued>2026-12-06T07:41:51Z</issued>
-    <modified>2026-12-06T07:41:51Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 06, 2026 7:41 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: [WIP] Switchblade (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141908#141908" />
-    <dc:creator>Kagesan</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Kagesan</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141908#141908</id>
-    <issued>2026-12-06T07:39:27Z</issued>
-    <modified>2026-12-06T07:39:27Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 06, 2026 7:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

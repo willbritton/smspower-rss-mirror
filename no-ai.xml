@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 19:33:34 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 19:40:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [PCB] SMS cartridge with slot1 &amp; 2 in DIP format (easy hand soldering)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141935#141935</link>
+<pubDate>Mon, 07 Dec 2026 19:36:54 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141935#141935</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=150" target="_blank"&gt;Sinistral&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 07, 2026 7:36 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Sinistral</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132951#132951" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141935</comments>
+</item>
 <item>
 <title>Music :: [VGM pack] Alien Storm</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933</link>
@@ -143,38 +159,6 @@ Posted: Mon Dec 07, 2026 9:12 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141926</comments>
-</item>
-<item>
-<title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141925#141925</link>
-<pubDate>Mon, 07 Dec 2026 07:32:39 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141925#141925</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284" target="_blank"&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 07, 2026 7:32 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Gudako12</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141925</comments>
-</item>
-<item>
-<title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924</link>
-<pubDate>Mon, 07 Dec 2026 04:49:08 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141924#141924</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 07, 2026 4:49 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>nanochess</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141924</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,41 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-07T16:40:37Z</modified>
+  <modified>2026-12-07T16:50:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141930#141930"/>
+    <dc:creator>CityAceE</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>CityAceE</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141930#141930</id>
+    <issued>2026-12-07T16:42:44Z</issued>
+    <modified>2026-12-07T16:42:44Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 07, 2026 4:42 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141929#141929"/>
+    <dc:creator>toxa</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>toxa</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141929#141929</id>
+    <issued>2026-12-07T16:41:08Z</issued>
+    <modified>2026-12-07T16:41:08Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
+	Subject: Re: x80cc - a new C23 compiler for the Master System, faster than SDCC&lt;br /&gt;Posted: Mon Dec 07, 2026 4:41 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
     <link rel="alternate" type="text/html"
@@ -142,40 +176,6 @@
     <modified>2026-12-06T20:49:19Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 06, 2026 8:49 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: SMS Game Designer: create Master System and SG-1000 games with a visual tool</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141919#141919"/>
-    <dc:creator>toxa</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>toxa</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141919#141919</id>
-    <issued>2026-12-06T17:58:20Z</issued>
-    <modified>2026-12-06T17:58:20Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: SMS Game Designer: create Master System and SG-1000 games with a visual tool&lt;br /&gt;Posted: Sun Dec 06, 2026 5:58 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] SMS Dungeon Editor: make first person dungeons for the Sega Master System with a visual editor.</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141917#141917"/>
-    <dc:creator>haroldoop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>haroldoop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141917#141917</id>
-    <issued>2026-12-06T13:08:48Z</issued>
-    <modified>2026-12-06T13:08:48Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-	Subject: Dungeon Editor SMS v1.2.0: Implement title screen images, editing of background and frame tiles, cu&lt;br /&gt;Posted: Sun Dec 06, 2026 1:08 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

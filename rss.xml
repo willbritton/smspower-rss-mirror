@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 11:20:32 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 11:30:51 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,70 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Unreleased/Rumoured SMS Games</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944</link>
+<pubDate>Tue, 08 Dec 2026 11:25:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34&quot; target=&quot;_blank&quot;&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 08, 2026 11:25 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>PrOfUnD Darkness</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141944</comments>
+</item>
+<item>
+<title>Main :: You know what I like about the Master System?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943</link>
+<pubDate>Tue, 08 Dec 2026 11:22:47 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
+Subject: You know what I like about the Master System?&lt;br /&gt;
+Posted: Tue Dec 08, 2026 11:22 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>ArugulaZ</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141943</comments>
+</item>
+<item>
+<title>Music :: RE: [VGM pack] Alex Kidd in Miracle World</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141942#141942</link>
+<pubDate>Tue, 08 Dec 2026 11:21:59 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141942#141942</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34&quot; target=&quot;_blank&quot;&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 08, 2026 11:21 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>PrOfUnD Darkness</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141869#141869" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141942</comments>
+</item>
+<item>
+<title>Development :: RE: Jungle Demo</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141941#141941</link>
+<pubDate>Tue, 08 Dec 2026 11:20:56 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141941#141941</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 08, 2026 11:20 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>segarule</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=133829#133829" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141941</comments>
+</item>
 <item>
 <title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141940#141940</link>
@@ -112,70 +176,6 @@ Posted: Mon Dec 07, 2026 7:34 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141503#141503" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141934</comments>
-</item>
-<item>
-<title>Music :: [VGM pack] Alien Storm</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933</link>
-<pubDate>Mon, 07 Dec 2026 17:51:15 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: [VGM pack] Alien Storm&lt;br /&gt;
-Posted: Mon Dec 07, 2026 5:51 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141933#141933" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141933</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141932#141932</link>
-<pubDate>Mon, 07 Dec 2026 17:20:38 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141932#141932</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 07, 2026 5:20 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>toxa</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141932</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141931#141931</link>
-<pubDate>Mon, 07 Dec 2026 16:54:04 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141931#141931</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 07, 2026 4:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>CityAceE</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141931</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141930#141930</link>
-<pubDate>Mon, 07 Dec 2026 16:42:44 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141930#141930</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 07, 2026 4:42 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>CityAceE</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141930</comments>
 </item>
 </channel>
 </rss>

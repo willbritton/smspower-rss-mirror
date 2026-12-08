@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 23:30:50 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:40:29 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: The 20 Best SMS Games (according to Sega Retro)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141954#141954</link>
+<pubDate>Tue, 08 Dec 2026 23:39:53 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141954#141954</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35614" target="_blank"&gt;Alan_Sheff&lt;/a&gt;&lt;br /&gt;
+Subject: Re: The 20 Best SMS Games (according to Sega Retro)&lt;br /&gt;
+Posted: Tue Dec 08, 2026 11:39 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Alan_Sheff</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141214#141214" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141954</comments>
+</item>
+<item>
+<title>Main :: RE: You know what I like about the Master System?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141953#141953</link>
+<pubDate>Tue, 08 Dec 2026 23:39:29 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141953#141953</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35614" target="_blank"&gt;Alan_Sheff&lt;/a&gt;&lt;br /&gt;
+Subject: Re: You know what I like about the Master System?&lt;br /&gt;
+Posted: Tue Dec 08, 2026 11:39 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Alan_Sheff</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141953</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM pack] Alex Kidd in Miracle World</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141951#141951</link>
@@ -95,38 +127,6 @@ Posted: Tue Dec 08, 2026 2:19 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141945</comments>
-</item>
-<item>
-<title>Main :: RE: Unreleased/Rumoured SMS Games</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944</link>
-<pubDate>Tue, 08 Dec 2026 11:25:49 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34" target="_blank"&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 08, 2026 11:25 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>PrOfUnD Darkness</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141944</comments>
-</item>
-<item>
-<title>Main :: You know what I like about the Master System?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943</link>
-<pubDate>Tue, 08 Dec 2026 11:22:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278" target="_blank"&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-Subject: You know what I like about the Master System?&lt;br /&gt;
-Posted: Tue Dec 08, 2026 11:22 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>ArugulaZ</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141943</comments>
 </item>
 </channel>
 </rss>

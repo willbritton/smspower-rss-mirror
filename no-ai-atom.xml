@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-09T16:30:50Z</modified>
+  <modified>2026-12-09T16:40:38Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141961#141961" />
+    <dc:creator>undeveloper</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>undeveloper</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141961#141961</id>
+    <issued>2026-12-09T16:31:22Z</issued>
+    <modified>2026-12-09T16:31:22Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 09, 2026 4:31 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Altered Beast</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: You know what I like about the Master System?</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141949#141949" />
-    <dc:creator>AtariBorn</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>AtariBorn</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141949#141949</id>
-    <issued>2026-12-08T20:26:32Z</issued>
-    <modified>2026-12-08T20:26:32Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 08, 2026 8:26 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

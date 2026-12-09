@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 16:30:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:40:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141961#141961</link>
+<pubDate>Wed, 09 Dec 2026 16:31:22 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141961#141961</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 4:31 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>undeveloper</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141961</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM pack] Altered Beast</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960</link>
@@ -127,22 +143,6 @@ Posted: Tue Dec 08, 2026 10:21 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141869#141869" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141951</comments>
-</item>
-<item>
-<title>Main :: RE: You know what I like about the Master System?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141949#141949</link>
-<pubDate>Tue, 08 Dec 2026 20:26:32 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141949#141949</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 08, 2026 8:26 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>AtariBorn</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141949</comments>
 </item>
 </channel>
 </rss>

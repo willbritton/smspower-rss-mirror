@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-09T17:40:36Z</modified>
+  <modified>2026-12-09T17:50:38Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141964#141964"/>
+    <dc:creator>CityAceE</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>CityAceE</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141964#141964</id>
+    <issued>2026-12-09T17:47:38Z</issued>
+    <modified>2026-12-09T17:47:38Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 09, 2026 5:47 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Tools made by AI</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-09T10:44:09Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Wed Dec 09, 2026 10:44 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Mega Man 2 for Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141952#141952"/>
-    <dc:creator>josemcsantos</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>josemcsantos</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141952#141952</id>
-    <issued>2026-12-08T22:46:15Z</issued>
-    <modified>2026-12-08T22:46:15Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35578&quot; target=&quot;_blank&quot;&gt;josemcsantos&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 08, 2026 10:46 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

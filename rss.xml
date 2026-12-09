@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:20:31 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:30:47 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: Title: [Release] Master Pong - a 1-4 paddle Pong for the SMS (devkitSMS + AI)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141969#141969</link>
+<pubDate>Wed, 09 Dec 2026 18:26:43 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141969#141969</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35612&quot; target=&quot;_blank&quot;&gt;deabits&lt;/a&gt;&lt;br /&gt;
+Subject: Title: [Release] Master Pong - a 1-4 paddle Pong for the SMS (devkitSMS + AI)&lt;br /&gt;
+Posted: Wed Dec 09, 2026 6:26 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>deabits</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141969#141969" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141969</comments>
+</item>
+<item>
+<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968</link>
+<pubDate>Wed, 09 Dec 2026 18:21:32 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 6:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>CityAceE</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141968</comments>
+</item>
 <item>
 <title>Development :: RE: Tools made by AI</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141967#141967</link>
@@ -144,38 +176,6 @@ Posted: Wed Dec 09, 2026 4:06 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=59214#59214" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141960</comments>
-</item>
-<item>
-<title>Development :: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959</link>
-<pubDate>Wed, 09 Dec 2026 15:55:39 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: Tools made by AI&lt;br /&gt;
-Posted: Wed Dec 09, 2026 3:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141959</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Altered Beast</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141958#141958</link>
-<pubDate>Wed, 09 Dec 2026 15:00:25 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141958#141958</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: 50Hz version&lt;br /&gt;
-Posted: Wed Dec 09, 2026 3:00 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=59214#59214" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141958</comments>
 </item>
 </channel>
 </rss>

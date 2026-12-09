@@ -4,23 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-09T18:50:30Z</modified>
-  <entry>
-    <title mode="escaped">Made By AI :: Title: [Release] Master Pong - a 1-4 paddle Pong for the SMS (devkitSMS + AI)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141969#141969" />
-    <dc:creator>deabits</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>deabits</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141969#141969</id>
-    <issued>2026-12-09T18:26:43Z</issued>
-    <modified>2026-12-09T18:26:43Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35612" target="_blank"&gt;deabits&lt;/a&gt;&lt;br /&gt;
-	Subject: Title: [Release] Master Pong - a 1-4 paddle Pong for the SMS (devkitSMS + AI)&lt;br /&gt;Posted: Wed Dec 09, 2026 6:26 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
+  <modified>2026-12-09T19:00:57Z</modified>
   <entry>
     <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968" />

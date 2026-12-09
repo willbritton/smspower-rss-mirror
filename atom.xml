@@ -8,7 +8,41 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-09T10:40:34Z</modified>
+  <modified>2026-12-09T10:50:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141956#141956"/>
+    <dc:creator>badcomputer</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>badcomputer</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141956#141956</id>
+    <issued>2026-12-09T10:46:04Z</issued>
+    <modified>2026-12-09T10:46:04Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 09, 2026 10:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141955#141955"/>
+    <dc:creator>sverx</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>sverx</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141955#141955</id>
+    <issued>2026-12-09T10:44:09Z</issued>
+    <modified>2026-12-09T10:44:09Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 09, 2026 10:44 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] Mega Man 2 for Sega Master System</title>
     <link rel="alternate" type="text/html"
@@ -142,40 +176,6 @@
     <modified>2026-12-08T14:19:24Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 08, 2026 2:19 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Unreleased/Rumoured SMS Games</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944"/>
-    <dc:creator>PrOfUnD Darkness</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>PrOfUnD Darkness</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141944#141944</id>
-    <issued>2026-12-08T11:25:49Z</issued>
-    <modified>2026-12-08T11:25:49Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34&quot; target=&quot;_blank&quot;&gt;PrOfUnD Darkness&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 08, 2026 11:25 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: You know what I like about the Master System?</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943"/>
-    <dc:creator>ArugulaZ</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>ArugulaZ</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943</id>
-    <issued>2026-12-08T11:22:47Z</issued>
-    <modified>2026-12-08T11:22:47Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278&quot; target=&quot;_blank&quot;&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
-	Subject: You know what I like about the Master System?&lt;br /&gt;Posted: Tue Dec 08, 2026 11:22 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

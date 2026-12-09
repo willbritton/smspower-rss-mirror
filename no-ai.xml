@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 17:20:31 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:30:48 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141963#141963</link>
+<pubDate>Wed, 09 Dec 2026 17:22:45 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141963#141963</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 5:22 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Kagesan</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141963</comments>
+</item>
+<item>
+<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</link>
+<pubDate>Wed, 09 Dec 2026 17:20:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 5:20 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>undeveloper</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141962</comments>
+</item>
 <item>
 <title>Development :: RE: Tools made by AI</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141961#141961</link>
@@ -127,22 +159,6 @@ Posted: Wed Dec 09, 2026 10:44 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141955</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Alex Kidd in Miracle World</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141951#141951</link>
-<pubDate>Tue, 08 Dec 2026 22:21:08 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141951#141951</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255" target="_blank"&gt;Avanze&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 08, 2026 10:21 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Avanze</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141869#141869" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141951</comments>
 </item>
 </channel>
 </rss>

@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 13:30:53 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 13:40:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [VGM Pack] Alien Syndrome</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141957#141957</link>
+<pubDate>Wed, 09 Dec 2026 13:37:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141957#141957</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: 50Hz version&lt;br /&gt;
+Posted: Wed Dec 09, 2026 1:37 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=83984#83984" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141957</comments>
+</item>
 <item>
 <title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141956#141956</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 08, 2026 5:17 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141214#141214" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141946</comments>
-</item>
-<item>
-<title>Main :: RE: You know what I like about the Master System?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141945#141945</link>
-<pubDate>Tue, 08 Dec 2026 14:19:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141945#141945</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 08, 2026 2:19 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141945</comments>
 </item>
 </channel>
 </rss>

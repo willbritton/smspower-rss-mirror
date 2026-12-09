@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-09T22:10:33Z</modified>
+  <modified>2026-12-09T22:20:34Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM Pack] Alien Syndrome</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141970#141970"/>
+    <dc:creator>Avanze</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Avanze</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141970#141970</id>
+    <issued>2026-12-09T22:15:04Z</issued>
+    <modified>2026-12-09T22:15:04Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255&quot; target=&quot;_blank&quot;&gt;Avanze&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 09, 2026 10:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: [AI] Title: [Release] Master Pong - a 1-4 paddle Pong for the SMS (devkitSMS + AI)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-09T16:31:22Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
 	Posted: Wed Dec 09, 2026 4:31 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [VGM pack] Altered Beast</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960</id>
-    <issued>2026-12-09T16:06:00Z</issued>
-    <modified>2026-12-09T16:06:00Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Subject: Re-tagged 60Hz packs&lt;br /&gt;Posted: Wed Dec 09, 2026 4:06 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:10:32 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:20:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [VGM Pack] Alien Syndrome</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141970#141970</link>
+<pubDate>Wed, 09 Dec 2026 22:15:04 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141970#141970</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255" target="_blank"&gt;Avanze&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 10:15 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Avanze</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=83984#83984" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141970</comments>
+</item>
 <item>
 <title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968</link>
@@ -143,22 +159,6 @@ Posted: Wed Dec 09, 2026 4:31 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141961</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Altered Beast</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960</link>
-<pubDate>Wed, 09 Dec 2026 16:06:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141960#141960</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: Re-tagged 60Hz packs&lt;br /&gt;
-Posted: Wed Dec 09, 2026 4:06 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=59214#59214" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141960</comments>
 </item>
 </channel>
 </rss>

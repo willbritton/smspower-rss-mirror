@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 17:50:38 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:00:59 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966</link>
+<pubDate>Wed, 09 Dec 2026 17:55:14 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=115" target="_blank"&gt;Tom&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 5:55 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Tom</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141966</comments>
+</item>
+<item>
+<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965</link>
+<pubDate>Wed, 09 Dec 2026 17:51:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 09, 2026 5:51 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141965</comments>
+</item>
 <item>
 <title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141964#141964</link>
@@ -143,38 +175,6 @@ Posted: Wed Dec 09, 2026 1:37 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=83984#83984" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141957</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141956#141956</link>
-<pubDate>Wed, 09 Dec 2026 10:46:04 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141956#141956</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 10:46 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>badcomputer</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141956</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141955#141955</link>
-<pubDate>Wed, 09 Dec 2026 10:44:09 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141955#141955</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 10:44 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141955</comments>
 </item>
 </channel>
 </rss>

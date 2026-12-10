@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 07:10:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:20:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Trading :: Clearing 24 New POE2 Zones in Acts 5 and 6 with U4GM Witch Tips</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141973#141973</link>
+<pubDate>Thu, 10 Dec 2026 07:17:07 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141973#141973</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35518&quot; target=&quot;_blank&quot;&gt;Sjolund&lt;/a&gt;&lt;br /&gt;
+Subject: Clearing 24 New POE2 Zones in Acts 5 and 6 with U4GM Witch Tips&lt;br /&gt;
+Posted: Thu Dec 10, 2026 7:17 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Sjolund</dc:creator>
+<dc:subject>Trading</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141973#141973" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141973</comments>
+</item>
+<item>
+<title>Trading :: 9 Physical Thresholds U4GM Uses to Spot Top Three-Star Recruits in CFB 27</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141972#141972</link>
+<pubDate>Thu, 10 Dec 2026 07:15:34 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141972#141972</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35518&quot; target=&quot;_blank&quot;&gt;Sjolund&lt;/a&gt;&lt;br /&gt;
+Subject: 9 Physical Thresholds U4GM Uses to Spot Top Three-Star Recruits in CFB 27&lt;br /&gt;
+Posted: Thu Dec 10, 2026 7:15 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Sjolund</dc:creator>
+<dc:subject>Trading</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141972#141972" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141972</comments>
+</item>
 <item>
 <title>Main :: RE: You know what I like about the Master System?</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141971#141971</link>
@@ -144,38 +176,6 @@ Posted: Wed Dec 09, 2026 5:47 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141964</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141963#141963</link>
-<pubDate>Wed, 09 Dec 2026 17:22:45 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141963#141963</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411&quot; target=&quot;_blank&quot;&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 5:22 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Kagesan</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141963</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</link>
-<pubDate>Wed, 09 Dec 2026 17:20:49 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 5:20 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141962</comments>
 </item>
 </channel>
 </rss>

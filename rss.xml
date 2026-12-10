@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:20:36 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:30:47 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141978#141978</link>
+<pubDate>Thu, 10 Dec 2026 13:30:39 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141978#141978</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5368&quot; target=&quot;_blank&quot;&gt;Kjell&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 10, 2026 1:30 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Kjell</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141978</comments>
+</item>
+<item>
+<title>Development :: RE: Duck Hunt [SMS]</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977</link>
+<pubDate>Thu, 10 Dec 2026 13:21:40 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 10, 2026 1:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Wainstop</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141186#141186" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141977</comments>
+</item>
 <item>
 <title>Development :: RE: Tools made by AI</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141976#141976</link>
@@ -144,38 +176,6 @@ Posted: Wed Dec 09, 2026 6:16 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141967</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966</link>
-<pubDate>Wed, 09 Dec 2026 17:55:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=115&quot; target=&quot;_blank&quot;&gt;Tom&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 5:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Tom</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141966</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965</link>
-<pubDate>Wed, 09 Dec 2026 17:51:23 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 5:51 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141965</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,41 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-10T13:20:36Z</modified>
+  <modified>2026-12-10T13:30:48Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141978#141978"/>
+    <dc:creator>Kjell</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Kjell</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141978#141978</id>
+    <issued>2026-12-10T13:30:39Z</issued>
+    <modified>2026-12-10T13:30:39Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5368&quot; target=&quot;_blank&quot;&gt;Kjell&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 10, 2026 1:30 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Development :: RE: Duck Hunt [SMS]</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977"/>
+    <dc:creator>Wainstop</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Wainstop</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977</id>
+    <issued>2026-12-10T13:21:40Z</issued>
+    <modified>2026-12-10T13:21:40Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 10, 2026 1:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Tools made by AI</title>
     <link rel="alternate" type="text/html"
@@ -142,40 +176,6 @@
     <modified>2026-12-09T18:16:35Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9929&quot; target=&quot;_blank&quot;&gt;Flygon&lt;/a&gt;&lt;br /&gt;
 	Posted: Wed Dec 09, 2026 6:16 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tools made by AI</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966"/>
-    <dc:creator>Tom</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Tom</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141966#141966</id>
-    <issued>2026-12-09T17:55:14Z</issued>
-    <modified>2026-12-09T17:55:14Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=115&quot; target=&quot;_blank&quot;&gt;Tom&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 09, 2026 5:55 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141965#141965</id>
-    <issued>2026-12-09T17:51:23Z</issued>
-    <modified>2026-12-09T17:51:23Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 09, 2026 5:51 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

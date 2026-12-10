@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 11:20:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 11:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [AI] Pandora&amp;#039;s Blocks - port from GB</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141974#141974</link>
+<pubDate>Thu, 10 Dec 2026 11:22:57 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141974#141974</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Pandora&amp;#039;s Blocks - port from GB&lt;br /&gt;
+Posted: Thu Dec 10, 2026 11:22 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Wainstop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141974#141974" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141974</comments>
+</item>
 <item>
 <title>Main :: RE: You know what I like about the Master System?</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141971#141971</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 09, 2026 5:22 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141963</comments>
-</item>
-<item>
-<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</link>
-<pubDate>Wed, 09 Dec 2026 17:20:49 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141962#141962</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104&quot; target=&quot;_blank&quot;&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 09, 2026 5:20 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141962</comments>
 </item>
 </channel>
 </rss>

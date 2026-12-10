@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 19:50:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 20:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -18,7 +18,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<height>56</height>
 </image>
 <item>
-<title>Development :: RE: Duck Hunt [SMS]</title>
+<title>Made By AI :: RE: Duck Hunt [SMS]</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141983#141983</link>
 <pubDate>Thu, 10 Dec 2026 19:50:13 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141983#141983</guid>
@@ -29,7 +29,7 @@ Posted: Thu Dec 10, 2026 7:50 pm (GMT 0)&lt;br /&gt;
 
 </description>
 <dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141186#141186" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141983</comments>
 </item>
@@ -82,7 +82,7 @@ Posted: Thu Dec 10, 2026 4:10 pm (GMT 0)&lt;br /&gt;
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141980</comments>
 </item>
 <item>
-<title>Development :: RE: Duck Hunt [SMS]</title>
+<title>Made By AI :: RE: Duck Hunt [SMS]</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141979#141979</link>
 <pubDate>Thu, 10 Dec 2026 14:23:35 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141979#141979</guid>
@@ -93,7 +93,7 @@ Posted: Thu Dec 10, 2026 2:23 pm (GMT 0)&lt;br /&gt;
 
 </description>
 <dc:creator>NewHorizon</dc:creator>
-<dc:subject>Development</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141186#141186" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141979</comments>
 </item>
@@ -114,7 +114,7 @@ Posted: Thu Dec 10, 2026 1:30 pm (GMT 0)&lt;br /&gt;
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141978</comments>
 </item>
 <item>
-<title>Development :: RE: Duck Hunt [SMS]</title>
+<title>Made By AI :: RE: Duck Hunt [SMS]</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977</link>
 <pubDate>Thu, 10 Dec 2026 13:21:40 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141977#141977</guid>
@@ -125,7 +125,7 @@ Posted: Thu Dec 10, 2026 1:21 pm (GMT 0)&lt;br /&gt;
 
 </description>
 <dc:creator>Wainstop</dc:creator>
-<dc:subject>Development</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141186#141186" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141977</comments>
 </item>

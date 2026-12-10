@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-10T20:00:57Z</modified>
+  <modified>2026-12-10T20:10:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984"/>
+    <dc:creator>Guy</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Guy</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984</id>
+    <issued>2026-12-10T20:05:13Z</issued>
+    <modified>2026-12-10T20:05:13Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15675&quot; target=&quot;_blank&quot;&gt;Guy&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 10, 2026 8:05 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: Duck Hunt [SMS]</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-10T12:34:06Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 10, 2026 12:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: [AI] Pandora&amp;#039;s Blocks - port from GB</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141974#141974"/>
-    <dc:creator>Wainstop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>Wainstop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141974#141974</id>
-    <issued>2026-12-10T11:22:57Z</issued>
-    <modified>2026-12-10T11:22:57Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
-	Subject: [AI] Pandora&amp;#039;s Blocks - port from GB&lt;br /&gt;Posted: Thu Dec 10, 2026 11:22 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

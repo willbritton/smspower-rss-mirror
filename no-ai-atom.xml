@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-10T16:01:02Z</modified>
+  <modified>2026-12-10T16:10:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141980#141980" />
+    <dc:creator>toxa</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>toxa</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141980#141980</id>
+    <issued>2026-12-10T16:10:16Z</issued>
+    <modified>2026-12-10T16:10:16Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641" target="_blank"&gt;toxa&lt;/a&gt;&lt;br /&gt;
+	Subject: Re: Tools made by AI&lt;br /&gt;Posted: Thu Dec 10, 2026 4:10 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Duck Hunt [SMS]</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141979#141979" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968" />
-    <dc:creator>CityAceE</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>CityAceE</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141968#141968</id>
-    <issued>2026-12-09T18:21:32Z</issued>
-    <modified>2026-12-09T18:21:32Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613" target="_blank"&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 09, 2026 6:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

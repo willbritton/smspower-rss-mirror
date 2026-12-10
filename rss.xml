@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 22:00:55 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:10:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141991#141991</link>
+<pubDate>Thu, 10 Dec 2026 22:01:41 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141991#141991</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=25359&quot; target=&quot;_blank&quot;&gt;cireza&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 10, 2026 10:01 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>cireza</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141991</comments>
+</item>
 <item>
 <title>Development :: RE: Tools made by AI</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141990#141990</link>
@@ -160,22 +176,6 @@ Posted: Thu Dec 10, 2026 7:46 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141982</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141981#141981</link>
-<pubDate>Thu, 10 Dec 2026 16:19:56 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141981#141981</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
-Subject: Re: Tools made by AI&lt;br /&gt;
-Posted: Thu Dec 10, 2026 4:19 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>toxa</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141981</comments>
 </item>
 </channel>
 </rss>

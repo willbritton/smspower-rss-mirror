@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-11T21:20:31Z</modified>
+  <modified>2026-12-11T21:30:43Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] Mega Man 2 for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142007#142007"/>
+    <dc:creator>bandidox</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>bandidox</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142007#142007</id>
+    <issued>2026-12-11T21:23:31Z</issued>
+    <modified>2026-12-11T21:23:31Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35446&quot; target=&quot;_blank&quot;&gt;bandidox&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 11, 2026 9:23 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM Pack] Assault City</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-11T09:22:19Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15888&quot; target=&quot;_blank&quot;&gt;lidnariq&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 11, 2026 9:22 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141997#141997"/>
-    <dc:creator>nanochess</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>nanochess</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141997#141997</id>
-    <issued>2026-12-11T03:33:34Z</issued>
-    <modified>2026-12-11T03:33:34Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 11, 2026 3:33 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

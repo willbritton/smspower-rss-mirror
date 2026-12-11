@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 14:50:31 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: [VGM pack] Aztec Adventure</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004</link>
+<pubDate>Fri, 11 Dec 2026 14:55:13 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: [VGM pack] Aztec Adventure&lt;br /&gt;
+Posted: Fri Dec 11, 2026 2:55 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142004</comments>
+</item>
+<item>
+<title>Music :: RE: [VGM pack] American Pro Football</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142003#142003</link>
+<pubDate>Fri, 11 Dec 2026 14:50:50 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142003#142003</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+Subject: 50Hz version&lt;br /&gt;
+Posted: Fri Dec 11, 2026 2:50 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=129415#129415" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142003</comments>
+</item>
 <item>
 <title>Development :: RE: Long lost cheat codes</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142002#142002</link>
@@ -143,22 +175,6 @@ Posted: Fri Dec 11, 2026 3:07 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141995</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141992#141992</link>
-<pubDate>Thu, 10 Dec 2026 22:50:38 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141992#141992</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398" target="_blank"&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 10, 2026 10:50 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>AtariBorn</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141992</comments>
 </item>
 </channel>
 </rss>

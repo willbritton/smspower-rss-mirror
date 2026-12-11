@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-11T03:02:19Z</modified>
+  <modified>2026-12-11T03:10:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=141995#141995"/>
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141995#141995</id>
+    <issued>2026-12-11T03:07:41Z</issued>
+    <modified>2026-12-11T03:07:41Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 11, 2026 3:07 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] Pandora&amp;#039;s Blocks - port from GB</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-10T20:17:58Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 10, 2026 8:17 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tools made by AI</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984"/>
-    <dc:creator>Guy</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Guy</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984</id>
-    <issued>2026-12-10T20:05:13Z</issued>
-    <modified>2026-12-10T20:05:13Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15675&quot; target=&quot;_blank&quot;&gt;Guy&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 10, 2026 8:05 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

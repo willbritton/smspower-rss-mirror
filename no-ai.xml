@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 03:01:10 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 03:10:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: CVBasic v0.9.3 released! Now with support for Sega Game Gear!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=141995#141995</link>
+<pubDate>Fri, 11 Dec 2026 03:07:41 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141995#141995</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+
+Posted: Fri Dec 11, 2026 3:07 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>nanochess</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141923#141923" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141995</comments>
+</item>
 <item>
 <title>Development :: RE: Tools made by AI</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=141992#141992</link>
@@ -143,22 +159,6 @@ Posted: Thu Dec 10, 2026 8:17 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141985</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984</link>
-<pubDate>Thu, 10 Dec 2026 20:05:13 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=141984#141984</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15675" target="_blank"&gt;Guy&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 10, 2026 8:05 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Guy</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=141984</comments>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-11T10:00:57Z</modified>
+  <modified>2026-12-11T10:10:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: "Soggy" SG-1000 clone</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141999#141999" />
+    <dc:creator>Wainstop</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Wainstop</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141999#141999</id>
+    <issued>2026-12-11T10:02:13Z</issued>
+    <modified>2026-12-11T10:02:13Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678" target="_blank"&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 11, 2026 10:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141998#141998" />
@@ -130,22 +146,6 @@
     <modified>2026-12-10T21:06:17Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Subject: 50Hz rip&lt;br /&gt;Posted: Thu Dec 10, 2026 9:06 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tools made by AI</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=141988#141988" />
-    <dc:creator>toxa</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>toxa</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=141988#141988</id>
-    <issued>2026-12-10T20:23:40Z</issued>
-    <modified>2026-12-10T20:23:40Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641" target="_blank"&gt;toxa&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 10, 2026 8:23 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

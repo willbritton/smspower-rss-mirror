@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 16:50:27 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 17:00:53 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142022#142022</link>
+<pubDate>Sat, 12 Dec 2026 16:53:36 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142022#142022</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27&quot; target=&quot;_blank&quot;&gt;asynchronous&lt;/a&gt;&lt;br /&gt;
+Subject: Tools made by AI&lt;br /&gt;
+Posted: Sat Dec 12, 2026 4:53 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>asynchronous</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142022</comments>
+</item>
 <item>
 <title>Development :: RE: New Sega Master System mini Console November 2026</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142021#142021</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 12, 2026 10:49 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142013</comments>
-</item>
-<item>
-<title>Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142012#142012</link>
-<pubDate>Sat, 12 Dec 2026 10:10:01 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142012#142012</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 12, 2026 10:10 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141996#141996" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142012</comments>
 </item>
 </channel>
 </rss>

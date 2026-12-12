@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-12T16:50:28Z</modified>
+  <modified>2026-12-12T17:00:54Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142022#142022" />
+    <dc:creator>asynchronous</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>asynchronous</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142022#142022</id>
+    <issued>2026-12-12T16:53:36Z</issued>
+    <modified>2026-12-12T16:53:36Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27" target="_blank"&gt;asynchronous&lt;/a&gt;&lt;br /&gt;
+	Subject: Tools made by AI&lt;br /&gt;Posted: Sat Dec 12, 2026 4:53 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142021#142021" />
@@ -146,22 +162,6 @@
     <modified>2026-12-12T10:49:00Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613" target="_blank"&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
 	Posted: Sat Dec 12, 2026 10:49 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142012#142012" />
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142012#142012</id>
-    <issued>2026-12-12T10:10:01Z</issued>
-    <modified>2026-12-12T10:10:01Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 12, 2026 10:10 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:20:29 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 15:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142020#142020</link>
+<pubDate>Sat, 12 Dec 2026 15:28:47 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142020#142020</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 12, 2026 3:28 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>sverx</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142020</comments>
+</item>
 <item>
 <title>Development :: RE: "Soggy" SG-1000 clone</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142019#142019</link>
@@ -159,22 +175,6 @@ Posted: Sat Dec 12, 2026 8:59 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141996#141996" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142011</comments>
-</item>
-<item>
-<title>Main :: RE: Starting a SMS/GG/Mark III podcast</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142010#142010</link>
-<pubDate>Sat, 12 Dec 2026 07:35:11 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142010#142010</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35413" target="_blank"&gt;PatrickBateman&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 12, 2026 7:35 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>PatrickBateman</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141048#141048" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142010</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-12T15:20:30Z</modified>
+  <modified>2026-12-12T15:30:47Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tools made by AI</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142020#142020"/>
+    <dc:creator>sverx</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>sverx</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142020#142020</id>
+    <issued>2026-12-12T15:28:47Z</issued>
+    <modified>2026-12-12T15:28:47Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 12, 2026 3:28 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: &quot;Soggy&quot; SG-1000 clone</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-12T08:59:15Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=15888&quot; target=&quot;_blank&quot;&gt;lidnariq&lt;/a&gt;&lt;br /&gt;
 	Posted: Sat Dec 12, 2026 8:59 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Starting a SMS/GG/Mark III podcast</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142010#142010"/>
-    <dc:creator>PatrickBateman</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>PatrickBateman</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142010#142010</id>
-    <issued>2026-12-12T07:35:11Z</issued>
-    <modified>2026-12-12T07:35:11Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35413&quot; target=&quot;_blank&quot;&gt;PatrickBateman&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 12, 2026 7:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

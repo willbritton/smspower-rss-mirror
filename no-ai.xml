@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 11:00:54 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 11:10:28 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142014#142014</link>
+<pubDate>Sat, 12 Dec 2026 11:03:08 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142014#142014</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 12, 2026 11:03 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142014</comments>
+</item>
 <item>
 <title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142013#142013</link>
@@ -127,22 +143,6 @@ Posted: Fri Dec 11, 2026 7:21 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142005</comments>
-</item>
-<item>
-<title>Music :: [VGM pack] Aztec Adventure</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004</link>
-<pubDate>Fri, 11 Dec 2026 14:55:13 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: [VGM pack] Aztec Adventure&lt;br /&gt;
-Posted: Fri Dec 11, 2026 2:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142004#142004" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142004</comments>
 </item>
 </channel>
 </rss>

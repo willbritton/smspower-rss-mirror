@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 22:30:46 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 22:40:27 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Monkey Lad progress update</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142026#142026</link>
+<pubDate>Sat, 12 Dec 2026 22:32:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142026#142026</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35203" target="_blank"&gt;Yuriy_Smallml&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 12, 2026 10:32 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Yuriy_Smallml</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=95390#95390" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142026</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM pack] Pac-Man</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142025#142025</link>
@@ -159,22 +175,6 @@ Posted: Sat Dec 12, 2026 2:21 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142017</comments>
-</item>
-<item>
-<title>Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142016#142016</link>
-<pubDate>Sat, 12 Dec 2026 14:05:30 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142016#142016</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 12, 2026 2:05 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141996#141996" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142016</comments>
 </item>
 </channel>
 </rss>

@@ -1,24 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns="http://purl.org/atom/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" version="0.3">
+<feed xmlns="http://purl.org/atom/ns#" version="0.3">
 
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-12T14:50:33Z</modified>
-  <entry>
-    <title mode="escaped">Made By AI :: [AI] Soldam port (GB)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142008#142008" />
-    <dc:creator>Wainstop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>Wainstop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142008#142008</id>
-    <issued>2026-12-12T02:19:46Z</issued>
-    <modified>2026-12-12T02:19:46Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678" target="_blank"&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
-	Subject: [AI] Soldam port (GB)&lt;br /&gt;Posted: Sat Dec 12, 2026 2:19 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  <modified>2026-12-12T15:00:53Z</modified>
+  </feed>

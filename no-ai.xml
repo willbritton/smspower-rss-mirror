@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:30:48 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:40:28 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142041#142041</link>
+<pubDate>Sun, 13 Dec 2026 23:32:39 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142041#142041</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 13, 2026 11:32 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142041</comments>
+</item>
 <item>
 <title>Development :: RE: Monkey Lad progress update</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142038#142038</link>
@@ -79,22 +95,6 @@ Posted: Sun Dec 13, 2026 12:36 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142032</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142031#142031</link>
-<pubDate>Sun, 13 Dec 2026 12:03:37 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142031#142031</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 13, 2026 12:03 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>umbe1987</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142031</comments>
 </item>
 </channel>
 </rss>

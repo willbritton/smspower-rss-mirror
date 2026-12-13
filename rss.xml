@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 08:10:28 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:20:34 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142028#142028</link>
+<pubDate>Sun, 13 Dec 2026 08:14:59 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142028#142028</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613&quot; target=&quot;_blank&quot;&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 13, 2026 8:14 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>CityAceE</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141927#141927" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142028</comments>
+</item>
 <item>
 <title>Made By AI :: [AI] Contra and Probotector port</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 12, 2026 3:07 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=123641#123641" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142019</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142018#142018</link>
-<pubDate>Sat, 12 Dec 2026 15:00:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142018#142018</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5571&quot; target=&quot;_blank&quot;&gt;dark&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 12, 2026 3:00 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>dark</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142018</comments>
 </item>
 </channel>
 </rss>

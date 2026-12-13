@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-13T08:10:29Z</modified>
+  <modified>2026-12-13T08:20:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: x80cc - a new C23 compiler for the Master System, faster than SDCC</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142028#142028" />
+    <dc:creator>CityAceE</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>CityAceE</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142028#142028</id>
+    <issued>2026-12-13T08:14:59Z</issued>
+    <modified>2026-12-13T08:14:59Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35613" target="_blank"&gt;CityAceE&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 13, 2026 8:14 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Monkey Lad progress update</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142026#142026" />
@@ -130,22 +146,6 @@
     <modified>2026-12-12T15:07:25Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5571" target="_blank"&gt;dark&lt;/a&gt;&lt;br /&gt;
 	Posted: Sat Dec 12, 2026 3:07 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tools made by AI</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142018#142018" />
-    <dc:creator>dark</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>dark</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142018#142018</id>
-    <issued>2026-12-12T15:00:47Z</issued>
-    <modified>2026-12-12T15:00:47Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5571" target="_blank"&gt;dark&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 12, 2026 3:00 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

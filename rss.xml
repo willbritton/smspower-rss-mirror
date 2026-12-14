@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:20:30 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:30:44 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142051#142051</link>
+<pubDate>Mon, 14 Dec 2026 17:21:25 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142051#142051</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200&quot; target=&quot;_blank&quot;&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
+Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;
+Posted: Mon Dec 14, 2026 5:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Cyttorak</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142051</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] Contra and Probotector port</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142050#142050</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 13, 2026 11:32 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142041</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142040#142040</link>
-<pubDate>Sun, 13 Dec 2026 23:03:01 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142040#142040</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9625&quot; target=&quot;_blank&quot;&gt;law81&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 13, 2026 11:03 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>law81</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142040</comments>
 </item>
 </channel>
 </rss>

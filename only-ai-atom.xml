@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-14T02:50:28Z</modified>
+  <modified>2026-12-14T03:00:54Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: [AI] Alien Olympics 2044 AD new prototype for Game Gear</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142042#142042" />
+    <dc:creator>Alien Games</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>Alien Games</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142042#142042</id>
+    <issued>2026-12-14T03:00:46Z</issued>
+    <modified>2026-12-14T03:00:46Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35393" target="_blank"&gt;Alien Games&lt;/a&gt;&lt;br /&gt;
+	Subject: [AI] Alien Olympics 2044 AD new prototype for Game Gear&lt;br /&gt;Posted: Mon Dec 14, 2026 3:00 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142040#142040" />
@@ -85,4 +101,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

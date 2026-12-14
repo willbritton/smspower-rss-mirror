@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 21:50:28 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: You know what I like about the Master System?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142052#142052</link>
+<pubDate>Mon, 14 Dec 2026 21:53:25 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142052#142052</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278" target="_blank"&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 14, 2026 9:53 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>ArugulaZ</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142052</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM Pack] Asterix and the Secret Mission</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142048#142048</link>
@@ -79,22 +95,6 @@ Posted: Mon Dec 14, 2026 7:05 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141844#141844" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142043</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142041#142041</link>
-<pubDate>Sun, 13 Dec 2026 23:32:39 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142041#142041</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488" target="_blank"&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 13, 2026 11:32 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>badcomputer</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142041</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-15T14:30:43Z</modified>
+  <modified>2026-12-15T14:40:29Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Monkey Lad progress update</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142060#142060"/>
+    <dc:creator>Yuriy_Smallml</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Yuriy_Smallml</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142060#142060</id>
+    <issued>2026-12-15T14:31:17Z</issued>
+    <modified>2026-12-15T14:31:17Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35203&quot; target=&quot;_blank&quot;&gt;Yuriy_Smallml&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 15, 2026 2:31 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-14T14:34:26Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
 	Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;Posted: Mon Dec 14, 2026 2:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142049#142049"/>
-    <dc:creator>Cyttorak</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>Cyttorak</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142049#142049</id>
-    <issued>2026-12-14T11:07:19Z</issued>
-    <modified>2026-12-14T11:07:19Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200&quot; target=&quot;_blank&quot;&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;Posted: Mon Dec 14, 2026 11:07 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

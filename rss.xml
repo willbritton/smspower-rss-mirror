@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 16:10:38 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:20:28 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142064#142064</link>
+<pubDate>Tue, 15 Dec 2026 16:19:29 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142064#142064</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 15, 2026 4:19 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>sverx</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142064</comments>
+</item>
 <item>
 <title>Development :: RE: suggestions for an 8-direction scrolling game</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142063#142063</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 15, 2026 4:58 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142055</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Ninja Gaiden</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142053#142053</link>
-<pubDate>Tue, 15 Dec 2026 02:58:15 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142053#142053</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33851&quot; target=&quot;_blank&quot;&gt;Splats&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 15, 2026 2:58 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Splats</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141462#141462" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142053</comments>
 </item>
 </channel>
 </rss>

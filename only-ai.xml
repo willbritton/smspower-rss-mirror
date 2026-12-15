@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:01:07 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:10:30 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -47,22 +47,6 @@ Posted: Mon Dec 14, 2026 5:21 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142051</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142050#142050</link>
-<pubDate>Mon, 14 Dec 2026 14:34:26 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142050#142050</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689" target="_blank"&gt;segarule&lt;/a&gt;&lt;br /&gt;
-Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;
-Posted: Mon Dec 14, 2026 2:34 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>segarule</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142050</comments>
 </item>
 </channel>
 </rss>

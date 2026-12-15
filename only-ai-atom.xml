@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-15T15:10:31Z</modified>
+  <modified>2026-12-15T15:20:29Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142062#142062" />
+    <dc:creator>Cyttorak</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>Cyttorak</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142062#142062</id>
+    <issued>2026-12-15T15:14:01Z</issued>
+    <modified>2026-12-15T15:14:01Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200" target="_blank"&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
+	Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;Posted: Tue Dec 15, 2026 3:14 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142056#142056" />
@@ -21,20 +37,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142051#142051" />
-    <dc:creator>Cyttorak</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>Cyttorak</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142051#142051</id>
-    <issued>2026-12-14T17:21:25Z</issued>
-    <modified>2026-12-14T17:21:25Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200" target="_blank"&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;Posted: Mon Dec 14, 2026 5:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

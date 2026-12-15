@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-15T18:10:30Z</modified>
+  <modified>2026-12-15T18:20:31Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142066#142066"/>
+    <dc:creator>Yuriy_Smallml</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Yuriy_Smallml</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142066#142066</id>
+    <issued>2026-12-15T18:15:03Z</issued>
+    <modified>2026-12-15T18:15:03Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35203&quot; target=&quot;_blank&quot;&gt;Yuriy_Smallml&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 15, 2026 6:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-15T12:59:13Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 15, 2026 12:59 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142056#142056"/>
-    <dc:creator>NewHorizon</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>NewHorizon</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142056#142056</id>
-    <issued>2026-12-15T12:51:10Z</issued>
-    <modified>2026-12-15T12:51:10Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10722&quot; target=&quot;_blank&quot;&gt;NewHorizon&lt;/a&gt;&lt;br /&gt;
-	Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;Posted: Tue Dec 15, 2026 12:51 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

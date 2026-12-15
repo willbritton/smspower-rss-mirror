@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 13:20:28 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:30:43 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142058#142058</link>
+<pubDate>Tue, 15 Dec 2026 13:21:44 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142058#142058</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 15, 2026 1:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>umbe1987</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142058</comments>
+</item>
 <item>
 <title>Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142057#142057</link>
@@ -95,22 +111,6 @@ Posted: Mon Dec 14, 2026 11:06 am (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=61778#61778" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142048</comments>
-</item>
-<item>
-<title>Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142047#142047</link>
-<pubDate>Mon, 14 Dec 2026 10:56:42 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142047#142047</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 14, 2026 10:56 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141996#141996" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142047</comments>
 </item>
 </channel>
 </rss>

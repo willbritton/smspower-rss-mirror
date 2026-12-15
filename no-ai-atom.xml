@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-15T13:20:29Z</modified>
+  <modified>2026-12-15T13:30:44Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: suggestions for an 8-direction scrolling game</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142058#142058" />
+    <dc:creator>umbe1987</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>umbe1987</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142058#142058</id>
+    <issued>2026-12-15T13:21:44Z</issued>
+    <modified>2026-12-15T13:21:44Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 15, 2026 1:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142057#142057" />
@@ -82,22 +98,6 @@
     <modified>2026-12-14T11:06:17Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Subject: 50Hz version, and a re-rip&lt;br /&gt;Posted: Mon Dec 14, 2026 11:06 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Interesting behavior of Sega 315-5235 paging chip</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142047#142047" />
-    <dc:creator>sverx</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>sverx</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142047#142047</id>
-    <issued>2026-12-14T10:56:42Z</issued>
-    <modified>2026-12-14T10:56:42Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Dec 14, 2026 10:56 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

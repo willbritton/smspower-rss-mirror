@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-15T04:20:30Z</modified>
+  <modified>2026-12-15T04:30:42Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: You know what I like about the Master System?</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142054#142054"/>
+    <dc:creator>The Virtual Constructs</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>The Virtual Constructs</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142054#142054</id>
+    <issued>2026-12-15T04:25:47Z</issued>
+    <modified>2026-12-15T04:25:47Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33276&quot; target=&quot;_blank&quot;&gt;The Virtual Constructs&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 15, 2026 4:25 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Ninja Gaiden</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-14T08:04:18Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9683&quot; target=&quot;_blank&quot;&gt;baude&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Dec 14, 2026 8:04 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: &quot;Soggy&quot; SG-1000 clone</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142044#142044"/>
-    <dc:creator>Maztr_0n</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Maztr_0n</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142044#142044</id>
-    <issued>2026-12-14T07:11:30Z</issued>
-    <modified>2026-12-14T07:11:30Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121&quot; target=&quot;_blank&quot;&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Dec 14, 2026 7:11 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

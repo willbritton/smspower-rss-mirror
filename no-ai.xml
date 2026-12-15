@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 04:20:30 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 04:30:41 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: You know what I like about the Master System?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142054#142054</link>
+<pubDate>Tue, 15 Dec 2026 04:25:47 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142054#142054</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33276" target="_blank"&gt;The Virtual Constructs&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 15, 2026 4:25 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>The Virtual Constructs</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141943#141943" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142054</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM pack] Ninja Gaiden</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142053#142053</link>
@@ -79,22 +95,6 @@ Posted: Mon Dec 14, 2026 10:56 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141996#141996" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142047</comments>
-</item>
-<item>
-<title>Development :: RE: "Soggy" SG-1000 clone</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142044#142044</link>
-<pubDate>Mon, 14 Dec 2026 07:11:30 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142044#142044</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=29121" target="_blank"&gt;Maztr_0n&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 14, 2026 7:11 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maztr_0n</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=123641#123641" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142044</comments>
 </item>
 </channel>
 </rss>

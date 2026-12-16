@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:10:30 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:20:28 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142074#142074</link>
+<pubDate>Wed, 16 Dec 2026 11:15:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142074#142074</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 16, 2026 11:15 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>sverx</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142074</comments>
+</item>
+<item>
+<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142073#142073</link>
+<pubDate>Wed, 16 Dec 2026 11:13:25 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142073#142073</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 16, 2026 11:13 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>sverx</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142073</comments>
+</item>
 <item>
 <title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142072#142072</link>
@@ -127,38 +159,6 @@ Posted: Tue Dec 15, 2026 4:31 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142065</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142064#142064</link>
-<pubDate>Tue, 15 Dec 2026 16:19:29 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142064#142064</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 15, 2026 4:19 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142064</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142063#142063</link>
-<pubDate>Tue, 15 Dec 2026 15:45:34 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142063#142063</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=20104" target="_blank"&gt;undeveloper&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 15, 2026 3:45 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>undeveloper</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142063</comments>
 </item>
 </channel>
 </rss>

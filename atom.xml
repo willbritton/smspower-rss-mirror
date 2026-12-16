@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-16T16:40:30Z</modified>
+  <modified>2026-12-16T16:50:29Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM Pack] Asterix and the Secret Mission</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142076#142076"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142076#142076</id>
+    <issued>2026-12-16T16:44:19Z</issued>
+    <modified>2026-12-16T16:44:19Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: TV Colosso&lt;br /&gt;Posted: Wed Dec 16, 2026 4:44 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-15T19:24:56Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 15, 2026 7:24 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: New Sega Master System mini Console November 2026</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142066#142066"/>
-    <dc:creator>Yuriy_Smallml</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Yuriy_Smallml</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142066#142066</id>
-    <issued>2026-12-15T18:15:03Z</issued>
-    <modified>2026-12-15T18:15:03Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35203&quot; target=&quot;_blank&quot;&gt;Yuriy_Smallml&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 15, 2026 6:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

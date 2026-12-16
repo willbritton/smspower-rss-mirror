@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:10:29 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:20:30 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142081#142081</link>
+<pubDate>Wed, 16 Dec 2026 19:19:38 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142081#142081</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200&quot; target=&quot;_blank&quot;&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
+Subject: Re: [AI] Contra and Probotector port&lt;br /&gt;
+Posted: Wed Dec 16, 2026 7:19 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Cyttorak</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142081</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] Contra and Probotector port</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142080#142080</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 16, 2026 10:34 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142072</comments>
-</item>
-<item>
-<title>Development :: RE: suggestions for an 8-direction scrolling game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142071#142071</link>
-<pubDate>Wed, 16 Dec 2026 09:35:54 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142071#142071</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864&quot; target=&quot;_blank&quot;&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 16, 2026 9:35 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>umbe1987</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142071</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 09:50:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:50 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -111,22 +111,6 @@ Posted: Wed Dec 16, 2026 4:44 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=61778#61778" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142076</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142074#142074</link>
-<pubDate>Wed, 16 Dec 2026 11:15:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142074#142074</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 16, 2026 11:15 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142074</comments>
 </item>
 </channel>
 </rss>

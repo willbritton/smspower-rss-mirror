@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:00:52 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:10:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142089#142089</link>
+<pubDate>Thu, 17 Dec 2026 14:03:26 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142089#142089</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 17, 2026 2:03 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142089</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] SHMUP editor for Sega Master System: make shoot-em-ups using an online tool.</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142088#142088</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 16, 2026 6:55 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142080</comments>
-</item>
-<item>
-<title>Music :: [VGM pack] Astro Warrior</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142079#142079</link>
-<pubDate>Wed, 16 Dec 2026 18:55:01 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142079#142079</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-Subject: [VGM pack] Astro Warrior&lt;br /&gt;
-Posted: Wed Dec 16, 2026 6:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142079#142079" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142079</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 18:20:29 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:30:41 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -47,22 +47,6 @@ Posted: Thu Dec 17, 2026 1:24 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142084#142084" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142085</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] SHMUP editor for Sega Master System: make shoot-em-ups using an online tool.</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142084#142084</link>
-<pubDate>Thu, 17 Dec 2026 09:50:54 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142084#142084</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] SHMUP editor for Sega Master System: make shoot-em-ups using an online tool.&lt;br /&gt;
-Posted: Thu Dec 17, 2026 9:50 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142084#142084" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142084</comments>
 </item>
 </channel>
 </rss>

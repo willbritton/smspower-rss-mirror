@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:20:39 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:30:41 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tools made by AI</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142082#142082</link>
+<pubDate>Thu, 17 Dec 2026 00:22:16 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142082#142082</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=278" target="_blank"&gt;ArugulaZ&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 17, 2026 12:22 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>ArugulaZ</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142082</comments>
+</item>
 <item>
 <title>Music :: [VGM pack] Astro Warrior</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142079#142079</link>
@@ -111,22 +127,6 @@ Posted: Wed Dec 16, 2026 11:13 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141817#141817" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142073</comments>
-</item>
-<item>
-<title>Development :: RE: [WIP] Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142072#142072</link>
-<pubDate>Wed, 16 Dec 2026 10:34:27 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142072#142072</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915" target="_blank"&gt;kusfo&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 16, 2026 10:34 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>kusfo</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142072</comments>
 </item>
 </channel>
 </rss>

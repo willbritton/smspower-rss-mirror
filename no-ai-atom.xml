@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-18T10:00:53Z</modified>
+  <modified>2026-12-18T10:12:20Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142098#142098" />
+    <dc:creator>kusfo</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>kusfo</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142098#142098</id>
+    <issued>2026-12-18T10:02:34Z</issued>
+    <modified>2026-12-18T10:02:34Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915" target="_blank"&gt;kusfo&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 18, 2026 10:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: Starting a SMS/GG/Mark III podcast</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142097#142097" />
@@ -149,4 +165,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

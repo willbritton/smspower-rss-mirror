@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 22:10:32 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:20:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142106#142106</link>
+<pubDate>Fri, 18 Dec 2026 22:19:37 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142106#142106</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Fri Dec 18, 2026 10:19 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142106</comments>
+</item>
 <item>
 <title>Development :: RE: Mortal Kombat: Arcade Edition</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142105#142105</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 18, 2026 9:48 am (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141048#141048" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142097</comments>
-</item>
-<item>
-<title>Website :: Alf Manual Updates</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096</link>
-<pubDate>Fri, 18 Dec 2026 01:35:29 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=26198&quot; target=&quot;_blank&quot;&gt;arnaud33200&lt;/a&gt;&lt;br /&gt;
-Subject: Alf Manual Updates&lt;br /&gt;
-Posted: Fri Dec 18, 2026 1:35 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>arnaud33200</dc:creator>
-<dc:subject>Website</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142096</comments>
 </item>
 </channel>
 </rss>

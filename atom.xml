@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-18T18:30:45Z</modified>
+  <modified>2026-12-18T18:40:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142102#142102"/>
+    <dc:creator>fanglespangle</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>fanglespangle</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142102#142102</id>
+    <issued>2026-12-18T18:39:14Z</issued>
+    <modified>2026-12-18T18:39:14Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6557&quot; target=&quot;_blank&quot;&gt;fanglespangle&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 18, 2026 6:39 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM Pack] Batman Returns (SMS)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-17T18:20:41Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Subject: [VGM pack] Back to the Future Part II&lt;br /&gt;Posted: Thu Dec 17, 2026 6:20 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142092#142092"/>
-    <dc:creator>CMcK</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>CMcK</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142092#142092</id>
-    <issued>2026-12-17T17:46:56Z</issued>
-    <modified>2026-12-17T17:46:56Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6802&quot; target=&quot;_blank&quot;&gt;CMcK&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 17, 2026 5:46 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

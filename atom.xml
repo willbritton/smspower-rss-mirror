@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-18T01:31:02Z</modified>
+  <modified>2026-12-18T01:40:28Z</modified>
+  <entry>
+    <title mode="escaped">Website :: Alf Manual Updates</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096"/>
+    <dc:creator>arnaud33200</dc:creator>
+    <dc:subject>Website</dc:subject>
+    <author>
+		<name>arnaud33200</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096</id>
+    <issued>2026-12-18T01:35:29Z</issued>
+    <modified>2026-12-18T01:35:29Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=26198&quot; target=&quot;_blank&quot;&gt;arnaud33200&lt;/a&gt;&lt;br /&gt;
+	Subject: Alf Manual Updates&lt;br /&gt;Posted: Fri Dec 18, 2026 1:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM pack] Bart vs. The World</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-17T13:46:39Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 17, 2026 1:46 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [VGM pack] Ninja Gaiden</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142086#142086"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142086#142086</id>
-    <issued>2026-12-17T13:38:00Z</issued>
-    <modified>2026-12-17T13:38:00Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 17, 2026 1:38 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

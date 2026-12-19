@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-19T15:00:55Z</modified>
+  <modified>2026-12-19T15:10:31Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: [AI] The Castle - Master System Conversion / Rom Fix</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142117#142117" />
+    <dc:creator>Sinistral</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>Sinistral</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142117#142117</id>
+    <issued>2026-12-19T15:02:02Z</issued>
+    <modified>2026-12-19T15:02:02Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=150" target="_blank"&gt;Sinistral&lt;/a&gt;&lt;br /&gt;
+	Subject: [AI] The Castle - Master System Conversion / Rom Fix&lt;br /&gt;Posted: Sat Dec 19, 2026 3:02 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: [AI] Flux Line: an antigravity racer for the Sega Master System</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
@@ -53,4 +69,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

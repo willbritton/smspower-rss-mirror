@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:20:33 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:30:45 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: Sonic 2</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142114#142114</link>
+<pubDate>Sat, 19 Dec 2026 11:23:58 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142114#142114</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 19, 2026 11:23 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=63165#63165" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142114</comments>
+</item>
 <item>
 <title>Music :: RE: Sonic 2</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142113#142113</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 18, 2026 8:04 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141608#141608" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142105</comments>
-</item>
-<item>
-<title>Development :: RE: Tools made by AI</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142104#142104</link>
-<pubDate>Fri, 18 Dec 2026 20:03:11 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142104#142104</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751&quot; target=&quot;_blank&quot;&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 18, 2026 8:03 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>vebxenon</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142104</comments>
 </item>
 </channel>
 </rss>

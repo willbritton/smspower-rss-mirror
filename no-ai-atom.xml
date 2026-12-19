@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-19T15:31:05Z</modified>
+  <modified>2026-12-19T15:40:45Z</modified>
+  <entry>
+    <title mode="escaped">Development :: Tilemap editing</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119" />
+    <dc:creator>marclurr</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>marclurr</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119</id>
+    <issued>2026-12-19T15:32:31Z</issued>
+    <modified>2026-12-19T15:32:31Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619" target="_blank"&gt;marclurr&lt;/a&gt;&lt;br /&gt;
+	Subject: Tilemap editing&lt;br /&gt;Posted: Sat Dec 19, 2026 3:32 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: OBAKE - New SG-1000 game released</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142115#142115" />
@@ -82,22 +98,6 @@
     <modified>2026-12-19T10:46:33Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
 	Subject: SC-3000 japanese Kiosk&lt;br /&gt;Posted: Sat Dec 19, 2026 10:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142109#142109" />
-    <dc:creator>kusfo</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>kusfo</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142109#142109</id>
-    <issued>2026-12-19T08:31:19Z</issued>
-    <modified>2026-12-19T08:31:19Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915" target="_blank"&gt;kusfo&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 19, 2026 8:31 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

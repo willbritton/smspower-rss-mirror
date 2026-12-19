@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:40:43 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111</link>
+<pubDate>Sat, 19 Dec 2026 10:47:56 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35446&quot; target=&quot;_blank&quot;&gt;bandidox&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 19, 2026 10:47 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>bandidox</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142111</comments>
+</item>
+<item>
+<title>Main :: SC-3000 japanese Kiosk</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</link>
+<pubDate>Sat, 19 Dec 2026 10:46:33 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+Subject: SC-3000 japanese Kiosk&lt;br /&gt;
+Posted: Sat Dec 19, 2026 10:46 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Kenneth</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142110</comments>
+</item>
 <item>
 <title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142109#142109</link>
@@ -144,38 +176,6 @@ Posted: Fri Dec 18, 2026 6:39 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142102</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM Pack] Batman Returns (SMS)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142101#142101</link>
-<pubDate>Fri, 18 Dec 2026 17:44:31 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142101#142101</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 18, 2026 5:44 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=85037#85037" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142101</comments>
-</item>
-<item>
-<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142100#142100</link>
-<pubDate>Fri, 18 Dec 2026 16:42:17 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142100#142100</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 18, 2026 4:42 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>toxa</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142100</comments>
 </item>
 </channel>
 </rss>

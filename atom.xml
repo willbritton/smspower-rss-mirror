@@ -8,7 +8,41 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-19T10:40:43Z</modified>
+  <modified>2026-12-19T10:50:33Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111"/>
+    <dc:creator>bandidox</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>bandidox</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111</id>
+    <issued>2026-12-19T10:47:56Z</issued>
+    <modified>2026-12-19T10:47:56Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35446&quot; target=&quot;_blank&quot;&gt;bandidox&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 19, 2026 10:47 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
+  <entry>
+    <title mode="escaped">Main :: SC-3000 japanese Kiosk</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110"/>
+    <dc:creator>Kenneth</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>Kenneth</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</id>
+    <issued>2026-12-19T10:46:33Z</issued>
+    <modified>2026-12-19T10:46:33Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+	Subject: SC-3000 japanese Kiosk&lt;br /&gt;Posted: Sat Dec 19, 2026 10:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
     <link rel="alternate" type="text/html"
@@ -142,40 +176,6 @@
     <modified>2026-12-18T18:39:14Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6557&quot; target=&quot;_blank&quot;&gt;fanglespangle&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 18, 2026 6:39 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [VGM Pack] Batman Returns (SMS)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142101#142101"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142101#142101</id>
-    <issued>2026-12-18T17:44:31Z</issued>
-    <modified>2026-12-18T17:44:31Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 18, 2026 5:44 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142100#142100"/>
-    <dc:creator>toxa</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>toxa</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142100#142100</id>
-    <issued>2026-12-18T16:42:17Z</issued>
-    <modified>2026-12-18T16:42:17Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17641&quot; target=&quot;_blank&quot;&gt;toxa&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 18, 2026 4:42 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

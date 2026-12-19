@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:40:44 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:50:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Unreleased SC-3000 peripheral &quot;System Pack&quot;  - Tokyo Toy Show 1984</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142120#142120</link>
+<pubDate>Sat, 19 Dec 2026 16:50:24 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142120#142120</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 19, 2026 4:50 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Kenneth</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=136796#136796" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142120</comments>
+</item>
 <item>
 <title>Development :: Tilemap editing</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 19, 2026 10:47 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142111</comments>
-</item>
-<item>
-<title>Main :: SC-3000 japanese Kiosk</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</link>
-<pubDate>Sat, 19 Dec 2026 10:46:33 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
-Subject: SC-3000 japanese Kiosk&lt;br /&gt;
-Posted: Sat Dec 19, 2026 10:46 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Kenneth</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142110</comments>
 </item>
 </channel>
 </rss>

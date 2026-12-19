@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:50:33 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:00:56 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -63,22 +63,6 @@ Posted: Sat Dec 19, 2026 2:40 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142116</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] SMS Bomberman S - Homebrew in development</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111</link>
-<pubDate>Sat, 19 Dec 2026 10:47:56 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142111#142111</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35446" target="_blank"&gt;bandidox&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 19, 2026 10:47 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>bandidox</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142111</comments>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-19T16:50:33Z</modified>
+  <modified>2026-12-19T17:00:57Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: Melchioni SF-7000 ad</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142121#142121" />
+    <dc:creator>Kenneth</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>Kenneth</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142121#142121</id>
+    <issued>2026-12-19T16:53:45Z</issued>
+    <modified>2026-12-19T16:53:45Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 19, 2026 4:53 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: Unreleased SC-3000 peripheral "System Pack"  - Tokyo Toy Show 1984</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142120#142120" />
@@ -101,4 +117,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

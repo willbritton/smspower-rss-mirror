@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:50:32 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:00:54 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: Othello multivision ads</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112</link>
+<pubDate>Sat, 19 Dec 2026 11:00:37 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+Subject: Othello multivision ads&lt;br /&gt;
+Posted: Sat Dec 19, 2026 11:00 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Kenneth</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142112</comments>
+</item>
 <item>
 <title>Main :: SC-3000 japanese Kiosk</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110</link>
@@ -127,22 +143,6 @@ Posted: Fri Dec 18, 2026 8:01 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141959#141959" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142103</comments>
-</item>
-<item>
-<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142102#142102</link>
-<pubDate>Fri, 18 Dec 2026 18:39:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142102#142102</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=6557" target="_blank"&gt;fanglespangle&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 18, 2026 6:39 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>fanglespangle</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142102</comments>
 </item>
 </channel>
 </rss>

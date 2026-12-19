@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:50:30 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:00:53 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tilemap editing</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142122#142122</link>
+<pubDate>Sat, 19 Dec 2026 18:00:52 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142122#142122</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 19, 2026 6:00 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Kagesan</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142122</comments>
+</item>
 <item>
 <title>Main :: RE: Melchioni SF-7000 ad</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142121#142121</link>
@@ -111,22 +127,6 @@ Posted: Sat Dec 19, 2026 11:10 am (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=63165#63165" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142113</comments>
-</item>
-<item>
-<title>Main :: Othello multivision ads</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112</link>
-<pubDate>Sat, 19 Dec 2026 11:00:37 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
-Subject: Othello multivision ads&lt;br /&gt;
-Posted: Sat Dec 19, 2026 11:00 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Kenneth</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142112</comments>
 </item>
 </channel>
 </rss>

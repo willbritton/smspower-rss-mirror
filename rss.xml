@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 03:40:32 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Game Gear to Master System hacks</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125</link>
+<pubDate>Sun, 20 Dec 2026 03:44:07 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 20, 2026 3:44 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Wainstop</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=79101#79101" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142125</comments>
+</item>
 <item>
 <title>Development :: RE: Game Gear to Master System hacks</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142124#142124</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 19, 2026 2:40 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142116</comments>
-</item>
-<item>
-<title>Main :: RE: OBAKE - New SG-1000 game released</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142115#142115</link>
-<pubDate>Sat, 19 Dec 2026 12:54:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142115#142115</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35527&quot; target=&quot;_blank&quot;&gt;Andrs&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 19, 2026 12:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Andrs</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141255#141255" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142115</comments>
 </item>
 </channel>
 </rss>

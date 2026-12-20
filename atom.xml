@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T16:30:46Z</modified>
+  <modified>2026-12-20T16:40:46Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM Pack] Battle Out Run</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142137#142137"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142137#142137</id>
+    <issued>2026-12-20T16:40:22Z</issued>
+    <modified>2026-12-20T16:40:22Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: 50Hz version&lt;br /&gt;Posted: Sun Dec 20, 2026 4:40 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Tilemap editing</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T10:40:38Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619&quot; target=&quot;_blank&quot;&gt;marclurr&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 10:40 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Whodunit: Hidaka Electronics</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142127#142127"/>
-    <dc:creator>CRV</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>CRV</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142127#142127</id>
-    <issued>2026-12-20T10:30:43Z</issued>
-    <modified>2026-12-20T10:30:43Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=74&quot; target=&quot;_blank&quot;&gt;CRV&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 10:30 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T14:40:32Z</modified>
+  <modified>2026-12-20T14:50:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tilemap editing</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142136#142136"/>
+    <dc:creator>Kagesan</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Kagesan</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142136#142136</id>
+    <issued>2026-12-20T14:44:04Z</issued>
+    <modified>2026-12-20T14:44:04Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411&quot; target=&quot;_blank&quot;&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 20, 2026 2:44 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">News :: RE: Phantasy Star 39th Anniversary Retranslation Update</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T10:30:43Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=74&quot; target=&quot;_blank&quot;&gt;CRV&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 10:30 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: Sonic 2</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142126#142126"/>
-    <dc:creator>Adrian</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Adrian</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142126#142126</id>
-    <issued>2026-12-20T09:02:46Z</issued>
-    <modified>2026-12-20T09:02:46Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 9:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

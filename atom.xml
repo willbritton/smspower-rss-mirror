@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T12:10:40Z</modified>
+  <modified>2026-12-20T12:20:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Tilemap editing</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142134#142134"/>
+    <dc:creator>sverx</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>sverx</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142134#142134</id>
+    <issued>2026-12-20T12:15:22Z</issued>
+    <modified>2026-12-20T12:15:22Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 20, 2026 12:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Tilemap editing</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T03:44:07Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 3:44 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Game Gear to Master System hacks</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142124#142124"/>
-    <dc:creator>Cheeky Sneaky</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Cheeky Sneaky</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142124#142124</id>
-    <issued>2026-12-19T22:34:26Z</issued>
-    <modified>2026-12-19T22:34:26Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35626&quot; target=&quot;_blank&quot;&gt;Cheeky Sneaky&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 19, 2026 10:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

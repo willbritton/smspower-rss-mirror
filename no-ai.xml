@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 14:20:34 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 14:30:45 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>News :: RE: Phantasy Star 39th Anniversary Retranslation Update</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142135#142135</link>
+<pubDate>Sun, 20 Dec 2026 14:26:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142135#142135</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255" target="_blank"&gt;Avanze&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 20, 2026 2:26 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Avanze</dc:creator>
+<dc:subject>News</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142130#142130" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142135</comments>
+</item>
 <item>
 <title>Development :: RE: Tilemap editing</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142134#142134</link>
@@ -159,22 +175,6 @@ Posted: Sun Dec 20, 2026 9:02 am (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=63165#63165" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142126</comments>
-</item>
-<item>
-<title>Development :: RE: Game Gear to Master System hacks</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125</link>
-<pubDate>Sun, 20 Dec 2026 03:44:07 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678" target="_blank"&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 20, 2026 3:44 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Wainstop</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=79101#79101" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142125</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T14:20:34Z</modified>
+  <modified>2026-12-20T14:30:45Z</modified>
+  <entry>
+    <title mode="escaped">News :: RE: Phantasy Star 39th Anniversary Retranslation Update</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142135#142135"/>
+    <dc:creator>Avanze</dc:creator>
+    <dc:subject>News</dc:subject>
+    <author>
+		<name>Avanze</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142135#142135</id>
+    <issued>2026-12-20T14:26:49Z</issued>
+    <modified>2026-12-20T14:26:49Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255&quot; target=&quot;_blank&quot;&gt;Avanze&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 20, 2026 2:26 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Tilemap editing</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T09:02:46Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 9:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Game Gear to Master System hacks</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125"/>
-    <dc:creator>Wainstop</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Wainstop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142125#142125</id>
-    <issued>2026-12-20T03:44:07Z</issued>
-    <modified>2026-12-20T03:44:07Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10678&quot; target=&quot;_blank&quot;&gt;Wainstop&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 3:44 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

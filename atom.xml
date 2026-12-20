@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T21:01:04Z</modified>
+  <modified>2026-12-20T21:10:32Z</modified>
+  <entry>
+    <title mode="escaped">Website :: RE: Alf Manual Updates</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Website</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140</id>
+    <issued>2026-12-20T21:08:00Z</issued>
+    <modified>2026-12-20T21:08:00Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 20, 2026 9:08 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM Pack] Phantasy Star (PSG)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T11:11:58Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619&quot; target=&quot;_blank&quot;&gt;marclurr&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 11:11 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">News :: Phantasy Star 39th Anniversary Retranslation Update</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142130#142130"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>News</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142130#142130</id>
-    <issued>2026-12-20T11:05:59Z</issued>
-    <modified>2026-12-20T16:44:05Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Subject: Phantasy Star 39th Anniversary Retranslation Update&lt;br /&gt;Posted: Sun Dec 20, 2026 11:05 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

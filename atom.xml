@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-20T23:20:46Z</modified>
+  <modified>2026-12-20T23:30:43Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] Flux Line: an antigravity racer for the Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142141#142141"/>
+    <dc:creator>segarule</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>segarule</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142141#142141</id>
+    <issued>2026-12-20T23:30:32Z</issued>
+    <modified>2026-12-20T23:30:32Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+	Posted: Sun Dec 20, 2026 11:30 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Website :: RE: Alf Manual Updates</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-20T19:57:54Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7598&quot; target=&quot;_blank&quot;&gt;slogra&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 11:46 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tilemap editing</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142131#142131"/>
-    <dc:creator>marclurr</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>marclurr</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142131#142131</id>
-    <issued>2026-12-20T11:11:58Z</issued>
-    <modified>2026-12-20T11:11:58Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619&quot; target=&quot;_blank&quot;&gt;marclurr&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 11:11 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

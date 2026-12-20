@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:40:33 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 11:50:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tilemap editing</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142132#142132</link>
+<pubDate>Sun, 20 Dec 2026 11:46:47 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142132#142132</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7598" target="_blank"&gt;slogra&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 20, 2026 11:46 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>slogra</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142132</comments>
+</item>
 <item>
 <title>Development :: RE: Tilemap editing</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142131#142131</link>
@@ -143,22 +159,6 @@ Posted: Sat Dec 19, 2026 10:34 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=79101#79101" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142124</comments>
-</item>
-<item>
-<title>Development :: RE: Tilemap editing</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142122#142122</link>
-<pubDate>Sat, 19 Dec 2026 18:00:52 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142122#142122</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 19, 2026 6:00 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Kagesan</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142122</comments>
 </item>
 </channel>
 </rss>

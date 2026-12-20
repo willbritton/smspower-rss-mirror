@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns1="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+<rss version="2.0">
 <channel>
 <title>SMS Power!</title>
 <link>https://www.smspower.org:443/forums/</link>
@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:00:54 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:10:38 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,21 +16,5 @@
 	<width>122</width>
 	<height>56</height>
 </image>
-<item>
-<title>Made By AI :: RE: [AI] Flux Line: an antigravity racer for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142123#142123</link>
-<pubDate>Sat, 19 Dec 2026 20:35:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142123#142123</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 19, 2026 8:35 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142123</comments>
-</item>
 </channel>
 </rss>

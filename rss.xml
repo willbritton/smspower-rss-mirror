@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:00:54 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:10:38 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Tilemap editing</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142133#142133</link>
+<pubDate>Sun, 20 Dec 2026 12:02:56 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142133#142133</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619&quot; target=&quot;_blank&quot;&gt;marclurr&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 20, 2026 12:02 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>marclurr</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142119#142119" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142133</comments>
+</item>
 <item>
 <title>Development :: RE: Tilemap editing</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142132#142132</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 19, 2026 10:34 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=79101#79101" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142124</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Flux Line: an antigravity racer for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142123#142123</link>
-<pubDate>Sat, 19 Dec 2026 20:35:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142123#142123</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 19, 2026 8:35 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142123</comments>
 </item>
 </channel>
 </rss>

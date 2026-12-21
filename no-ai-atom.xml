@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-21T14:20:33Z</modified>
+  <modified>2026-12-21T14:31:01Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: Othello multivision ads</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150" />
+    <dc:creator>Bock</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>Bock</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150</id>
+    <issued>2026-12-21T14:29:49Z</issued>
+    <modified>2026-12-21T14:29:49Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=3" target="_blank"&gt;Bock&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 21, 2026 2:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Sega SC-5000 (SC-3000H proto?) + Prototype Sega Printer</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142149#142149" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Website :: RE: Alf Manual Updates</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140" />
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Website</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140</id>
-    <issued>2026-12-20T21:08:00Z</issued>
-    <modified>2026-12-20T21:08:00Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 9:08 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

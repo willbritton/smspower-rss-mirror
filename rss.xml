@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 14:20:33 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:31:01 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Othello multivision ads</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150</link>
+<pubDate>Mon, 21 Dec 2026 14:29:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=3&quot; target=&quot;_blank&quot;&gt;Bock&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 21, 2026 2:29 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Bock</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142150</comments>
+</item>
 <item>
 <title>Development :: RE: Sega SC-5000 (SC-3000H proto?) + Prototype Sega Printer</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142149#142149</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 20, 2026 11:30 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142116#142116" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142141</comments>
-</item>
-<item>
-<title>Website :: RE: Alf Manual Updates</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140</link>
-<pubDate>Sun, 20 Dec 2026 21:08:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142140#142140</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 20, 2026 9:08 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Website</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142096#142096" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142140</comments>
 </item>
 </channel>
 </rss>

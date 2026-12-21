@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:20:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:31:04 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142152#142152</link>
+<pubDate>Mon, 21 Dec 2026 22:26:45 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142152#142152</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=12714" target="_blank"&gt;drludos&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 21, 2026 10:26 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>drludos</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=125939#125939" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142152</comments>
+</item>
 <item>
 <title>Main :: RE: SC-3000 japanese Kiosk</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142151#142151</link>
@@ -143,22 +159,6 @@ Posted: Mon Dec 21, 2026 3:35 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142143</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM Pack] Batman Returns (SMS)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142142#142142</link>
-<pubDate>Mon, 21 Dec 2026 03:04:52 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142142#142142</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33851" target="_blank"&gt;Splats&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 21, 2026 3:04 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Splats</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=85037#85037" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142142</comments>
 </item>
 </channel>
 </rss>

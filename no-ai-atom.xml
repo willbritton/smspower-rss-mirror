@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-21T03:30:50Z</modified>
+  <modified>2026-12-21T03:40:32Z</modified>
+  <entry>
+    <title mode="escaped">Development :: SMS Excite Bike</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
+    <dc:creator>OldCores</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>OldCores</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143</id>
+    <issued>2026-12-21T03:35:36Z</issued>
+    <modified>2026-12-21T03:35:36Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560" target="_blank"&gt;OldCores&lt;/a&gt;&lt;br /&gt;
+	Subject: SMS Excite Bike&lt;br /&gt;Posted: Mon Dec 21, 2026 3:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM Pack] Batman Returns (SMS)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142142#142142" />
@@ -130,22 +146,6 @@
     <modified>2026-12-20T12:15:22Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 20, 2026 12:15 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Tilemap editing</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142133#142133" />
-    <dc:creator>marclurr</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>marclurr</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142133#142133</id>
-    <issued>2026-12-20T12:02:56Z</issued>
-    <modified>2026-12-20T12:02:56Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619" target="_blank"&gt;marclurr&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 20, 2026 12:02 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

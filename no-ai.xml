@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:20:33 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:30:58 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: Could the game SERPENTINE be ported to the SMS?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153</link>
+<pubDate>Mon, 21 Dec 2026 23:25:58 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11119" target="_blank"&gt;cheaptools&lt;/a&gt;&lt;br /&gt;
+Subject: Could the game SERPENTINE be ported to the SMS?&lt;br /&gt;
+Posted: Mon Dec 21, 2026 11:25 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>cheaptools</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142153</comments>
+</item>
 <item>
 <title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142152#142152</link>
@@ -143,22 +159,6 @@ Posted: Mon Dec 21, 2026 7:46 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142144</comments>
-</item>
-<item>
-<title>Development :: SMS Excite Bike</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143</link>
-<pubDate>Mon, 21 Dec 2026 03:35:36 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560" target="_blank"&gt;OldCores&lt;/a&gt;&lt;br /&gt;
-Subject: SMS Excite Bike&lt;br /&gt;
-Posted: Mon Dec 21, 2026 3:35 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>OldCores</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142143</comments>
 </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:40:33 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,38 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: Old french supermarket catalogs (and others) with sega 8-bit stuff in it</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142164#142164</link>
+<pubDate>Tue, 22 Dec 2026 12:48:15 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142164#142164</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 22, 2026 12:48 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Kenneth</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=90316#90316" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142164</comments>
+</item>
+<item>
+<title>Main :: RE: Old french supermarket catalogs (and others) with sega 8-bit stuff in it</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142163#142163</link>
+<pubDate>Tue, 22 Dec 2026 12:46:27 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142163#142163</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24" target="_blank"&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 22, 2026 12:46 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Kenneth</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=90316#90316" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142163</comments>
+</item>
 <item>
 <title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142162#142162</link>
@@ -127,38 +159,6 @@ Posted: Tue Dec 22, 2026 1:29 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142155</comments>
-</item>
-<item>
-<title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142154#142154</link>
-<pubDate>Mon, 21 Dec 2026 23:41:59 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142154#142154</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 21, 2026 11:41 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142154</comments>
-</item>
-<item>
-<title>Development :: Could the game SERPENTINE be ported to the SMS?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153</link>
-<pubDate>Mon, 21 Dec 2026 23:25:58 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11119" target="_blank"&gt;cheaptools&lt;/a&gt;&lt;br /&gt;
-Subject: Could the game SERPENTINE be ported to the SMS?&lt;br /&gt;
-Posted: Mon Dec 21, 2026 11:25 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>cheaptools</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142153</comments>
 </item>
 </channel>
 </rss>

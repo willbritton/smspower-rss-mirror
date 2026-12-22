@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-22T19:50:37Z</modified>
+  <modified>2026-12-22T20:00:56Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM pack] Blade Eagle 3-D</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142173#142173"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142173#142173</id>
+    <issued>2026-12-22T19:54:42Z</issued>
+    <modified>2026-12-22T19:54:42Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Subject: 50Hz VGM pack&lt;br /&gt;Posted: Tue Dec 22, 2026 7:54 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: [VGM pack] Hokuto no Ken, Black Belt</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-22T12:46:27Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 22, 2026 12:46 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142162#142162"/>
-    <dc:creator>Emrabt</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Emrabt</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142162#142162</id>
-    <issued>2026-12-22T11:28:53Z</issued>
-    <modified>2026-12-22T11:28:53Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17708&quot; target=&quot;_blank&quot;&gt;Emrabt&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 22, 2026 11:28 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

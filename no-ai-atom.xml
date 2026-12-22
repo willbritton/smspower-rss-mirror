@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-22T14:20:34Z</modified>
+  <modified>2026-12-22T14:30:47Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142166#142166" />
+    <dc:creator>sverx</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>sverx</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142166#142166</id>
+    <issued>2026-12-22T14:22:01Z</issued>
+    <modified>2026-12-22T14:22:01Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 22, 2026 2:22 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: 1991 New York Internation Toy and Hobby Fair</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142165#142165" />
@@ -130,22 +146,6 @@
     <modified>2026-12-22T06:42:12Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Posted: Tue Dec 22, 2026 6:42 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142156#142156" />
-    <dc:creator>Emrabt</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Emrabt</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142156#142156</id>
-    <issued>2026-12-22T05:43:56Z</issued>
-    <modified>2026-12-22T05:43:56Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17708" target="_blank"&gt;Emrabt&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 22, 2026 5:43 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

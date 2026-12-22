@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-22T07:10:32Z</modified>
+  <modified>2026-12-22T07:20:34Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM pack] Batman Returns</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142158#142158"/>
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142158#142158</id>
+    <issued>2026-12-22T07:17:06Z</issued>
+    <modified>2026-12-22T07:17:06Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 22, 2026 7:17 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-21T10:21:24Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Dec 21, 2026 10:21 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Sega AI Computer &amp; Software!</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142148#142148"/>
-    <dc:creator>Kenneth</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>Kenneth</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142148#142148</id>
-    <issued>2026-12-21T10:14:35Z</issued>
-    <modified>2026-12-21T10:14:35Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Dec 21, 2026 10:14 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

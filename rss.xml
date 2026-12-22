@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 11:20:35 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:30:48 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142162#142162</link>
+<pubDate>Tue, 22 Dec 2026 11:28:53 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142162#142162</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17708&quot; target=&quot;_blank&quot;&gt;Emrabt&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 22, 2026 11:28 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Emrabt</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142162</comments>
+</item>
 <item>
 <title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142161#142161</link>
@@ -160,22 +176,6 @@ Posted: Mon Dec 21, 2026 11:25 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142153</comments>
-</item>
-<item>
-<title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142152#142152</link>
-<pubDate>Mon, 21 Dec 2026 22:26:45 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142152#142152</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=12714&quot; target=&quot;_blank&quot;&gt;drludos&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 21, 2026 10:26 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>drludos</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=125939#125939" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142152</comments>
 </item>
 </channel>
 </rss>

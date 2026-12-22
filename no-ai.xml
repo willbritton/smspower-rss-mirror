@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:30:46 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:40:34 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -159,22 +159,6 @@ Posted: Mon Dec 21, 2026 2:38 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142110#142110" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142151</comments>
-</item>
-<item>
-<title>Main :: RE: Othello multivision ads</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150</link>
-<pubDate>Mon, 21 Dec 2026 14:29:49 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142150#142150</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=3" target="_blank"&gt;Bock&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 21, 2026 2:29 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Bock</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142112#142112" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142150</comments>
 </item>
 </channel>
 </rss>

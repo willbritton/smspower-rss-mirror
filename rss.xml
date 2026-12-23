@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:30:52 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:40:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Weird behaviour of GG Everdrive</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142192#142192</link>
+<pubDate>Wed, 23 Dec 2026 16:34:24 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142192#142192</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411&quot; target=&quot;_blank&quot;&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 23, 2026 4:34 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Kagesan</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142192</comments>
+</item>
 <item>
 <title>Development :: RE: Weird behaviour of GG Everdrive</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142191#142191</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 23, 2026 12:58 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142160#142160" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142182</comments>
-</item>
-<item>
-<title>Development :: RE: Sega Swirl Demake - Yes, Swirl Email Play Works</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142181#142181</link>
-<pubDate>Wed, 23 Dec 2026 12:43:10 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142181#142181</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=8013&quot; target=&quot;_blank&quot;&gt;Darakutenshi&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 23, 2026 12:43 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Darakutenshi</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139965#139965" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142181</comments>
 </item>
 </channel>
 </rss>

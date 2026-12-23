@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-23T16:30:52Z</modified>
+  <modified>2026-12-23T16:40:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Weird behaviour of GG Everdrive</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142192#142192" />
+    <dc:creator>Kagesan</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Kagesan</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142192#142192</id>
+    <issued>2026-12-23T16:34:24Z</issued>
+    <modified>2026-12-23T16:34:24Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 23, 2026 4:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Weird behaviour of GG Everdrive</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142191#142191" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Sega Swirl Demake - Yes, Swirl Email Play Works</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142181#142181" />
-    <dc:creator>Darakutenshi</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Darakutenshi</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142181#142181</id>
-    <issued>2026-12-23T12:43:10Z</issued>
-    <modified>2026-12-23T12:43:10Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=8013" target="_blank"&gt;Darakutenshi&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 23, 2026 12:43 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

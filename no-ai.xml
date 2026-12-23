@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:40:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SMS Shield, a new horizon ?</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142179#142179</link>
+<pubDate>Wed, 23 Dec 2026 10:41:26 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142179#142179</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=186" target="_blank"&gt;D&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 23, 2026 10:41 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>D</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142177#142177" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142179</comments>
+</item>
 <item>
 <title>Development :: SMS Shield, a new horizon ?</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142177#142177</link>
@@ -143,22 +159,6 @@ Posted: Tue Dec 22, 2026 6:03 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142169</comments>
-</item>
-<item>
-<title>Development :: RE: SMS Phantasy Star II</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142168#142168</link>
-<pubDate>Tue, 22 Dec 2026 16:39:45 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142168#142168</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=8013" target="_blank"&gt;Darakutenshi&lt;/a&gt;&lt;br /&gt;
-
-Posted: Tue Dec 22, 2026 4:39 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Darakutenshi</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=123623#123623" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142168</comments>
 </item>
 </channel>
 </rss>

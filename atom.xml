@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-23T15:20:34Z</modified>
+  <modified>2026-12-23T15:30:48Z</modified>
+  <entry>
+    <title mode="escaped">Development :: Weird behaviour of GG Everdrive</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187"/>
+    <dc:creator>Kagesan</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Kagesan</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187</id>
+    <issued>2026-12-23T15:21:22Z</issued>
+    <modified>2026-12-23T15:21:22Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411&quot; target=&quot;_blank&quot;&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+	Subject: Weird behaviour of GG Everdrive&lt;br /&gt;Posted: Wed Dec 23, 2026 3:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Sega Swirl Demake - Yes, Swirl Email Play Works</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-23T01:38:54Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10139&quot; target=&quot;_blank&quot;&gt;leviatan&lt;/a&gt;&lt;br /&gt;
 	Subject: SMS Shield, a new horizon ?&lt;br /&gt;Posted: Wed Dec 23, 2026 1:38 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [VGM pack] Hokuto no Ken, Black Belt</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142176#142176"/>
-    <dc:creator>Avanze</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Avanze</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142176#142176</id>
-    <issued>2026-12-22T23:09:59Z</issued>
-    <modified>2026-12-22T23:09:59Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255&quot; target=&quot;_blank&quot;&gt;Avanze&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 22, 2026 11:09 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

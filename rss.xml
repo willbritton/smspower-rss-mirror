@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:40:33 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:50:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Weird behaviour of GG Everdrive</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142188#142188</link>
+<pubDate>Wed, 23 Dec 2026 15:41:40 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142188#142188</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17668&quot; target=&quot;_blank&quot;&gt;armixer24&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 23, 2026 3:41 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>armixer24</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142188</comments>
+</item>
 <item>
 <title>Development :: Weird behaviour of GG Everdrive</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 23, 2026 10:36 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142160#142160" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142178</comments>
-</item>
-<item>
-<title>Development :: SMS Shield, a new horizon ?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142177#142177</link>
-<pubDate>Wed, 23 Dec 2026 01:38:54 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142177#142177</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=10139&quot; target=&quot;_blank&quot;&gt;leviatan&lt;/a&gt;&lt;br /&gt;
-Subject: SMS Shield, a new horizon ?&lt;br /&gt;
-Posted: Wed Dec 23, 2026 1:38 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>leviatan</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142177#142177" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142177</comments>
 </item>
 </channel>
 </rss>

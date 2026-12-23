@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-23T16:10:48Z</modified>
+  <modified>2026-12-23T16:20:34Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Weird behaviour of GG Everdrive</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142189#142189" />
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142189#142189</id>
+    <issued>2026-12-23T16:13:45Z</issued>
+    <modified>2026-12-23T16:13:45Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 23, 2026 4:13 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Weird behaviour of GG Everdrive</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142188#142188" />
@@ -117,20 +133,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: SMS Shield, a new horizon ?</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142179#142179" />
-    <dc:creator>D</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>D</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142179#142179</id>
-    <issued>2026-12-23T10:41:26Z</issued>
-    <modified>2026-12-23T10:41:26Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=186" target="_blank"&gt;D&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 23, 2026 10:41 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  </feed>
+</feed>

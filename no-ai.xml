@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:30:49 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:40:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142210#142210</link>
+<pubDate>Thu, 24 Dec 2026 15:35:25 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142210#142210</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7980" target="_blank"&gt;Centrale&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 3:35 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Centrale</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142210</comments>
+</item>
 <item>
 <title>Main :: RE: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142209#142209</link>
@@ -143,22 +159,6 @@ Posted: Thu Dec 24, 2026 1:10 am (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132510#132510" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142199</comments>
-</item>
-<item>
-<title>Main :: RE: In loving memory. 1930-2026</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142198#142198</link>
-<pubDate>Wed, 23 Dec 2026 23:58:39 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142198#142198</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545" target="_blank"&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 23, 2026 11:58 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Adrian</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142183#142183" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142198</comments>
 </item>
 </channel>
 </rss>

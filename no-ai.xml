@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:50:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:00:58 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142206#142206</link>
+<pubDate>Thu, 24 Dec 2026 13:58:36 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142206#142206</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 1:58 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Competitions</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=138755#138755" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142206</comments>
+</item>
 <item>
 <title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142205#142205</link>
@@ -159,22 +175,6 @@ Posted: Wed Dec 23, 2026 8:09 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139965#139965" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142195</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM pack] Bonanza Bros.</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142194#142194</link>
-<pubDate>Wed, 23 Dec 2026 19:23:16 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142194#142194</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 23, 2026 7:23 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=58983#58983" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142194</comments>
 </item>
 </channel>
 </rss>

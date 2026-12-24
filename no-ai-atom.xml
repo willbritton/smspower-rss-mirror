@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-24T20:10:35Z</modified>
+  <modified>2026-12-24T20:20:34Z</modified>
   <entry>
     <title mode="escaped">Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142230#142230" />
@@ -85,20 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142221#142221" />
-    <dc:creator>drludos</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>drludos</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142221#142221</id>
-    <issued>2026-12-24T17:17:04Z</issued>
-    <modified>2026-12-24T17:17:04Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=12714" target="_blank"&gt;drludos&lt;/a&gt;&lt;br /&gt;
-	Posted: Thu Dec 24, 2026 5:17 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

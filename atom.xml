@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-24T03:10:48Z</modified>
+  <modified>2026-12-24T03:20:38Z</modified>
+  <entry>
+    <title mode="escaped">Main :: New game: Metro Wars for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200"/>
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200</id>
+    <issued>2026-12-24T03:18:41Z</issued>
+    <modified>2026-12-24T03:18:41Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Subject: New game: Metro Wars for Sega Master System&lt;br /&gt;Posted: Thu Dec 24, 2026 3:18 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Music :: RE: [VGM Pack] Lemmings</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-23T16:23:22Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198&quot; target=&quot;_blank&quot;&gt;sverx&lt;/a&gt;&lt;br /&gt;
 	Posted: Wed Dec 23, 2026 4:23 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] GG Shinobi 60fps</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142190#142190"/>
-    <dc:creator>Gudako12</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>Gudako12</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142190#142190</id>
-    <issued>2026-12-23T16:16:54Z</issued>
-    <modified>2026-12-23T16:16:54Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284&quot; target=&quot;_blank&quot;&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 23, 2026 4:16 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

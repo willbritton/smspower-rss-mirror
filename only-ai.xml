@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 22:10:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:20:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -63,22 +63,6 @@ Posted: Thu Dec 24, 2026 5:48 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142224</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Cinder Kite: a 3D on-rails shooter for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142223#142223</link>
-<pubDate>Thu, 24 Dec 2026 17:47:36 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142223#142223</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689" target="_blank"&gt;segarule&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 24, 2026 5:47 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>segarule</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142223</comments>
 </item>
 </channel>
 </rss>

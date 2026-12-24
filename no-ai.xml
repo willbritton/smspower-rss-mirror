@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:10:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:20:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142201#142201</link>
+<pubDate>Thu, 24 Dec 2026 08:20:23 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142201#142201</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 8:20 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142201</comments>
+</item>
 <item>
 <title>Main :: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200</link>
@@ -159,22 +175,6 @@ Posted: Wed Dec 23, 2026 4:34 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142192</comments>
-</item>
-<item>
-<title>Development :: RE: Weird behaviour of GG Everdrive</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142191#142191</link>
-<pubDate>Wed, 23 Dec 2026 16:23:22 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142191#142191</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7198" target="_blank"&gt;sverx&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 23, 2026 4:23 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>sverx</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142187#142187" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142191</comments>
 </item>
 </channel>
 </rss>

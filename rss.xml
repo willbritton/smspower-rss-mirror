@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:00:54 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:10:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [AI] Havoc Helix: a prerendered stunt racer for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142217#142217</link>
+<pubDate>Thu, 24 Dec 2026 16:03:06 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142217#142217</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Havoc Helix: a prerendered stunt racer for the Sega Master System&lt;br /&gt;
+Posted: Thu Dec 24, 2026 4:03 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142217#142217" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142217</comments>
+</item>
 <item>
 <title>Made By AI :: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142216#142216</link>
@@ -160,22 +176,6 @@ Posted: Thu Dec 24, 2026 2:51 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142208#142208" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142208</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Podgorica Reli (4 MB) and Durmitor Reli 2 (1 MB): two rally games</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142207#142207</link>
-<pubDate>Thu, 24 Dec 2026 14:29:11 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142207#142207</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35633&quot; target=&quot;_blank&quot;&gt;ormedream&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Podgorica Reli (4 MB) and Durmitor Reli 2 (1 MB): two rally games&lt;br /&gt;
-Posted: Thu Dec 24, 2026 2:29 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>ormedream</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142207#142207" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142207</comments>
 </item>
 </channel>
 </rss>

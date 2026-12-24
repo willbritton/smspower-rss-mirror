@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 14:20:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -159,22 +159,6 @@ Posted: Wed Dec 23, 2026 9:27 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141153#141153" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142196</comments>
-</item>
-<item>
-<title>Development :: RE: Sega Swirl Demake - Yes, Swirl Email Play Works</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142195#142195</link>
-<pubDate>Wed, 23 Dec 2026 20:09:58 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142195#142195</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=8013" target="_blank"&gt;Darakutenshi&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 23, 2026 8:09 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Darakutenshi</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=139965#139965" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142195</comments>
 </item>
 </channel>
 </rss>

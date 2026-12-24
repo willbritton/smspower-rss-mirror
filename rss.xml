@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:40:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,54 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Cinder Kite: a 3D on-rails shooter for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142224#142224</link>
+<pubDate>Thu, 24 Dec 2026 17:48:54 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142224#142224</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 5:48 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142224</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] Cinder Kite: a 3D on-rails shooter for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142223#142223</link>
+<pubDate>Thu, 24 Dec 2026 17:47:36 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142223#142223</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 5:47 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>segarule</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142223</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] Tideline GT: a branching-route coastal racer for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142222#142222</link>
+<pubDate>Thu, 24 Dec 2026 17:46:43 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142222#142222</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 24, 2026 5:46 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>segarule</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142215#142215" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142222</comments>
+</item>
 <item>
 <title>Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142221#142221</link>
@@ -128,54 +176,6 @@ Posted: Thu Dec 24, 2026 3:59 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142215#142215" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142215</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Hollow Meridian: a first-person hover-tank game for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214</link>
-<pubDate>Thu, 24 Dec 2026 15:54:41 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Hollow Meridian: a first-person hover-tank game for the Sega Master System&lt;br /&gt;
-Posted: Thu Dec 24, 2026 3:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142214</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Knuckle Meridian: a 3D one-on-one fighter for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142213#142213</link>
-<pubDate>Thu, 24 Dec 2026 15:52:50 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142213#142213</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Knuckle Meridian: a 3D one-on-one fighter for the Sega Master System&lt;br /&gt;
-Posted: Thu Dec 24, 2026 3:52 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142213#142213" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142213</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Cinder Kite: a 3D on-rails shooter for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212</link>
-<pubDate>Thu, 24 Dec 2026 15:51:02 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Cinder Kite: a 3D on-rails shooter for the Sega Master System&lt;br /&gt;
-Posted: Thu Dec 24, 2026 3:51 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142212#142212" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142212</comments>
 </item>
 </channel>
 </rss>

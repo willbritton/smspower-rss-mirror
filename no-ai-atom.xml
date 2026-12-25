@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-25T09:40:33Z</modified>
+  <modified>2026-12-25T09:50:35Z</modified>
+  <entry>
+    <title mode="escaped">Main :: SEGA Master System – Rare Black Box Light Phaser (1989)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142235#142235" />
+    <dc:creator>Master of Master System</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>Master of Master System</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142235#142235</id>
+    <issued>2026-12-25T09:47:47Z</issued>
+    <modified>2026-12-25T09:47:47Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35632" target="_blank"&gt;Master of Master System&lt;/a&gt;&lt;br /&gt;
+	Subject: SEGA Master System – Rare Black Box Light Phaser (1989)&lt;br /&gt;Posted: Fri Dec 25, 2026 9:47 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: SEGA Master System UK – Mini-Stick Discontinuation (1988): Historical Evidence</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234" />
@@ -133,4 +149,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

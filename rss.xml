@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 09:40:33 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 09:50:34 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: SEGA Master System – Rare Black Box Light Phaser (1989)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142235#142235</link>
+<pubDate>Fri, 25 Dec 2026 09:47:47 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142235#142235</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35632&quot; target=&quot;_blank&quot;&gt;Master of Master System&lt;/a&gt;&lt;br /&gt;
+Subject: SEGA Master System – Rare Black Box Light Phaser (1989)&lt;br /&gt;
+Posted: Fri Dec 25, 2026 9:47 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Master of Master System</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142235#142235" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142235</comments>
+</item>
 <item>
 <title>Main :: SEGA Master System UK – Mini-Stick Discontinuation (1988): Historical Evidence</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234</link>
@@ -160,22 +176,6 @@ Posted: Thu Dec 24, 2026 5:51 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142226</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Tideline GT: a branching-route coastal racer for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142225#142225</link>
-<pubDate>Thu, 24 Dec 2026 17:50:48 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142225#142225</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 24, 2026 5:50 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142215#142215" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142225</comments>
 </item>
 </channel>
 </rss>

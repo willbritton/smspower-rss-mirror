@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:20:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:30:45 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142243#142243</link>
+<pubDate>Fri, 25 Dec 2026 20:20:52 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142243#142243</guid>
+<description>Author: &lt;br /&gt;
+
+Posted: Fri Dec 25, 2026 8:20 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Anonymous</dc:creator>
+<dc:subject>Competitions</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=138755#138755" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142243</comments>
+</item>
 <item>
 <title>Main :: RE: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142242#142242</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 9:07 am (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142234</comments>
-</item>
-<item>
-<title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142233#142233</link>
-<pubDate>Thu, 24 Dec 2026 22:16:02 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142233#142233</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Thu Dec 24, 2026 10:16 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Competitions</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=138755#138755" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142233</comments>
 </item>
 </channel>
 </rss>

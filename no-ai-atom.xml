@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-25T16:50:32Z</modified>
+  <modified>2026-12-25T17:00:56Z</modified>
+  <entry>
+    <title mode="escaped">Music :: [Release] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
+    <dc:creator>Windendo</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Windendo</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241</id>
+    <issued>2026-12-25T16:53:00Z</issued>
+    <modified>2026-12-25T16:53:00Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35630" target="_blank"&gt;Windendo&lt;/a&gt;&lt;br /&gt;
+	Subject: [Release] Sega Master System &amp;amp; Game Gear: The Complete KSS &amp;amp; SGC Music Collections&lt;br /&gt;Posted: Fri Dec 25, 2026 4:53 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142240#142240" />
@@ -149,4 +165,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 21:10:42 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 21:20:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SMS Excite Bike</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142244#142244</link>
+<pubDate>Fri, 25 Dec 2026 21:13:14 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142244#142244</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560&quot; target=&quot;_blank&quot;&gt;OldCores&lt;/a&gt;&lt;br /&gt;
+
+Posted: Fri Dec 25, 2026 9:13 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>OldCores</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142244</comments>
+</item>
 <item>
 <title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142243#142243</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 9:47 am (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43606#43606" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142235</comments>
-</item>
-<item>
-<title>Main :: SEGA Master System UK – Mini-Stick Discontinuation (1988): Historical Evidence</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234</link>
-<pubDate>Fri, 25 Dec 2026 09:07:48 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35632&quot; target=&quot;_blank&quot;&gt;Master of Master System&lt;/a&gt;&lt;br /&gt;
-Subject: SEGA Master System UK – Mini-Stick Discontinuation (1988): Historical Evidence&lt;br /&gt;
-Posted: Fri Dec 25, 2026 9:07 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Master of Master System</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142234#142234" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142234</comments>
 </item>
 </channel>
 </rss>

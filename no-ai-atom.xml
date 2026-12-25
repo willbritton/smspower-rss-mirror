@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-25T12:40:33Z</modified>
+  <modified>2026-12-25T12:50:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142237#142237" />
+    <dc:creator>Famicuber</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>Famicuber</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142237#142237</id>
+    <issued>2026-12-25T12:49:40Z</issued>
+    <modified>2026-12-25T12:49:40Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35160" target="_blank"&gt;Famicuber&lt;/a&gt;&lt;br /&gt;
+	Posted: Fri Dec 25, 2026 12:49 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: Cega - A cycle accurate emulator for the SG-1000, SMS, and Game Gear</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142236#142236" />
@@ -130,22 +146,6 @@
     <modified>2026-12-24T19:34:22Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
 	Posted: Thu Dec 24, 2026 7:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: [VGM pack] Buggy Run</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142227#142227" />
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142227#142227</id>
-    <issued>2026-12-24T19:12:06Z</issued>
-    <modified>2026-12-24T19:12:06Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Subject: [VGM pack] Buggy Run&lt;br /&gt;Posted: Thu Dec 24, 2026 7:12 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:20:33 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 08:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [VGM Pack] Lemmings</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142249#142249</link>
+<pubDate>Sat, 26 Dec 2026 08:27:44 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142249#142249</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 26, 2026 8:27 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Adrian</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132510#132510" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142249</comments>
+</item>
 <item>
 <title>Music :: RE: Ninja Gaiden (SMS) oddities</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142248#142248</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 4:23 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142240</comments>
-</item>
-<item>
-<title>Main :: RE: Sega Light Phaser black box variation</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142239#142239</link>
-<pubDate>Fri, 25 Dec 2026 16:12:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142239#142239</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=3&quot; target=&quot;_blank&quot;&gt;Bock&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 4:12 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Bock</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43606#43606" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142239</comments>
 </item>
 </channel>
 </rss>

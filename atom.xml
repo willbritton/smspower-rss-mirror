@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-26T07:01:09Z</modified>
+  <modified>2026-12-26T07:10:39Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: Ninja Gaiden (SMS) oddities</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142247#142247"/>
+    <dc:creator>danstan21</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>danstan21</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142247#142247</id>
+    <issued>2026-12-26T07:06:41Z</issued>
+    <modified>2026-12-26T07:06:41Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35638&quot; target=&quot;_blank&quot;&gt;danstan21&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 26, 2026 7:06 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-25T16:02:42Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=3&quot; target=&quot;_blank&quot;&gt;Bock&lt;/a&gt;&lt;br /&gt;
 	Posted: Fri Dec 25, 2026 4:02 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142237#142237"/>
-    <dc:creator>Famicuber</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>Famicuber</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142237#142237</id>
-    <issued>2026-12-25T12:49:40Z</issued>
-    <modified>2026-12-25T12:49:40Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35160&quot; target=&quot;_blank&quot;&gt;Famicuber&lt;/a&gt;&lt;br /&gt;
-	Posted: Fri Dec 25, 2026 12:49 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

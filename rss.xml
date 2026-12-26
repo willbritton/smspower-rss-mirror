@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:00:54 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:10:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Trading :: SELLING - SEGA Master System Plus Model 1 – Boxed, Tested, 2 Controllers &amp; Light Phaser</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142252#142252</link>
+<pubDate>Sat, 26 Dec 2026 16:01:46 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142252#142252</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35639&quot; target=&quot;_blank&quot;&gt;savvn001&lt;/a&gt;&lt;br /&gt;
+Subject: SELLING - SEGA Master System Plus Model 1 – Boxed, Tested, 2 Controllers &amp;amp; Light Phaser&lt;br /&gt;
+Posted: Sat Dec 26, 2026 4:01 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>savvn001</dc:creator>
+<dc:subject>Trading</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142252#142252" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142252</comments>
+</item>
 <item>
 <title>Music :: RE: [Release] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142251#142251</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 8:20 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Competitions</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=138755#138755" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142243</comments>
-</item>
-<item>
-<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142242#142242</link>
-<pubDate>Fri, 25 Dec 2026 17:34:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142242#142242</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 5:34 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>nanochess</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142242</comments>
 </item>
 </channel>
 </rss>

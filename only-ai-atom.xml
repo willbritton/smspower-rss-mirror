@@ -1,8 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns="http://purl.org/atom/ns#" version="0.3">
+<feed xmlns="http://purl.org/atom/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" version="0.3">
 
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-26T11:20:34Z</modified>
+  <modified>2026-12-26T11:30:59Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142250#142250" />
+    <dc:creator>D</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>D</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142250#142250</id>
+    <issued>2026-12-26T11:28:42Z</issued>
+    <modified>2026-12-26T11:28:42Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=186" target="_blank"&gt;D&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Dec 26, 2026 11:28 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   </feed>

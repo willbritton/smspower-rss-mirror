@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 11:20:34 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:30:59 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -159,22 +159,6 @@ Posted: Fri Dec 25, 2026 4:53 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142241</comments>
-</item>
-<item>
-<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142240#142240</link>
-<pubDate>Fri, 25 Dec 2026 16:23:25 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142240#142240</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915" target="_blank"&gt;kusfo&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 4:23 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>kusfo</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142240</comments>
 </item>
 </channel>
 </rss>

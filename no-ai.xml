@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 19:40:31 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:50:31 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [Release] The Smurfs GG/SMS - Movement Improvement Hack</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142253#142253</link>
+<pubDate>Sat, 26 Dec 2026 19:46:22 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142253#142253</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35630" target="_blank"&gt;Windendo&lt;/a&gt;&lt;br /&gt;
+Subject: [Release] The Smurfs GG/SMS - Movement Improvement Hack&lt;br /&gt;
+Posted: Sat Dec 26, 2026 7:46 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>Windendo</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142253#142253" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142253</comments>
+</item>
 <item>
 <title>Trading :: SELLING - SEGA Master System Plus Model 1 – Boxed, Tested, 2 Controllers &amp; Light Phaser</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142252#142252</link>
@@ -143,22 +159,6 @@ Posted: Fri Dec 25, 2026 9:13 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142244</comments>
-</item>
-<item>
-<title>Competitions :: RE: Competitions 2027 - 30th Anniversary!</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142243#142243</link>
-<pubDate>Fri, 25 Dec 2026 20:20:52 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142243#142243</guid>
-<description>Author: &lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 8:20 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Anonymous</dc:creator>
-<dc:subject>Competitions</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=138755#138755" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142243</comments>
 </item>
 </channel>
 </rss>

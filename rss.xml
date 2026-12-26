@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:20:31 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:30:43 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [AI assisted] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</link>
+<pubDate>Sat, 26 Dec 2026 21:29:53 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 26, 2026 9:29 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142254</comments>
+</item>
 <item>
 <title>Made By AI :: [Release] The Smurfs GG/SMS - Movement Improvement Hack</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142253#142253</link>
@@ -50,7 +66,7 @@ Posted: Sat Dec 26, 2026 4:01 pm (GMT 0)&lt;br /&gt;
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142252</comments>
 </item>
 <item>
-<title>Music :: RE: [Release] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
+<title>Music :: RE: [AI assisted] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142251#142251</link>
 <pubDate>Sat, 26 Dec 2026 15:01:31 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142251#142251</guid>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 9:54 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142245</comments>
-</item>
-<item>
-<title>Development :: RE: SMS Excite Bike</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142244#142244</link>
-<pubDate>Fri, 25 Dec 2026 21:13:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142244#142244</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560&quot; target=&quot;_blank&quot;&gt;OldCores&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 9:13 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>OldCores</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142244</comments>
 </item>
 </channel>
 </rss>

@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:56 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:10:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: [Release] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142251#142251</link>
+<pubDate>Sat, 26 Dec 2026 15:01:31 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142251#142251</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2255&quot; target=&quot;_blank&quot;&gt;Avanze&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Dec 26, 2026 3:01 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Avanze</dc:creator>
+<dc:subject>Music</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142251</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142250#142250</link>
@@ -160,22 +176,6 @@ Posted: Fri Dec 25, 2026 5:34 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142242</comments>
-</item>
-<item>
-<title>Music :: [Release] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241</link>
-<pubDate>Fri, 25 Dec 2026 16:53:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35630&quot; target=&quot;_blank&quot;&gt;Windendo&lt;/a&gt;&lt;br /&gt;
-Subject: [Release] Sega Master System &amp;amp; Game Gear: The Complete KSS &amp;amp; SGC Music Collections&lt;br /&gt;
-Posted: Fri Dec 25, 2026 4:53 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Windendo</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142241</comments>
 </item>
 </channel>
 </rss>

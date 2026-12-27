@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 23:00:55 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:10:42 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -18,7 +18,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<height>56</height>
 </image>
 <item>
-<title>Development :: Stage and Act Select for Sonic 2 GG Autodemo</title>
+<title>Made By AI :: Stage and Act Select for Sonic 2 GG Autodemo</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</link>
 <pubDate>Sun, 27 Dec 2026 22:41:38 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</guid>
@@ -29,7 +29,7 @@ Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;
 [This post has attachments]
 </description>
 <dc:creator>dplc81</dc:creator>
-<dc:subject>Development</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142259</comments>
 </item>

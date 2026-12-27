@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 01:30:46 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 01:40:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Music :: RE: Ninja Gaiden (SMS) oddities</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255</link>
+<pubDate>Sun, 27 Dec 2026 01:35:48 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35638" target="_blank"&gt;danstan21&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 27, 2026 1:35 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>danstan21</dc:creator>
+<dc:subject>Music</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141320#141320" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142255</comments>
+</item>
 <item>
 <title>Music :: RE: [AI assisted] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</link>
@@ -143,22 +159,6 @@ Posted: Fri Dec 25, 2026 11:28 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142246</comments>
-</item>
-<item>
-<title>Development :: RE: SMS Excite Bike</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142245#142245</link>
-<pubDate>Fri, 25 Dec 2026 21:54:26 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142245#142245</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Dec 25, 2026 9:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142245</comments>
 </item>
 </channel>
 </rss>

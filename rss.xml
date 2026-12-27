@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 22:40:34 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:50:32 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: Stage and Act Select for Sonic 2 GG Autodemo</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</link>
+<pubDate>Sun, 27 Dec 2026 22:41:38 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=4790&quot; target=&quot;_blank&quot;&gt;dplc81&lt;/a&gt;&lt;br /&gt;
+Subject: Stage and Act Select for Sonic 2 GG Autodemo&lt;br /&gt;
+Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>dplc81</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142259</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] Contra and Probotector port</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258</link>
@@ -160,22 +176,6 @@ Posted: Sat Dec 26, 2026 11:28 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142216#142216" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142250</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM Pack] Lemmings</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142249#142249</link>
-<pubDate>Sat, 26 Dec 2026 08:27:44 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142249#142249</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545&quot; target=&quot;_blank&quot;&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 26, 2026 8:27 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Adrian</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132510#132510" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142249</comments>
 </item>
 </channel>
 </rss>

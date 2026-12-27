@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 17:20:34 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:30:46 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142256#142256</link>
+<pubDate>Sun, 27 Dec 2026 17:22:51 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142256#142256</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200" target="_blank"&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sun Dec 27, 2026 5:22 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Cyttorak</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142256</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142250#142250</link>

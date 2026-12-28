@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-28T10:20:33Z</modified>
+  <modified>2026-12-28T10:30:48Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142264#142264"/>
+    <dc:creator>segarule</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>segarule</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142264#142264</id>
+    <issued>2026-12-28T10:25:21Z</issued>
+    <modified>2026-12-28T10:25:21Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 28, 2026 10:25 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-27T01:35:48Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35638&quot; target=&quot;_blank&quot;&gt;danstan21&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 27, 2026 1:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: [AI assisted] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254"/>
-    <dc:creator>Maxim</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>Maxim</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</id>
-    <issued>2026-12-26T21:29:53Z</issued>
-    <modified>2026-12-26T21:29:53Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-	Posted: Sat Dec 26, 2026 9:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

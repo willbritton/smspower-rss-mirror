@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:20:32 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:30:47 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Looking for a music composer for a new game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142264#142264</link>
+<pubDate>Mon, 28 Dec 2026 10:25:21 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142264#142264</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 28, 2026 10:25 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>segarule</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142264</comments>
+</item>
 <item>
 <title>Development :: RE: Looking for a music composer for a new game</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142263#142263</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 27, 2026 1:35 am (GMT 0)&lt;br /&gt;
 <dc:subject>Music</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141320#141320" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142255</comments>
-</item>
-<item>
-<title>Music :: RE: [AI assisted] Sega Master System &amp; Game Gear: The Complete KSS &amp; SGC Music Collections</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</link>
-<pubDate>Sat, 26 Dec 2026 21:29:53 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142254#142254</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sat Dec 26, 2026 9:29 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142241#142241" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142254</comments>
 </item>
 </channel>
 </rss>

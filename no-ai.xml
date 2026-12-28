@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 18:20:35 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:30:55 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -95,22 +95,6 @@ Posted: Mon Dec 28, 2026 6:28 am (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141769#141769" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142261</comments>
-</item>
-<item>
-<title>Development :: Lemmings Redemption</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142260#142260</link>
-<pubDate>Sun, 27 Dec 2026 23:11:54 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142260#142260</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=17545" target="_blank"&gt;Adrian&lt;/a&gt;&lt;br /&gt;
-Subject: Lemmings Redemption&lt;br /&gt;
-Posted: Sun Dec 27, 2026 11:11 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Adrian</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142260#142260" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142260</comments>
 </item>
 </channel>
 </rss>

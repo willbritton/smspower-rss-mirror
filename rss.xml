@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 13:00:57 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:10:52 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -18,7 +18,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<height>56</height>
 </image>
 <item>
-<title>Main :: [AI] Slalom (SMS)</title>
+<title>Made By AI :: [AI] Slalom (SMS)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267</link>
 <pubDate>Mon, 28 Dec 2026 11:02:09 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267</guid>
@@ -29,12 +29,12 @@ Posted: Mon Dec 28, 2026 11:02 am (GMT 0)&lt;br /&gt;
 
 </description>
 <dc:creator>siriokds</dc:creator>
-<dc:subject>Main</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142267</comments>
 </item>
 <item>
-<title>Main :: [AI] Slalom SG-1000/SC-3000</title>
+<title>Made By AI :: [AI] Slalom SG-1000/SC-3000</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142266#142266</link>
 <pubDate>Mon, 28 Dec 2026 11:00:04 GMT</pubDate>
 <guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142266#142266</guid>
@@ -45,7 +45,7 @@ Posted: Mon Dec 28, 2026 11:00 am (GMT 0)&lt;br /&gt;
 [This post has attachments]
 </description>
 <dc:creator>siriokds</dc:creator>
-<dc:subject>Main</dc:subject>
+<dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142266#142266" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142266</comments>
 </item>

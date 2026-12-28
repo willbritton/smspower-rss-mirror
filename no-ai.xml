@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:00:59 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:10:34 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -95,22 +95,6 @@ Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142259</comments>
-</item>
-<item>
-<title>Development :: RE: Looking for a music composer for a new game</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142257#142257</link>
-<pubDate>Sun, 27 Dec 2026 21:09:59 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142257#142257</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 27, 2026 9:09 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>umbe1987</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142257</comments>
 </item>
 </channel>
 </rss>

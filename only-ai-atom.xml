@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-28T11:00:59Z</modified>
+  <modified>2026-12-28T11:10:34Z</modified>
+  <entry>
+    <title mode="escaped">Main :: [AI] Slalom (SMS)</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267" />
+    <dc:creator>siriokds</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>siriokds</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267</id>
+    <issued>2026-12-28T11:02:09Z</issued>
+    <modified>2026-12-28T11:02:09Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2618" target="_blank"&gt;siriokds&lt;/a&gt;&lt;br /&gt;
+	Subject: [AI] Slalom (SMS)&lt;br /&gt;Posted: Mon Dec 28, 2026 11:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: [AI] Slalom SG-1000/SC-3000</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142266#142266" />
@@ -69,4 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

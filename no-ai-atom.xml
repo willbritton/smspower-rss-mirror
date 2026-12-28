@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-28T10:30:48Z</modified>
+  <modified>2026-12-28T10:40:37Z</modified>
   <entry>
     <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142264#142264" />
@@ -101,20 +101,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: Ninja Gaiden (SMS) oddities</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255" />
-    <dc:creator>danstan21</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>danstan21</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255</id>
-    <issued>2026-12-27T01:35:48Z</issued>
-    <modified>2026-12-27T01:35:48Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35638" target="_blank"&gt;danstan21&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 27, 2026 1:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-28T10:30:48Z</modified>
+  <modified>2026-12-28T10:40:37Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: Ports created by [AI]</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142265#142265"/>
+    <dc:creator>segarule</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>segarule</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142265#142265</id>
+    <issued>2026-12-28T10:34:11Z</issued>
+    <modified>2026-12-28T10:34:11Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=2689&quot; target=&quot;_blank&quot;&gt;segarule&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 28, 2026 10:34 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-27T17:22:51Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7200&quot; target=&quot;_blank&quot;&gt;Cyttorak&lt;/a&gt;&lt;br /&gt;
 	Posted: Sun Dec 27, 2026 5:22 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Music :: RE: Ninja Gaiden (SMS) oddities</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255"/>
-    <dc:creator>danstan21</dc:creator>
-    <dc:subject>Music</dc:subject>
-    <author>
-		<name>danstan21</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142255#142255</id>
-    <issued>2026-12-27T01:35:48Z</issued>
-    <modified>2026-12-27T01:35:48Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35638&quot; target=&quot;_blank&quot;&gt;danstan21&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 27, 2026 1:35 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

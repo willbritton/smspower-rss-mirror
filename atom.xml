@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-28T15:01:10Z</modified>
+  <modified>2026-12-28T15:10:36Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268"/>
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</id>
+    <issued>2026-12-28T15:07:06Z</issued>
+    <modified>2026-12-28T15:07:06Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Posted: Mon Dec 28, 2026 3:07 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: [AI] Slalom (SMS)</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-27T22:41:38Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=4790&quot; target=&quot;_blank&quot;&gt;dplc81&lt;/a&gt;&lt;br /&gt;
 	Subject: Stage and Act Select for Sonic 2 GG Autodemo&lt;br /&gt;Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258"/>
-    <dc:creator>BcnAbel76</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>BcnAbel76</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258</id>
-    <issued>2026-12-27T21:25:35Z</issued>
-    <modified>2026-12-27T21:25:35Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9771&quot; target=&quot;_blank&quot;&gt;BcnAbel76&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 27, 2026 9:25 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

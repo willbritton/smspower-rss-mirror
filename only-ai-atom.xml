@@ -4,7 +4,7 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-28T15:01:10Z</modified>
+  <modified>2026-12-28T15:10:36Z</modified>
   <entry>
     <title mode="escaped">Made By AI :: [AI] Slalom (SMS)</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267" />
@@ -69,20 +69,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Contra and Probotector port</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258" />
-    <dc:creator>BcnAbel76</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>BcnAbel76</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258</id>
-    <issued>2026-12-27T21:25:35Z</issued>
-    <modified>2026-12-27T21:25:35Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9771" target="_blank"&gt;BcnAbel76&lt;/a&gt;&lt;br /&gt;
-	Posted: Sun Dec 27, 2026 9:25 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

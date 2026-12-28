@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:01:10 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:10:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</link>
+<pubDate>Mon, 28 Dec 2026 15:07:06 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 28, 2026 3:07 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>nanochess</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142268</comments>
+</item>
 <item>
 <title>Made By AI :: [AI] Slalom (SMS)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142267#142267</link>
@@ -160,22 +176,6 @@ Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142259</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Contra and Probotector port</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258</link>
-<pubDate>Sun, 27 Dec 2026 21:25:35 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142258#142258</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9771&quot; target=&quot;_blank&quot;&gt;BcnAbel76&lt;/a&gt;&lt;br /&gt;
-
-Posted: Sun Dec 27, 2026 9:25 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>BcnAbel76</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142027#142027" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142258</comments>
 </item>
 </channel>
 </rss>

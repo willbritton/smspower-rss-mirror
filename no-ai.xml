@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:20:35 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:30:55 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269</link>
+<pubDate>Mon, 28 Dec 2026 15:21:42 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=21959" target="_blank"&gt;aotta&lt;/a&gt;&lt;br /&gt;
+
+Posted: Mon Dec 28, 2026 3:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>aotta</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142269</comments>
+</item>
 <item>
 <title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</link>
@@ -95,22 +111,6 @@ Posted: Sun Dec 27, 2026 11:11 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142260#142260" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142260</comments>
-</item>
-<item>
-<title>Made By AI :: Stage and Act Select for Sonic 2 GG Autodemo</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</link>
-<pubDate>Sun, 27 Dec 2026 22:41:38 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=4790" target="_blank"&gt;dplc81&lt;/a&gt;&lt;br /&gt;
-Subject: Stage and Act Select for Sonic 2 GG Autodemo&lt;br /&gt;
-Posted: Sun Dec 27, 2026 10:41 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>dplc81</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142259#142259" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142259</comments>
 </item>
 </channel>
 </rss>

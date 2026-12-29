@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-29T14:31:01Z</modified>
+  <modified>2026-12-29T14:40:33Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: Looking for a music composer for a new game</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142279#142279" />
+    <dc:creator>umbe1987</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>umbe1987</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142279#142279</id>
+    <issued>2026-12-29T14:31:49Z</issued>
+    <modified>2026-12-29T14:31:49Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+	Posted: Tue Dec 29, 2026 2:31 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142278#142278" />
@@ -69,20 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  <entry>
-    <title mode="escaped">Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269" />
-    <dc:creator>aotta</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>aotta</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269</id>
-    <issued>2026-12-28T15:21:42Z</issued>
-    <modified>2026-12-28T15:21:42Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=21959" target="_blank"&gt;aotta&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Dec 28, 2026 3:21 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  </feed>

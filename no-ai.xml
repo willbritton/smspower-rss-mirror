@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:31:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:40:33 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Looking for a music composer for a new game</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142279#142279</link>
+<pubDate>Tue, 29 Dec 2026 14:31:49 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142279#142279</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=18864" target="_blank"&gt;umbe1987&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 29, 2026 2:31 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>umbe1987</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141818#141818" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142279</comments>
+</item>
 <item>
 <title>Main :: RE: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142278#142278</link>
@@ -79,22 +95,6 @@ Posted: Mon Dec 28, 2026 11:44 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142275</comments>
-</item>
-<item>
-<title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269</link>
-<pubDate>Mon, 28 Dec 2026 15:21:42 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142269#142269</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=21959" target="_blank"&gt;aotta&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 28, 2026 3:21 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>aotta</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142269</comments>
 </item>
 </channel>
 </rss>

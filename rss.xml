@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 15:00:56 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:10:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142282#142282</link>
+<pubDate>Tue, 29 Dec 2026 15:02:30 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142282#142282</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 29, 2026 3:02 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>nanochess</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142282</comments>
+</item>
 <item>
 <title>Main :: RE: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142281#142281</link>
@@ -160,22 +176,6 @@ Posted: Mon Dec 28, 2026 8:06 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140783#140783" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142273</comments>
-</item>
-<item>
-<title>Made By AI :: RE: Ports created by [AI]</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142272#142272</link>
-<pubDate>Mon, 28 Dec 2026 19:19:04 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142272#142272</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=9683&quot; target=&quot;_blank&quot;&gt;baude&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 28, 2026 7:19 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>baude</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140783#140783" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142272</comments>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-29T06:40:38Z</modified>
+  <modified>2026-12-29T06:50:35Z</modified>
+  <entry>
+    <title mode="escaped">Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142277#142277" />
+    <dc:creator>vebxenon</dc:creator>
+    <dc:subject>Development</dc:subject>
+    <author>
+		<name>vebxenon</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142277#142277</id>
+    <issued>2026-12-29T06:41:46Z</issued>
+    <modified>2026-12-29T06:41:46Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751" target="_blank"&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
+	Subject: Re: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation&lt;br /&gt;Posted: Tue Dec 29, 2026 6:41 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142276#142276" />
@@ -69,4 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

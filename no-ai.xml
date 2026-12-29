@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:10:35 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:20:41 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142278#142278</link>
+<pubDate>Tue, 29 Dec 2026 14:12:02 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142278#142278</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915" target="_blank"&gt;kusfo&lt;/a&gt;&lt;br /&gt;
+
+Posted: Tue Dec 29, 2026 2:12 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>kusfo</dc:creator>
+<dc:subject>Main</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142278</comments>
+</item>
 <item>
 <title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142277#142277</link>
@@ -79,22 +95,6 @@ Posted: Mon Dec 28, 2026 3:21 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142269</comments>
-</item>
-<item>
-<title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</link>
-<pubDate>Mon, 28 Dec 2026 15:07:06 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142268#142268</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166" target="_blank"&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-
-Posted: Mon Dec 28, 2026 3:07 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>nanochess</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142268</comments>
 </item>
 </channel>
 </rss>

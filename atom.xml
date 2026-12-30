@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-30T18:50:36Z</modified>
+  <modified>2026-12-30T19:00:57Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142293#142293"/>
+    <dc:creator>mateusbond</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>mateusbond</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142293#142293</id>
+    <issued>2026-12-30T18:53:48Z</issued>
+    <modified>2026-12-30T18:53:48Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826&quot; target=&quot;_blank&quot;&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 30, 2026 6:53 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-30T08:03:21Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915&quot; target=&quot;_blank&quot;&gt;kusfo&lt;/a&gt;&lt;br /&gt;
 	Posted: Wed Dec 30, 2026 8:03 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Development :: Night Knight MSX port to Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142283#142283"/>
-    <dc:creator>OldCores</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>OldCores</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142283#142283</id>
-    <issued>2026-12-29T18:29:38Z</issued>
-    <modified>2026-12-29T18:29:38Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560&quot; target=&quot;_blank&quot;&gt;OldCores&lt;/a&gt;&lt;br /&gt;
-	Subject: Night Knight MSX port to Sega Master System&lt;br /&gt;Posted: Tue Dec 29, 2026 6:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

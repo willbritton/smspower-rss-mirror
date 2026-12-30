@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:40:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:50:40 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,54 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] Hollow Meridian: a first-person hover-tank game for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142300#142300</link>
+<pubDate>Wed, 30 Dec 2026 21:49:54 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142300#142300</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Hollow Meridian v0.2.0: a 3-D glasses hover-tank game for the SMS&lt;br /&gt;
+Posted: Wed Dec 30, 2026 9:49 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142300</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299</link>
+<pubDate>Wed, 30 Dec 2026 21:47:27 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Volta Gorge v0.2.0: a 3D air racer for the Sega Master System&lt;br /&gt;
+Posted: Wed Dec 30, 2026 9:47 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142216#142216" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142299</comments>
+</item>
+<item>
+<title>Made By AI :: RE: [AI] Tideline GT: a branching-route coastal racer for the Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142298#142298</link>
+<pubDate>Wed, 30 Dec 2026 21:45:07 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142298#142298</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Tideline GT v1.0.0: a coastal racer for the Sega Master System&lt;br /&gt;
+Posted: Wed Dec 30, 2026 9:45 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142215#142215" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142298</comments>
+</item>
 <item>
 <title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142297#142297</link>
@@ -128,54 +176,6 @@ Posted: Wed Dec 30, 2026 5:31 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142291</comments>
-</item>
-<item>
-<title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142290#142290</link>
-<pubDate>Wed, 30 Dec 2026 17:29:44 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142290#142290</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11119&quot; target=&quot;_blank&quot;&gt;cheaptools&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 5:29 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>cheaptools</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142290</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM Pack] The Lion King</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142289#142289</link>
-<pubDate>Wed, 30 Dec 2026 17:28:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142289#142289</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5&quot; target=&quot;_blank&quot;&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 5:28 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132467#132467" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142289</comments>
-</item>
-<item>
-<title>Development :: RE: Night Knight MSX port to Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142288#142288</link>
-<pubDate>Wed, 30 Dec 2026 16:55:31 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142288#142288</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284&quot; target=&quot;_blank&quot;&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 4:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Gudako12</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142283#142283" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142288</comments>
 </item>
 </channel>
 </rss>

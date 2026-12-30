@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:40:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:50:40 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -127,54 +127,6 @@ Posted: Wed Dec 30, 2026 5:31 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142143#142143" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142291</comments>
-</item>
-<item>
-<title>Development :: RE: Could the game SERPENTINE be ported to the SMS?</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142290#142290</link>
-<pubDate>Wed, 30 Dec 2026 17:29:44 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142290#142290</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11119" target="_blank"&gt;cheaptools&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 5:29 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>cheaptools</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142153#142153" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142290</comments>
-</item>
-<item>
-<title>Music :: RE: [VGM Pack] The Lion King</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142289#142289</link>
-<pubDate>Wed, 30 Dec 2026 17:28:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142289#142289</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 5:28 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Maxim</dc:creator>
-<dc:subject>Music</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=132467#132467" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142289</comments>
-</item>
-<item>
-<title>Development :: RE: Night Knight MSX port to Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142288#142288</link>
-<pubDate>Wed, 30 Dec 2026 16:55:31 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142288#142288</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35284" target="_blank"&gt;Gudako12&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 4:55 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>Gudako12</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142283#142283" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142288</comments>
 </item>
 </channel>
 </rss>

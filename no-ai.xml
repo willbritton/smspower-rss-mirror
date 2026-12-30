@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns1="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+<rss version="2.0">
 <channel>
 <title>SMS Power!</title>
 <link>https://www.smspower.org:443/forums/</link>
@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 23:20:37 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:30:59 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,21 +16,5 @@
 	<width>122</width>
 	<height>56</height>
 </image>
-<item>
-<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142297#142297</link>
-<pubDate>Wed, 30 Dec 2026 21:38:43 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142297#142297</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826" target="_blank"&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 9:38 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>mateusbond</dc:creator>
-<dc:subject>Development</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142297</comments>
-</item>
 </channel>
 </rss>

@@ -1,24 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns="http://purl.org/atom/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" version="0.3">
+<feed xmlns="http://purl.org/atom/ns#" version="0.3">
 
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2026-12-30T23:20:37Z</modified>
-  <entry>
-    <title mode="escaped">Development :: RE: Hyper Valley (Caravan Shmup)</title>
-    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142297#142297" />
-    <dc:creator>mateusbond</dc:creator>
-    <dc:subject>Development</dc:subject>
-    <author>
-		<name>mateusbond</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142297#142297</id>
-    <issued>2026-12-30T21:38:43Z</issued>
-    <modified>2026-12-30T21:38:43Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826" target="_blank"&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
-	Posted: Wed Dec 30, 2026 9:38 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-</feed>
+  <modified>2026-12-30T23:31:00Z</modified>
+  </feed>

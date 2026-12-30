@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 19:40:51 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:50:35 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Night Knight MSX port to Sega Master System</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142294#142294</link>
+<pubDate>Wed, 30 Dec 2026 19:42:31 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142294#142294</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619&quot; target=&quot;_blank&quot;&gt;marclurr&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 30, 2026 7:42 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>marclurr</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142283#142283" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142294</comments>
+</item>
 <item>
 <title>Main :: RE: New game: Metro Wars for Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142293#142293</link>
@@ -160,22 +176,6 @@ Posted: Wed Dec 30, 2026 9:16 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142285</comments>
-</item>
-<item>
-<title>Main :: RE: New game: Metro Wars for Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142284#142284</link>
-<pubDate>Wed, 30 Dec 2026 08:03:21 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142284#142284</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915&quot; target=&quot;_blank&quot;&gt;kusfo&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 8:03 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>kusfo</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142284</comments>
 </item>
 </channel>
 </rss>

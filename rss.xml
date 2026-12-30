@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:30:46 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:40:36 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Bomberman S</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142287#142287</link>
+<pubDate>Wed, 30 Dec 2026 10:33:36 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142287#142287</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 30, 2026 10:33 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>haroldoop</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142287</comments>
+</item>
 <item>
 <title>Main :: RE: Unreleased/Rumoured SMS Games</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142286#142286</link>
@@ -160,22 +176,6 @@ Posted: Tue Dec 29, 2026 2:12 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Main</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142200#142200" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142278</comments>
-</item>
-<item>
-<title>Development :: RE: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142277#142277</link>
-<pubDate>Tue, 29 Dec 2026 06:41:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142277#142277</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=31751&quot; target=&quot;_blank&quot;&gt;vebxenon&lt;/a&gt;&lt;br /&gt;
-Subject: Re: SF-8000 - new multicart for SC-3000 and SG-1000 with floppy emulation&lt;br /&gt;
-Posted: Tue Dec 29, 2026 6:41 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>vebxenon</dc:creator>
-<dc:subject>Development</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142204#142204" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142277</comments>
 </item>
 </channel>
 </rss>

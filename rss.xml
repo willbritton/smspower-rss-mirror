@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:20:47 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:30:44 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142296#142296</link>
+<pubDate>Wed, 30 Dec 2026 21:28:59 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142296#142296</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=27488&quot; target=&quot;_blank&quot;&gt;badcomputer&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 30, 2026 9:28 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>badcomputer</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142296</comments>
+</item>
+<item>
+<title>Development :: RE: Hyper Valley (Caravan Shmup)</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142295#142295</link>
+<pubDate>Wed, 30 Dec 2026 21:21:10 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142295#142295</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826&quot; target=&quot;_blank&quot;&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
+
+Posted: Wed Dec 30, 2026 9:21 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>mateusbond</dc:creator>
+<dc:subject>Development</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141687#141687" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142295</comments>
+</item>
 <item>
 <title>Development :: RE: Night Knight MSX port to Sega Master System</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142294#142294</link>
@@ -144,38 +176,6 @@ Posted: Wed Dec 30, 2026 10:33 am (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142287</comments>
-</item>
-<item>
-<title>Main :: RE: Unreleased/Rumoured SMS Games</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142286#142286</link>
-<pubDate>Wed, 30 Dec 2026 09:51:01 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142286#142286</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=24&quot; target=&quot;_blank&quot;&gt;Kenneth&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 9:51 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-[This post has attachments]
-</description>
-<dc:creator>Kenneth</dc:creator>
-<dc:subject>Main</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=43074#43074" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142286</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] SMS Bomberman S</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142285#142285</link>
-<pubDate>Wed, 30 Dec 2026 09:16:49 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142285#142285</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35446&quot; target=&quot;_blank&quot;&gt;bandidox&lt;/a&gt;&lt;br /&gt;
-
-Posted: Wed Dec 30, 2026 9:16 am (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>bandidox</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142285</comments>
 </item>
 </channel>
 </rss>

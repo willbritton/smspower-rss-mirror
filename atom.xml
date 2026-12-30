@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-30T18:30:51Z</modified>
+  <modified>2026-12-30T18:40:37Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142292#142292"/>
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142292#142292</id>
+    <issued>2026-12-30T18:34:14Z</issued>
+    <modified>2026-12-30T18:34:14Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 30, 2026 6:34 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: RE: SMS Excite Bike</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-29T18:29:38Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35560&quot; target=&quot;_blank&quot;&gt;OldCores&lt;/a&gt;&lt;br /&gt;
 	Subject: Night Knight MSX port to Sega Master System&lt;br /&gt;Posted: Tue Dec 29, 2026 6:29 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142282#142282"/>
-    <dc:creator>nanochess</dc:creator>
-    <dc:subject>Main</dc:subject>
-    <author>
-		<name>nanochess</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142282#142282</id>
-    <issued>2026-12-29T15:02:30Z</issued>
-    <modified>2026-12-29T15:02:30Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
-	Posted: Tue Dec 29, 2026 3:02 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

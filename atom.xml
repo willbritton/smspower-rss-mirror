@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-30T08:00:56Z</modified>
+  <modified>2026-12-30T08:10:36Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142284#142284"/>
+    <dc:creator>kusfo</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>kusfo</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142284#142284</id>
+    <issued>2026-12-30T08:03:21Z</issued>
+    <modified>2026-12-30T08:03:21Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5915&quot; target=&quot;_blank&quot;&gt;kusfo&lt;/a&gt;&lt;br /&gt;
+	Posted: Wed Dec 30, 2026 8:03 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Development :: Night Knight MSX port to Sega Master System</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-28T23:44:27Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=826&quot; target=&quot;_blank&quot;&gt;mateusbond&lt;/a&gt;&lt;br /&gt;
 	Posted: Mon Dec 28, 2026 11:44 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Black Belt with FM Music and psg sounds effects</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142274#142274"/>
-    <dc:creator>yogi_om</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>yogi_om</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142274#142274</id>
-    <issued>2026-12-28T20:27:47Z</issued>
-    <modified>2026-12-28T20:27:47Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=12830&quot; target=&quot;_blank&quot;&gt;yogi_om&lt;/a&gt;&lt;br /&gt;
-	Posted: Mon Dec 28, 2026 8:27 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

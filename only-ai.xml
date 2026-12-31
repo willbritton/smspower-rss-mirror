@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:20:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 02:30:42 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -143,22 +143,6 @@ Posted: Wed Dec 30, 2026 9:49 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142300</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299</link>
-<pubDate>Wed, 30 Dec 2026 21:47:27 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Volta Gorge v0.2.0: a 3D air racer for the Sega Master System&lt;br /&gt;
-Posted: Wed Dec 30, 2026 9:47 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142216#142216" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142299</comments>
 </item>
 </channel>
 </rss>

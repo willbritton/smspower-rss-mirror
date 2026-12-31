@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-31T02:20:33Z</modified>
+  <modified>2026-12-31T02:30:43Z</modified>
+  <entry>
+    <title mode="escaped">Music :: RE: [VGM Pack] The Lion King</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142309#142309"/>
+    <dc:creator>Splats</dc:creator>
+    <dc:subject>Music</dc:subject>
+    <author>
+		<name>Splats</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142309#142309</id>
+    <issued>2026-12-31T02:28:00Z</issued>
+    <modified>2026-12-31T02:28:00Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=33851&quot; target=&quot;_blank&quot;&gt;Splats&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 31, 2026 2:28 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-30T21:49:54Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
 	Subject: [AI] Hollow Meridian v0.2.0: a 3-D glasses hover-tank game for the SMS&lt;br /&gt;Posted: Wed Dec 30, 2026 9:49 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Volta Gorge: a prerendered 3D air racer for the Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299"/>
-    <dc:creator>haroldoop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>haroldoop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142299#142299</id>
-    <issued>2026-12-30T21:47:27Z</issued>
-    <modified>2026-12-30T21:47:27Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-	Subject: [AI] Volta Gorge v0.2.0: a 3D air racer for the Sega Master System&lt;br /&gt;Posted: Wed Dec 30, 2026 9:47 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 09:01:12 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 09:10:34 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -111,22 +111,6 @@ Posted: Wed Dec 30, 2026 9:58 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142304#142304" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142304</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Viaduct Zero: a vertical road shooter for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142303#142303</link>
-<pubDate>Wed, 30 Dec 2026 21:56:58 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142303#142303</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Viaduct Zero: a vertical road shooter for the Sega Master System&lt;br /&gt;
-Posted: Wed Dec 30, 2026 9:56 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142303#142303" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142303</comments>
 </item>
 </channel>
 </rss>

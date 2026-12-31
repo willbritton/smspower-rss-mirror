@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:40:33 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:50:29 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Bomberman S</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142312#142312</link>
+<pubDate>Thu, 31 Dec 2026 07:44:09 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142312#142312</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 31, 2026 7:44 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Maxim</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142312</comments>
+</item>
 <item>
 <title>Made By AI :: RE: [AI] SMS Bomberman S</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142311#142311</link>
@@ -111,22 +127,6 @@ Posted: Wed Dec 30, 2026 9:56 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142303#142303" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142303</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Cinderwell: a choose-your-own-adventure roguelite for the SMS</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142302#142302</link>
-<pubDate>Wed, 30 Dec 2026 21:54:31 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142302#142302</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601" target="_blank"&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Cinderwell: a choose-your-own-adventure roguelite for the SMS&lt;br /&gt;
-Posted: Wed Dec 30, 2026 9:54 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142302#142302" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142302</comments>
 </item>
 </channel>
 </rss>

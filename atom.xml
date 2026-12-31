@@ -8,7 +8,24 @@
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html"
    href="https://www.smspower.org:443/forums/"/>
-  <modified>2026-12-31T01:30:48Z</modified>
+  <modified>2026-12-31T01:40:34Z</modified>
+  <entry>
+    <title mode="escaped">Main :: RE: New game: Metro Wars for Sega Master System</title>
+    <link rel="alternate" type="text/html"
+     href="https://www.smspower.org:443/forums/viewtopic.php?p=142308#142308"/>
+    <dc:creator>nanochess</dc:creator>
+    <dc:subject>Main</dc:subject>
+    <author>
+		<name>nanochess</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142308#142308</id>
+    <issued>2026-12-31T01:39:06Z</issued>
+    <modified>2026-12-31T01:39:06Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7166&quot; target=&quot;_blank&quot;&gt;nanochess&lt;/a&gt;&lt;br /&gt;
+	Posted: Thu Dec 31, 2026 1:39 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: RE: [AI] SMS Bomberman S</title>
     <link rel="alternate" type="text/html"
@@ -159,23 +176,6 @@
     <modified>2026-12-30T21:47:27Z</modified>
 	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
 	Subject: [AI] Volta Gorge v0.2.0: a 3D air racer for the Sega Master System&lt;br /&gt;Posted: Wed Dec 30, 2026 9:47 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
-	&lt;/span&gt;&lt;br /&gt;
-	</content>
-  </entry>
-  <entry>
-    <title mode="escaped">Made By AI :: RE: [AI] Tideline GT: a branching-route coastal racer for the Sega Master System</title>
-    <link rel="alternate" type="text/html"
-     href="https://www.smspower.org:443/forums/viewtopic.php?p=142298#142298"/>
-    <dc:creator>haroldoop</dc:creator>
-    <dc:subject>Made By AI</dc:subject>
-    <author>
-		<name>haroldoop</name>
-    </author>
-    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142298#142298</id>
-    <issued>2026-12-30T21:45:07Z</issued>
-    <modified>2026-12-30T21:45:07Z</modified>
-	<content type="text/html" mode="escaped">Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-	Subject: [AI] Tideline GT v1.0.0: a coastal racer for the Sega Master System&lt;br /&gt;Posted: Wed Dec 30, 2026 9:45 pm (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>

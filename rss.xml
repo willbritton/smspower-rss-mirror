@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:30:42 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 02:40:29 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,38 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: RE: [AI] SMS Bomberman S</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142311#142311</link>
+<pubDate>Thu, 31 Dec 2026 02:32:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142311#142311</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=34398&quot; target=&quot;_blank&quot;&gt;AtariBorn&lt;/a&gt;&lt;br /&gt;
+
+Posted: Thu Dec 31, 2026 2:32 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>AtariBorn</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=140905#140905" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142311</comments>
+</item>
+<item>
+<title>Main :: Super Spell Caster — Expanded SpellCaster Enhancement with Dual Hero, Battle Mode and 2P Support</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142310#142310</link>
+<pubDate>Thu, 31 Dec 2026 02:31:45 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142310#142310</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35403&quot; target=&quot;_blank&quot;&gt;cristiano.mariano&lt;/a&gt;&lt;br /&gt;
+Subject: Super Spell Caster — Expanded SpellCaster Enhancement with Dual Hero, Battle Mode and 2P Support&lt;br /&gt;
+Posted: Thu Dec 31, 2026 2:31 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>cristiano.mariano</dc:creator>
+<dc:subject>Main</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142310#142310" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142310</comments>
+</item>
 <item>
 <title>Music :: RE: [VGM Pack] The Lion King</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142309#142309</link>
@@ -144,38 +176,6 @@ Posted: Wed Dec 30, 2026 9:54 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142302#142302" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142302</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Knuckle Meridian: a 3D one-on-one fighter for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142301#142301</link>
-<pubDate>Wed, 30 Dec 2026 21:52:15 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142301#142301</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Knuckle Meridian v1.0.0: a 3D fighter for the SMS and Game Gear&lt;br /&gt;
-Posted: Wed Dec 30, 2026 9:52 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142213#142213" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142301</comments>
-</item>
-<item>
-<title>Made By AI :: RE: [AI] Hollow Meridian: a first-person hover-tank game for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142300#142300</link>
-<pubDate>Wed, 30 Dec 2026 21:49:54 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142300#142300</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Hollow Meridian v0.2.0: a 3-D glasses hover-tank game for the SMS&lt;br /&gt;
-Posted: Wed Dec 30, 2026 9:49 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142214#142214" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142300</comments>
 </item>
 </channel>
 </rss>

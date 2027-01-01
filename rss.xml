@@ -9,7 +9,7 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:40:29 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:50:27 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -17,6 +17,22 @@ xmlns:annotate="http://purl.org/rss/1.0/modules/annotate/" xmlns:rdf="http://www
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Made By AI :: [AI] Older GG Everdrive FW and Menu update - add Cheats and Art.</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142332#142332</link>
+<pubDate>Fri, 01 Jan 2027 21:49:28 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142332#142332</guid>
+<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=11295&quot; target=&quot;_blank&quot;&gt;kejoxen&lt;/a&gt;&lt;br /&gt;
+Subject: [AI] Older GG Everdrive FW and Menu update - add Cheats and Art.&lt;br /&gt;
+Posted: Fri Jan 01, 2027 9:49 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>kejoxen</dc:creator>
+<dc:subject>Made By AI</dc:subject>
+<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142332#142332" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142332</comments>
+</item>
 <item>
 <title>Development :: [WIP] Cosmic Lagoon (vertical shmup)</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142331#142331</link>
@@ -160,22 +176,6 @@ Posted: Fri Jan 01, 2027 2:00 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Made By AI</dc:subject>
 <annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142323#142323" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142323</comments>
-</item>
-<item>
-<title>Made By AI :: [AI] Turbo Solstice: an original arcade racer for the Sega Master System</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142322#142322</link>
-<pubDate>Fri, 01 Jan 2027 13:58:40 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142322#142322</guid>
-<description>Author: &lt;a href=&quot;https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=601&quot; target=&quot;_blank&quot;&gt;haroldoop&lt;/a&gt;&lt;br /&gt;
-Subject: [AI] Turbo Solstice: an original arcade racer for the Sega Master System&lt;br /&gt;
-Posted: Fri Jan 01, 2027 1:58 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>haroldoop</dc:creator>
-<dc:subject>Made By AI</dc:subject>
-<annotate:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142322#142322" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142322</comments>
 </item>
 </channel>
 </rss>

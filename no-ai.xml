@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 18:20:28 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 18:30:42 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Sprite Management</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142339#142339</link>
+<pubDate>Sat, 02 Jan 2027 18:28:15 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142339#142339</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=7411" target="_blank"&gt;Kagesan&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Jan 02, 2027 6:28 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>Kagesan</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142337#142337" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142339</comments>
+</item>
 <item>
 <title>Development :: RE: Sprite Management</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142338#142338</link>
@@ -111,22 +127,6 @@ Posted: Fri Jan 01, 2027 6:40 pm (GMT 0)&lt;br /&gt;
 <dc:subject>Development</dc:subject>
 <ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142331#142331" />
 <comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142331</comments>
-</item>
-<item>
-<title>Main :: RE: Starting a SMS/GG/Mark III podcast</title>
-<link>https://www.smspower.org:443/forums/viewtopic.php?p=142329#142329</link>
-<pubDate>Fri, 01 Jan 2027 16:45:12 GMT</pubDate>
-<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142329#142329</guid>
-<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35467" target="_blank"&gt;bbayles&lt;/a&gt;&lt;br /&gt;
-
-Posted: Fri Jan 01, 2027 4:45 pm (GMT 0)&lt;br /&gt;
-&lt;br /&gt;&lt;br /&gt;
-
-</description>
-<dc:creator>bbayles</dc:creator>
-<dc:subject>Main</dc:subject>
-<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=141048#141048" />
-<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142329</comments>
 </item>
 </channel>
 </rss>

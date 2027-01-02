@@ -4,7 +4,23 @@
   <title>SMS Power!</title>
   <generator>RSS Feed 2.2.3</generator>
   <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/" />
-  <modified>2027-01-02T10:00:50Z</modified>
+  <modified>2027-01-02T10:10:47Z</modified>
+  <entry>
+    <title mode="escaped">Made By AI :: RE: [AI] Older GG Everdrive FW and Menu update - add Cheats and Art.</title>
+    <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142336#142336" />
+    <dc:creator>Maxim</dc:creator>
+    <dc:subject>Made By AI</dc:subject>
+    <author>
+		<name>Maxim</name>
+    </author>
+    <id>https://www.smspower.org:443/forums/viewtopic.php?p=142336#142336</id>
+    <issued>2027-01-02T10:02:11Z</issued>
+    <modified>2027-01-02T10:02:11Z</modified>
+	<content type="text/html" mode="escaped">Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=5" target="_blank"&gt;Maxim&lt;/a&gt;&lt;br /&gt;
+	Posted: Sat Jan 02, 2027 10:02 am (GMT 0)&lt;br /&gt;&lt;br /&gt;&lt;span class="postbody"&gt;
+	&lt;/span&gt;&lt;br /&gt;
+	</content>
+  </entry>
   <entry>
     <title mode="escaped">Made By AI :: [AI] Older GG Everdrive FW and Menu update - add Cheats and Art.</title>
     <link rel="alternate" type="text/html" href="https://www.smspower.org:443/forums/viewtopic.php?p=142332#142332" />
@@ -69,4 +85,4 @@
 	&lt;/span&gt;&lt;br /&gt;
 	</content>
   </entry>
-  </feed>
+</feed>

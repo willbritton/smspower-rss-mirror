@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 04:30:40 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:40:28 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: RE: Game Gear to Master System hacks</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142334#142334</link>
+<pubDate>Sat, 02 Jan 2027 04:35:58 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142334#142334</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35645" target="_blank"&gt;hohoimorni&lt;/a&gt;&lt;br /&gt;
+
+Posted: Sat Jan 02, 2027 4:35 am (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+[This post has attachments]
+</description>
+<dc:creator>hohoimorni</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=79101#79101" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142334</comments>
+</item>
 <item>
 <title>Development :: Historical licensing of Jarek Burczynski&amp;#039;s YM2413 implementation in MAME</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142333#142333</link>

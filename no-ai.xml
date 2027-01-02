@@ -8,7 +8,7 @@
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>RSS Feed 2.2.3</generator>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 16:30:41 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:40:47 GMT</lastBuildDate>
 <image>
 	<url>http://www.smspower.org/images/smspower.gif</url>
 	<title>SMS Power!</title>
@@ -16,6 +16,22 @@
 	<width>122</width>
 	<height>56</height>
 </image>
+<item>
+<title>Development :: Sprite Management</title>
+<link>https://www.smspower.org:443/forums/viewtopic.php?p=142337#142337</link>
+<pubDate>Sat, 02 Jan 2027 16:32:36 GMT</pubDate>
+<guid isPermaLink="true">https://www.smspower.org:443/forums/viewtopic.php?p=142337#142337</guid>
+<description>Author: &lt;a href="https://www.smspower.org:443/forums/profile.php?mode=viewprofile&amp;u=35619" target="_blank"&gt;marclurr&lt;/a&gt;&lt;br /&gt;
+Subject: Sprite Management&lt;br /&gt;
+Posted: Sat Jan 02, 2027 4:32 pm (GMT 0)&lt;br /&gt;
+&lt;br /&gt;&lt;br /&gt;
+
+</description>
+<dc:creator>marclurr</dc:creator>
+<dc:subject>Development</dc:subject>
+<ns1:reference rdf:resource="https://www.smspower.org:443/forums/viewtopic.php?p=142337#142337" />
+<comments>https://www.smspower.org:443/forums/posting.php?mode=quote&amp;p=142337</comments>
+</item>
 <item>
 <title>Main :: RE: Starting a SMS/GG/Mark III podcast</title>
 <link>https://www.smspower.org:443/forums/viewtopic.php?p=142335#142335</link>
